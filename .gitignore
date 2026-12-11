@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+
+# Virtuelle miljøer
+.venv/
+venv/
+env/
+
+# Test- og værktøjsrester
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# Editorer og OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lokale indstillinger til Claude Code
+.claude/settings.local.json
+
+# Midlertidige billeder fra eksempelbyggeren (SHEET_PNG)
+examples/*.png

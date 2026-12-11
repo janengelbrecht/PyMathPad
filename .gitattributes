@@ -1,0 +1,14 @@
+# Ensartede linjeskift i repoet
+* text=auto
+*.py   text eol=lf
+*.md   text eol=lf
+*.toml text eol=lf
+*.yml  text eol=lf
+*.txt  text eol=lf
+*.bat  text eol=crlf
+
+# Eksempelark genereres af examples/ex_*.py – vis dem ikke som kode i sprogstatistikken
+# og fold dem sammen i diffs
+examples/*.sm    linguist-generated=true -diff
+examples/*.xmcd  linguist-generated=true -diff
+examples/*.mpad  linguist-generated=true -diff
