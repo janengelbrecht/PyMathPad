@@ -1,0 +1,175 @@
+{
+ "format": "PyMathPad",
+ "version": 1,
+ "settings": {
+  "decimals": 3,
+  "exp_threshold": 3,
+  "origin": 0
+ },
+ "regions": [
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 40.0,
+   "text": "RC-lavpasfilter og diverse eksempler",
+   "plot": null,
+   "w": 265.1875,
+   "h": 25.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 80.0,
+   "text": "R := 4.7 kΩ",
+   "plot": null,
+   "w": 124,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 112.0,
+   "text": "C := 100 nF",
+   "plot": null,
+   "w": 127,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 144.0,
+   "text": "f.c := 1/(2*π*R*C)",
+   "plot": null,
+   "w": 128,
+   "h": 31
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 184.0,
+   "text": "f.c = Hz",
+   "plot": null,
+   "w": 157,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 224.0,
+   "text": "H(f) := 1/(1 + 1i*2*π*f*R*C)",
+   "plot": null,
+   "w": 200,
+   "h": 31
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 256.0,
+   "text": "|H(f.c)| =",
+   "plot": null,
+   "w": 144,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 288.0,
+   "text": "solve(x^3 + 1, x) =",
+   "plot": null,
+   "w": 293,
+   "h": 76
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 344.0,
+   "text": "laplace(exp(-a*t)*sin(w*t), t, s) →",
+   "plot": null,
+   "w": 400,
+   "h": 34
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 384.0,
+   "text": "polydiv(x^3 - 2*x + 1, x - 1, x) →",
+   "plot": null,
+   "w": 392,
+   "h": 50
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 432.0,
+   "text": "M := [4, 1; 2, 3]",
+   "plot": null,
+   "w": 128,
+   "h": 50
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 464.0,
+   "text": "M^-1 =",
+   "plot": null,
+   "w": 197,
+   "h": 50
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 520.0,
+   "text": "int(x^2, x, 0, 3) =",
+   "plot": null,
+   "w": 122,
+   "h": 40
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 560.0,
+   "text": "z =",
+   "plot": null,
+   "w": 73,
+   "h": 28
+  },
+  {
+   "kind": "plot",
+   "x": 416.0,
+   "y": 80.0,
+   "text": "",
+   "plot": {
+    "ys": [
+     "sin(x)",
+     "cos(x)*exp(-x/5)"
+    ],
+    "x": "x",
+    "xmin": "0",
+    "xmax": "10",
+    "title": "",
+    "width": 340,
+    "height": 220
+   },
+   "w": 340,
+   "h": 220
+  },
+  {
+   "kind": "math",
+   "x": 416.0,
+   "y": 328.0,
+   "text": "v := [1; 0; -1; 0]",
+   "plot": null,
+   "w": 112,
+   "h": 102
+  },
+  {
+   "kind": "math",
+   "x": 416.0,
+   "y": 368.0,
+   "text": "fft(v) =",
+   "plot": null,
+   "w": 120,
+   "h": 102
+  }
+ ]
+}

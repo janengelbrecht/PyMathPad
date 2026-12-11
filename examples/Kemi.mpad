@@ -1,0 +1,1121 @@
+{
+ "format": "PyMathPad",
+ "version": 1,
+ "settings": {
+  "decimals": 3,
+  "exp_threshold": 3,
+  "origin": 0
+ },
+ "regions": [
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 16.0,
+   "text": "KEMI – GASSER, LIGEVÆGTE, KINETIK OG TITRERING\n══════════════════════════════════════════════════",
+   "plot": null,
+   "w": 708.0,
+   "h": 40.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 72.0,
+   "text": "Idealgasloven med enheder, pH i svage syrer, afstemning af reaktionsskemaer med lsolve,\nreaktionskinetik med odesolve og dsolve, Arrhenius-analyse med regression samt kurvetilpasning af\nmåledata (expfit, genfit, lgsfit).",
+   "plot": null,
+   "w": 1366.0,
+   "h": 56.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 152.0,
+   "text": "1. Idealgasloven (med enheder)\n────────────────────────────────",
+   "plot": null,
+   "w": 456.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 200.0,
+   "text": "R.g := 8.314 J/(mol*K)",
+   "plot": null,
+   "w": 128,
+   "h": 32
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 200.0,
+   "text": "n.g := 2 mol",
+   "plot": null,
+   "w": 132,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 200.0,
+   "text": "T.g := 298 K",
+   "plot": null,
+   "w": 133,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 576.0,
+   "y": 200.0,
+   "text": "V.g := 50 L",
+   "plot": null,
+   "w": 121,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 240.0,
+   "text": "p.g := n.g*R.g*T.g/V.g",
+   "plot": null,
+   "w": 142,
+   "h": 36
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 240.0,
+   "text": "p.g = kPa",
+   "plot": null,
+   "w": 168,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 416.0,
+   "y": 240.0,
+   "text": "p.g = bar",
+   "plot": null,
+   "w": 156,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 608.0,
+   "y": 240.0,
+   "text": "p.g = atm",
+   "plot": null,
+   "w": 162,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 288.0,
+   "text": "Volumen ved normaltilstand (0 °C, 1 atm) for 1 mol:",
+   "plot": null,
+   "w": 722.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 320.0,
+   "text": "V.m := 1 mol*R.g*273.15 K/(1 atm)",
+   "plot": null,
+   "w": 207,
+   "h": 34
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 320.0,
+   "text": "V.m = L",
+   "plot": null,
+   "w": 154,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 384.0,
+   "text": "2. pH i en svag syre (eddikesyre)\n───────────────────────────────────",
+   "plot": null,
+   "w": 498.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 432.0,
+   "text": "K.a := 1.8e-5",
+   "plot": null,
+   "w": 171,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 432.0,
+   "text": "c.a := 0.1",
+   "plot": null,
+   "w": 109,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 472.0,
+   "text": "solve(x^2 + K.a*x - K.a*c.a, x) =",
+   "plot": null,
+   "w": 361,
+   "h": 44
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 528.0,
+   "text": "h := max(solve(x^2 + K.a*x - K.a*c.a, x))",
+   "plot": null,
+   "w": 352,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 416.0,
+   "y": 528.0,
+   "text": "pH := -log10(h)",
+   "plot": null,
+   "w": 171,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 616.0,
+   "y": 528.0,
+   "text": "pH =",
+   "plot": null,
+   "w": 128,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 560.0,
+   "text": "Symbolsk: koncentrationen af H3O+ som funktion af Ka og c:",
+   "plot": null,
+   "w": 820.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 600.0,
+   "text": "solve(x^2 + K*x - K*c, x) →",
+   "plot": null,
+   "w": 403,
+   "h": 62
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 688.0,
+   "text": "3. Afstemning af reaktionsskema: C3H8 + a O2 → b CO2 + c H2O\n──────────────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 876.0,
+   "h": 40.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 736.0,
+   "text": "Atombalancer for C, H og O giver et lineært ligningssystem i (a, b, c):  3 = b,  8 = 2c,  2a = 2b +\nc.",
+   "plot": null,
+   "w": 1394.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 784.0,
+   "text": "A.s := [0, 1, 0; 0, 0, 2; 2, -2, -1]",
+   "plot": null,
+   "w": 192,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 784.0,
+   "text": "v.s := [3; 8; 0]",
+   "plot": null,
+   "w": 113,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 864.0,
+   "text": "lsolve(A.s, v.s) =",
+   "plot": null,
+   "w": 192,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 864.0,
+   "text": "A.s^-1*v.s =",
+   "plot": null,
+   "w": 151,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 864.0,
+   "text": "|A.s| =",
+   "plot": null,
+   "w": 95,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 960.0,
+   "text": "4. Følgereaktion A → B → C – odesolve\n───────────────────────────────────────",
+   "plot": null,
+   "w": 554.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1008.0,
+   "text": "k.1 := 0.5",
+   "plot": null,
+   "w": 110,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 1008.0,
+   "text": "k.2 := 0.2",
+   "plot": null,
+   "w": 110,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1040.0,
+   "text": "Kin := odesolve([a'(t) = -k.1*a(t); b'(t) = k.1*a(t) - k.2*b(t); c'(t) = k.2*b(t)], [a; b; c], t, 0, 30, a(0) = 1, b(0) = 0, c(0) = 0)",
+   "plot": null,
+   "w": 875,
+   "h": 74
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1128.0,
+   "text": "Kin(5) =",
+   "plot": null,
+   "w": 174,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 240.0,
+   "y": 1128.0,
+   "text": "t.max := ln(k.1/k.2)/(k.1 - k.2)",
+   "plot": null,
+   "w": 139,
+   "h": 40
+  },
+  {
+   "kind": "math",
+   "x": 408.0,
+   "y": 1128.0,
+   "text": "t.max =",
+   "plot": null,
+   "w": 137,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 576.0,
+   "y": 1128.0,
+   "text": "Kin(t.max)[1] =",
+   "plot": null,
+   "w": 184,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 1200.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "Kin(t)[0]",
+     "Kin(t)[1]",
+     "Kin(t)[2]"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "t",
+    "xmin": "0",
+    "xmax": "30",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 150,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Koncentrationer [A] (rød), [B] (blå), [C] (grøn)",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 460,
+    "height": 230,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 460,
+   "h": 230
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1456.0,
+   "text": "5. Radioaktivt henfald og 1. ordens kinetik – dsolve\n──────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 764.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1504.0,
+   "text": "dsolve(N'(t) = -λ*N(t), N, t, N(0) = N.0) →",
+   "plot": null,
+   "w": 455,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1544.0,
+   "text": "dsolve(c'(t) = -k*c(t)^2, c, t, c(0) = c.0) →",
+   "plot": null,
+   "w": 434,
+   "h": 30
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1584.0,
+   "text": "T.half := 5730",
+   "plot": null,
+   "w": 141,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 1584.0,
+   "text": "λ.C := ln(2)/T.half",
+   "plot": null,
+   "w": 116,
+   "h": 33
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 1584.0,
+   "text": "λ.C =",
+   "plot": null,
+   "w": 172,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1632.0,
+   "text": "alder(r) := -ln(r)/λ.C",
+   "plot": null,
+   "w": 167,
+   "h": 34
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 1632.0,
+   "text": "alder(0.25) =",
+   "plot": null,
+   "w": 247,
+   "h": 28
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1688.0,
+   "text": "6. Arrhenius-plot: aktiveringsenergi fra målte hastighedskonstanter\n─────────────────────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 974.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1736.0,
+   "text": "T.k := [300; 310; 320; 330; 340]",
+   "plot": null,
+   "w": 135,
+   "h": 113
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 1736.0,
+   "text": "k.m := [0.0012; 0.0029; 0.0066; 0.0141; 0.0287]",
+   "plot": null,
+   "w": 166,
+   "h": 113
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1864.0,
+   "text": "i := 0 .. 4",
+   "plot": null,
+   "w": 114,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 1864.0,
+   "text": "X[i] := 1/T.k[i]",
+   "plot": null,
+   "w": 98,
+   "h": 31
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 1864.0,
+   "text": "Y[i] := ln(k.m[i])",
+   "plot": null,
+   "w": 136,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1904.0,
+   "text": "E.a := -slope(X, Y)*8.314",
+   "plot": null,
+   "w": 246,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 312.0,
+   "y": 1904.0,
+   "text": "E.a =",
+   "plot": null,
+   "w": 173,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 512.0,
+   "y": 1904.0,
+   "text": "A.f := exp(intercept(X, Y))",
+   "plot": null,
+   "w": 175,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1944.0,
+   "text": "A.f =",
+   "plot": null,
+   "w": 170,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1976.0,
+   "text": "corr(X, Y) =",
+   "plot": null,
+   "w": 158,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 1976.0,
+   "text": "rsquared(X, Y) =",
+   "plot": null,
+   "w": 185,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 2016.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "Y",
+     "intercept(X, Y) + slope(X, Y)*x"
+    ],
+    "xs": [
+     "X",
+     "x"
+    ],
+    "zs": [],
+    "x": "x",
+    "xmin": "0.0029",
+    "xmax": "0.0034",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "linepoints",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "ln k mod 1/T",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 420,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 420,
+   "h": 220
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2256.0,
+   "text": "7. Kurvetilpasning af måledata\n────────────────────────────────",
+   "plot": null,
+   "w": 456.0,
+   "h": 40.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2312.0,
+   "text": "Henfaldskurve tilpasses a·e^(b·t) + c med expfit; enzymkinetik (Michaelis-Menten) med genfit;\nvækstkurve med logistisk funktion (lgsfit).",
+   "plot": null,
+   "w": 1310.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2360.0,
+   "text": "t.d := [0; 1; 2; 3; 4; 5; 6]",
+   "plot": null,
+   "w": 111,
+   "h": 159
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 2360.0,
+   "text": "y.d := [10.1; 6.2; 3.8; 2.4; 1.6; 1.1; 0.8]",
+   "plot": null,
+   "w": 141,
+   "h": 159
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2528.0,
+   "text": "p.e := expfit(t.d, y.d, [10; -0.5; 0])",
+   "plot": null,
+   "w": 308,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 2528.0,
+   "text": "p.e =",
+   "plot": null,
+   "w": 157,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2608.0,
+   "text": "S.c := [0.5; 1; 2; 4; 8; 16]",
+   "plot": null,
+   "w": 130,
+   "h": 136
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 2608.0,
+   "text": "v.r := [0.9; 1.5; 2.3; 3.0; 3.5; 3.8]",
+   "plot": null,
+   "w": 128,
+   "h": 136
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2752.0,
+   "text": "MM(s, p) := p[0]*s/(p[1] + s)",
+   "plot": null,
+   "w": 171,
+   "h": 31
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 2752.0,
+   "text": "p.m := genfit(S.c, v.r, [4; 2], MM)",
+   "plot": null,
+   "w": 342,
+   "h": 48
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2816.0,
+   "text": "p.m =",
+   "plot": null,
+   "w": 147,
+   "h": 44
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2864.0,
+   "text": "t.g := [0; 2; 4; 6; 8; 10; 12]",
+   "plot": null,
+   "w": 122,
+   "h": 159
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 2864.0,
+   "text": "n.b := [2; 6; 17; 38; 60; 72; 77]",
+   "plot": null,
+   "w": 126,
+   "h": 159
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 2864.0,
+   "text": "p.l := lgsfit(t.g, n.b, [80; 40; 0.6])",
+   "plot": null,
+   "w": 284,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3040.0,
+   "text": "p.l =",
+   "plot": null,
+   "w": 150,
+   "h": 67
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 3112.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "y.d",
+     "p.e[0]*exp(p.e[1]*x) + p.e[2]"
+    ],
+    "xs": [
+     "t.d",
+     "x"
+    ],
+    "zs": [],
+    "x": "x",
+    "xmin": "0",
+    "xmax": "6",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "linepoints",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Henfald: data og expfit",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 330,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 330,
+   "h": 220
+  },
+  {
+   "kind": "plot",
+   "x": 400.0,
+   "y": 3112.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "v.r",
+     "MM(x, p.m)"
+    ],
+    "xs": [
+     "S.c",
+     "x"
+    ],
+    "zs": [],
+    "x": "x",
+    "xmin": "0.5",
+    "xmax": "16",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "linepoints",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Michaelis-Menten: genfit",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 330,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 330,
+   "h": 220
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3360.0,
+   "text": "8. Titrerkurve: 25 mL 0,1 M HCl titreres med 0,1 M NaOH\n─────────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 806.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3408.0,
+   "text": "c.HCl := 0.1",
+   "plot": null,
+   "w": 122,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 3408.0,
+   "text": "V.a := 25",
+   "plot": null,
+   "w": 107,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 3408.0,
+   "text": "c.b := 0.1",
+   "plot": null,
+   "w": 110,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3448.0,
+   "text": "pH.t(V) := if(V < V.a, -log10((c.HCl*V.a - c.b*V)/(V.a + V)), if(V > V.a, 14 + log10((c.b*V - c.HCl*V.a)/(V.a + V)), 7))",
+   "plot": null,
+   "w": 662,
+   "h": 33
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3488.0,
+   "text": "pH.t(10) =",
+   "plot": null,
+   "w": 167,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 232.0,
+   "y": 3488.0,
+   "text": "pH.t(24.9) =",
+   "plot": null,
+   "w": 183,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 448.0,
+   "y": 3488.0,
+   "text": "pH.t(25) =",
+   "plot": null,
+   "w": 130,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 608.0,
+   "y": 3488.0,
+   "text": "pH.t(30) =",
+   "plot": null,
+   "w": 178,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 3520.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "pH.t(V)"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "V",
+    "xmin": "0",
+    "xmax": "50",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 500,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "pH som funktion af tilsat NaOH [mL]",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 440,
+    "height": 230,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 440,
+   "h": 230
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3776.0,
+   "text": "9. Gibbs fri energi og ligevægtstemperatur (med enheder)\n──────────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 820.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3832.0,
+   "text": "ΔH := -92.2 kJ/mol",
+   "plot": null,
+   "w": 141,
+   "h": 32
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 3832.0,
+   "text": "ΔS := -198.7 J/(mol*K)",
+   "plot": null,
+   "w": 140,
+   "h": 32
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3872.0,
+   "text": "ΔG(T) := ΔH - T*ΔS",
+   "plot": null,
+   "w": 202,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 272.0,
+   "y": 3872.0,
+   "text": "ΔG(298 K) = kJ/mol",
+   "plot": null,
+   "w": 244,
+   "h": 32
+  },
+  {
+   "kind": "math",
+   "x": 544.0,
+   "y": 3872.0,
+   "text": "T.eq := ΔH/ΔS",
+   "plot": null,
+   "w": 110,
+   "h": 30
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3912.0,
+   "text": "T.eq = K",
+   "plot": null,
+   "w": 168,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3952.0,
+   "text": "K.eq(T) := exp(-ΔG(T)/(R.g*T))",
+   "plot": null,
+   "w": 158,
+   "h": 33
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 3952.0,
+   "text": "K.eq(298 K) =",
+   "plot": null,
+   "w": 242,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3992.0,
+   "text": "K.eq(700 K) =",
+   "plot": null,
+   "w": 252,
+   "h": 28
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 4048.0,
+   "text": "10. Ligevægt: tredjegradsligning for opløselighed\n───────────────────────────────────────────────────",
+   "plot": null,
+   "w": 722.0,
+   "h": 40.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 4096.0,
+   "text": "For en opløsning med fælles ion fører ligevægten til et polynomium; polyroots finder alle rødder\n(koefficienter med laveste grad først).",
+   "plot": null,
+   "w": 1352.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4144.0,
+   "text": "K.sp := 1.6e-10",
+   "plot": null,
+   "w": 184,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 4144.0,
+   "text": "c.0 := 0.01",
+   "plot": null,
+   "w": 121,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4184.0,
+   "text": "r.s := polyroots([-K.sp; c.0; 1])",
+   "plot": null,
+   "w": 240,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4264.0,
+   "text": "r.s =",
+   "plot": null,
+   "w": 177,
+   "h": 47
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 4264.0,
+   "text": "max(r.s) =",
+   "plot": null,
+   "w": 209,
+   "h": 28
+  }
+ ]
+}

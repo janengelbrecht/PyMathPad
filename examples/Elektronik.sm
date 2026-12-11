@@ -1,0 +1,1804 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?application progid="SMath Studio Desktop" version="1.1.8763.0"?>
+<worksheet xmlns="http://smath.info/schemas/worksheet/1.0">
+  <settings ppi="96">
+    <identity>
+      <id>c32d9691-05ec-4fb1-a9a0-64b61449810a</id>
+      <revision>1</revision>
+    </identity>
+    <calculation>
+      <precision>3</precision>
+      <exponentialThreshold>3</exponentialThreshold>
+      <trailingZeros>false</trailingZeros>
+      <significantDigitsMode>false</significantDigitsMode>
+      <roundingMode>0</roundingMode>
+      <fractions>decimal</fractions>
+    </calculation>
+    <pageModel active="false" viewMode="2" printGrid="false" printAreas="true" simpleEqualsOnly="false" printBackgroundImages="true">
+      <paper id="9" orientation="Portrait" width="827" height="1169" />
+      <margins left="39" right="39" top="39" bottom="39" />
+      <header alignment="Center" color="#a9a9a9" />
+      <footer alignment="Center" color="#a9a9a9" />
+      <backgrounds />
+    </pageModel>
+    <dependencies>
+      <assembly name="SMath Studio Desktop" version="1.1.8763.0" guid="a37cba83-b69c-4c71-9992-55ff666763bd" />
+    </dependencies>
+  </settings>
+  <regions type="content">
+    <region left="40" top="16" width="778" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>ELEKTRONIK – KREDSLØB, IMPEDANS, FILTRE OG SIGNALER</p>
+        <p>═══════════════════════════════════════════════════════</p>
+      </text>
+    </region>
+    <region left="40" top="72" width="1380" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Eksemplet gennemgår typiske elektronikberegninger: Ohms lov med enheder, komplekse impedanser, RC-</p>
+        <p>og RLC-kredsløb, Bode-, Nyquist- og Smith-diagrammer, analoge og digitale filtre, transientanalyse</p>
+        <p>med Laplace og odesolve samt FFT af signaler.</p>
+      </text>
+    </region>
+    <region left="40" top="152" width="750" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>1. Ohms lov, effekt og spændingsdeler (med enheder)</p>
+        <p>─────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="200" width="125" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "U.0 := 12 V", "h": "1f58adb9eafc0a21"}-->
+      <math>
+        <input>
+          <e type="operand">U.0</e>
+          <e type="operand">12</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="200" width="140" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.1 := 4.7 k\u03a9", "h": "4655a894149375b8"}-->
+      <math>
+        <input>
+          <e type="operand">R.1</e>
+          <e type="operand">4.7</e>
+          <e type="operand" style="unit">kΩ</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="200" width="135" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.2 := 10 k\u03a9", "h": "62f59a5852718282"}-->
+      <math>
+        <input>
+          <e type="operand">R.2</e>
+          <e type="operand">10</e>
+          <e type="operand" style="unit">kΩ</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="240" width="122" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "I.0 := U.0/(R.1 + R.2)", "h": "a99f0d1b2dee6194"}-->
+      <math>
+        <input>
+          <e type="operand">I.0</e>
+          <e type="operand">U.0</e>
+          <e type="operand">R.1</e>
+          <e type="operand">R.2</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="240" width="150" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "I.0 = mA", "h": "ee9e807ba3d98697"}-->
+      <math>
+        <input>
+          <e type="operand">I.0</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">mA</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">0.000816326530612245</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="240" width="128" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "P.0 := U.0*I.0", "h": "e8d48262eb38a5ee"}-->
+      <math>
+        <input>
+          <e type="operand">P.0</e>
+          <e type="operand">U.0</e>
+          <e type="operand">I.0</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="576" top="240" width="160" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "P.0 = mW", "h": "76a1477ae83afeb0"}-->
+      <math>
+        <input>
+          <e type="operand">P.0</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">mW</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">0.00979591836734694</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="280" width="137" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "U.ud := U.0*R.2/(R.1 + R.2)", "h": "3feae6fdce8cdcd9"}-->
+      <math>
+        <input>
+          <e type="operand">U.ud</e>
+          <e type="operand">U.0</e>
+          <e type="operand">R.2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">R.1</e>
+          <e type="operand">R.2</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="280" width="149" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "U.ud =", "h": "8b8e9755149f24f5"}-->
+      <math>
+        <input>
+          <e type="operand">U.ud</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">8.16326530612245</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="280" width="124" height="36" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.p := recip(1/R.1 + 1/R.2)", "h": "ef4fa5ad91e10c03"}-->
+      <math>
+        <input>
+          <e type="operand">R.p</e>
+          <e type="operand">1</e>
+          <e type="operand">R.1</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand">1</e>
+          <e type="operand">R.2</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="function" args="1">recip</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="576" top="280" width="152" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.p = k\u03a9", "h": "5820d27da9eb7fee"}-->
+      <math>
+        <input>
+          <e type="operand">R.p</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">kΩ</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">3197.27891156463</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="344" width="722" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>2. RC-lavpasfilter – kompleks overføringsfunktion</p>
+        <p>───────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="392" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "C.1 := 100 nF", "h": "2170fffcc7d74199"}-->
+      <math>
+        <input>
+          <e type="operand">C.1</e>
+          <e type="operand">100</e>
+          <e type="operand" style="unit">nF</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="392" width="147" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "f.c := 1/(2*\u03c0*R.1*C.1)", "h": "7a8cdb90895a9604"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">π</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">R.1</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">C.1</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="392" width="165" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "f.c = Hz", "h": "53a29b5c2238273d"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">Hz</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">338.627538493394</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="432" width="235" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "H.RC(f) := 1/(1 + 1i*2*\u03c0*f*R.1*C.1)", "h": "a5dfa73bc1f65fea"}-->
+      <math>
+        <input>
+          <e type="operand">f</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">π</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">f</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">R.1</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">C.1</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="472" width="169" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "|H.RC(f.c)| =", "h": "db6a4c8467ef7805"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">abs</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.707106781186547</e>
+        </result>
+      </math>
+    </region>
+    <region left="280" top="472" width="227" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "arg(H.RC(f.c)) = deg", "h": "ac00f75620e4ce48"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">arg</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">°</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">0.785398163397448</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="512" width="317" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|H.RC(10*f.c)|) =", "h": "a559786b809439ca"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">10</e>
+          <e type="operand">f.c</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">20.0432137378264</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="544" width="190" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "H.RC(f.c) =", "h": "632763a44fc0b8a2"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="280" top="544" width="172" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Re(H.RC(f.c)) =", "h": "a76496af0cc23c25"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">Re</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.5</e>
+        </result>
+      </math>
+    </region>
+    <region left="520" top="544" width="186" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Im(H.RC(f.c)) =", "h": "917b3f182bf13dea"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">Im</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.5</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="576" width="1408" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Den kompleks konjugerede (skrives med streg over – i palette/tekst: conj) og fortegnet af realdelen:</p>
+      </text>
+    </region>
+    <region left="40" top="616" width="190" height="29" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "conj(H.RC(f.c)) =", "h": "b3648ecb7f96a5fe"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">conj</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="616" width="174" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "csgn(H.RC(f.c)) =", "h": "dcefa05f2f547f4e"}-->
+      <math>
+        <input>
+          <e type="operand">f.c</e>
+          <e type="function" args="1">H.RC</e>
+          <e type="function" args="1">csgn</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="656" width="360" height="300" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "bode", "ys": ["H.RC(f)"], "xs": [], "zs": [], "x": "f", "xmin": "10", "xmax": "1e5", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Bode-diagram for RC-led", "xlabel": "", "ylabel": "", "width": 360, "height": 300, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">H.RC</e>
+        </input>
+      </plot>
+    </region>
+    <region left="432" top="656" width="330" height="300" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "complex", "ys": ["H.RC(f)"], "xs": [], "zs": [], "x": "f", "xmin": "1", "xmax": "1e6", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "H(j\u03c9) i den komplekse plan", "xlabel": "", "ylabel": "", "width": 330, "height": 300, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">H.RC</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="976" width="624" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>3. Serie-RLC: resonans, godhed og impedans</p>
+        <p>────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="1032" width="125" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.3 := 20 \u03a9", "h": "5e2e18523ade0359"}-->
+      <math>
+        <input>
+          <e type="operand">R.3</e>
+          <e type="operand">20</e>
+          <e type="operand" style="unit">Ω</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="1032" width="139" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "L.1 := 10 mH", "h": "cd69083c794b5fff"}-->
+      <math>
+        <input>
+          <e type="operand">L.1</e>
+          <e type="operand">10</e>
+          <e type="operand" style="unit">mH</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="1032" width="132" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "C.2 := 10 uF", "h": "d9cbdda66bf38d87"}-->
+      <math>
+        <input>
+          <e type="operand">C.2</e>
+          <e type="operand">10</e>
+          <e type="operand" style="unit">μF</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1064" width="341" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Z(f) := R.3 + 1i*2*\u03c0*f*L.1 + 1/(1i*2*\u03c0*f*C.2)", "h": "1f822dc342c1002b"}-->
+      <math>
+        <input>
+          <e type="operand">f</e>
+          <e type="function" args="1">Z</e>
+          <e type="operand">R.3</e>
+          <e type="operand">1</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">π</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">f</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">L.1</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">π</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">f</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">C.2</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1104" width="157" height="36" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "f.0 := 1/(2*\u03c0*sqrt(L.1*C.2))", "h": "b50b78ffe4bc3014"}-->
+      <math>
+        <input>
+          <e type="operand">f.0</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">π</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">L.1</e>
+          <e type="operand">C.2</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="1104" width="166" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "f.0 = Hz", "h": "e91c458688ce6256"}-->
+      <math>
+        <input>
+          <e type="operand">f.0</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">Hz</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">503.29212104487</e>
+        </result>
+      </math>
+    </region>
+    <region left="416" top="1104" width="144" height="39" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Q := 1/R.3*sqrt(L.1/C.2)", "h": "cc0678ccf5545d44"}-->
+      <math>
+        <input>
+          <e type="operand">Q</e>
+          <e type="operand">1</e>
+          <e type="operand">R.3</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand">L.1</e>
+          <e type="operand">C.2</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="592" top="1104" width="118" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Q =", "h": "67503a5b55155d2c"}-->
+      <math>
+        <input>
+          <e type="operand">Q</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.58113883008419</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="1152" width="145" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "|Z(f.0)| =", "h": "2927b2d4e53aa7f7"}-->
+      <math>
+        <input>
+          <e type="operand">f.0</e>
+          <e type="function" args="1">Z</e>
+          <e type="function" args="1">abs</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">20.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="280" top="1152" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "|Z(2*f.0)| =", "h": "85cba369c00567d3"}-->
+      <math>
+        <input>
+          <e type="operand">2</e>
+          <e type="operand">f.0</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">Z</e>
+          <e type="function" args="1">abs</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">51.478150704935</e>
+        </result>
+      </math>
+    </region>
+    <region left="520" top="1152" width="256" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "arg(Z(2*f.0)) = deg", "h": "30b4bb44bfb67df4"}-->
+      <math>
+        <input>
+          <e type="operand">2</e>
+          <e type="operand">f.0</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">Z</e>
+          <e type="function" args="1">arg</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">°</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">1.17177759734354</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="1192" width="1394" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Smith-kortet viser impedansen normeret til Z0 = 50 Ω, når frekvensen gennemløbes. Polargrafen viser</p>
+        <p>|Z| som funktion af fasevinklen.</p>
+      </text>
+    </region>
+    <region left="40" top="1240" width="320" height="320" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "smith", "ys": ["Z(f)"], "xs": [], "zs": [], "x": "f", "xmin": "200", "xmax": "10000", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Smith-kort, serie-RLC", "xlabel": "", "ylabel": "", "width": 320, "height": 320, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">Z</e>
+        </input>
+      </plot>
+    </region>
+    <region left="384" top="1240" width="380" height="320" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["|Z(f)|"], "xs": [], "zs": [], "x": "f", "xmin": "100", "xmax": "1e4", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": true, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "|Z(f)| [\u03a9]", "xlabel": "", "ylabel": "", "width": 380, "height": 320, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">Z</e>
+          <e type="function" args="1">abs</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="1584" width="680" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>4. Transientrespons med Laplace-transformation</p>
+        <p>────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="1632" width="1268" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Et 2. ordens system med ω0 = 2 rad/s og ζ = 0,25. Trinresponset findes ved invers Laplace-</p>
+        <p>transformation.</p>
+      </text>
+    </region>
+    <region left="40" top="1688" width="156" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "G(s) := 4/(s^2 + s + 4)", "h": "1ba35b9bb562987b"}-->
+      <math>
+        <input>
+          <e type="operand" style="unit">s</e>
+          <e type="function" args="1">G</e>
+          <e type="operand">4</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">4</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1728" width="429" height="39" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ilaplace(G(s)/s, s, t) \u2192", "h": "51af129221285a7d"}-->
+      <math>
+        <input>
+          <e type="operand" style="unit">s</e>
+          <e type="function" args="1">G</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">t</e>
+          <e type="function" args="3">ilaplace</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="1776" width="277" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "laplace(exp(-2*t)*cos(3*t), t, s) \u2192", "h": "776c15d87833ca45"}-->
+      <math>
+        <input>
+          <e type="operand">2</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">t</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">exp</e>
+          <e type="operand">3</e>
+          <e type="operand">t</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">cos</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">t</e>
+          <e type="operand" style="unit">s</e>
+          <e type="function" args="3">laplace</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="1824" width="217" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "invlaplace(1/(s*(s + 1)), s, t) \u2192", "h": "6d743869063e4766"}-->
+      <math>
+        <input>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">t</e>
+          <e type="function" args="3">invlaplace</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="1864" width="374" height="43" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "y.step(t) := 1 - exp(-t/2)*(cos(sqrt(15)*t/2) + sin(sqrt(15)*t/2)/sqrt(15))", "h": "29f294070ca860c4"}-->
+      <math>
+        <input>
+          <e type="operand">t</e>
+          <e type="function" args="1">y.step</e>
+          <e type="operand">1</e>
+          <e type="operand">t</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">exp</e>
+          <e type="operand">15</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operand">t</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">cos</e>
+          <e type="operand">15</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operand">t</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">sin</e>
+          <e type="operand">15</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1912" width="420" height="240" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["y.step(t)", "1"], "xs": [], "zs": [], "x": "t", "xmin": "0", "xmax": "15", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Trinrespons", "xlabel": "", "ylabel": "", "width": 420, "height": 240, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">y.step</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="2184" width="806" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>5. RLC-transient med odesolve (SI-værdier uden enheder)</p>
+        <p>─────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="2232" width="1352" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Kondensatorladningen q(t) i en serie-RLC-kreds efter at 12 V tilsluttes: L·q'' + R·q' + q/C = U.</p>
+      </text>
+    </region>
+    <region left="40" top="2264" width="120" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "L.v := 0.01", "h": "61e714a9fd91c96f"}-->
+      <math>
+        <input>
+          <e type="operand">L.v</e>
+          <e type="operand">0.01</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="2264" width="106" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.v := 20", "h": "6eaa81ab85d7f761"}-->
+      <math>
+        <input>
+          <e type="operand">R.v</e>
+          <e type="operand">20</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="2264" width="166" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "C.v := 10e-6", "h": "9727a1b676260681"}-->
+      <math>
+        <input>
+          <e type="operand">C.v</e>
+          <e type="operand">10e-6</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="592" top="2264" width="107" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "U.v := 12", "h": "7650f8caeeb3e14f"}-->
+      <math>
+        <input>
+          <e type="operand">U.v</e>
+          <e type="operand">12</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="2304" width="654" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "q := odesolve(L.v*q''(t) + R.v*q'(t) + q(t)/C.v = U.v, q, t, 0, 0.01, q(0) = 0, q'(0) = 0)", "h": "c74fd4cd749fc242"}-->
+      <math>
+        <input>
+          <e type="operand">q</e>
+          <e type="operand">L.v</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">q''</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">R.v</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">q'</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">q</e>
+          <e type="operand">C.v</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">U.v</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">q</e>
+          <e type="operand">t</e>
+          <e type="operand">0</e>
+          <e type="operand">0.01</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">q</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">q'</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≡</e>
+          <e type="function" args="7">odesolve</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="2344" width="128" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "u.C(t) := q(t)/C.v", "h": "71061b3c0538646f"}-->
+      <math>
+        <input>
+          <e type="operand">t</e>
+          <e type="function" args="1">u.C</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">q</e>
+          <e type="operand">C.v</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="2344" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "u.C(0.002) =", "h": "8da76c2be984dd32"}-->
+      <math>
+        <input>
+          <e type="operand">0.002</e>
+          <e type="function" args="1">u.C</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">10.5919200920275</e>
+        </result>
+      </math>
+    </region>
+    <region left="520" top="2344" width="148" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "u.C(0.01) =", "h": "af98542091ff2f60"}-->
+      <math>
+        <input>
+          <e type="operand">0.01</e>
+          <e type="function" args="1">u.C</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">12.00009539092</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="2392" width="420" height="240" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["u.C(t)"], "xs": [], "zs": [], "x": "t", "xmin": "0", "xmax": "0.01", "y": "y", "ymin": "-5", "ymax": "5", "npts": 200, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Kondensatorsp\u00e6nding u_C(t) [V]", "xlabel": "", "ylabel": "", "width": 420, "height": 240, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">u.C</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="2656" width="638" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>6. Analoge filtre: Butterworth og Chebyshev</p>
+        <p>─────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="2704" width="1366" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>butterworth(fc, fs, Ac, As): fc = pasbåndskant [Hz] med dæmpning Ac [dB], fs = stopbåndskant [Hz]</p>
+        <p>med mindst As [dB]. Resultatet er en matrix med tæller- og nævnerkoefficienter [b, a]; række k er</p>
+        <p>koefficienten til s^k.</p>
+      </text>
+    </region>
+    <region left="40" top="2768" width="341" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "B := butterworth(1 kHz, 3 kHz, 1, 40)", "h": "df4cf17d2886db30"}-->
+      <math>
+        <input>
+          <e type="operand">B</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">40</e>
+          <e type="function" args="4">butterworth</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="2808" width="312" height="151" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "B =", "h": "d57ad08b9f4bb4cd"}-->
+      <math>
+        <input>
+          <e type="operand">B</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="2968" width="393" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "filterorder(\"butter\", 1 kHz, 3 kHz, 1, 40) =", "h": "ced0c6502342156e"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">butter</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">40</e>
+          <e type="function" args="5">filterorder</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">5.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3000" width="392" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "filterorder(\"cheby\", 1 kHz, 3 kHz, 1, 40) =", "h": "1db25f98bbeffb0b"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">cheby</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">40</e>
+          <e type="function" args="5">filterorder</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">4.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3040" width="343" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Ch := chebyshev(1 kHz, 3 kHz, 1, 40)", "h": "eb19de092fe122cc"}-->
+      <math>
+        <input>
+          <e type="operand">Ch</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">40</e>
+          <e type="function" args="4">chebyshev</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3072" width="538" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "tf(Ch, s) \u2192", "h": "5f428747215629a4"}-->
+      <math>
+        <input>
+          <e type="operand">Ch</e>
+          <e type="operand" style="unit">s</e>
+          <e type="function" args="2">tf</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="3120" width="304" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|freqs(B, 1 kHz)|) =", "h": "345c9e7e7913b8b3"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">B</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="2">freqs</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="3120" width="352" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|freqs(B, 3 kHz)|) =", "h": "0847bbb4fc944b98"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">B</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="2">freqs</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">41.8441562703772</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3152" width="415" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Ch.sos := chebyshev(1 kHz, 3 kHz, 1, 40, \"sos\")", "h": "2bdf0e3079b8f04a"}-->
+      <math>
+        <input>
+          <e type="operand">Ch.sos</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">40</e>
+          <e type="operand" style="string">sos</e>
+          <e type="function" args="5">chebyshev</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3184" width="515" height="50" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Ch.sos =", "h": "3affe1d50de5a565"}-->
+      <math>
+        <input>
+          <e type="operand">Ch.sos</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3248" width="352" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "HP := butterworth(3 kHz, 1 kHz, 1, 40)", "h": "da002f8cac577524"}-->
+      <math>
+        <input>
+          <e type="operand">HP</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">40</e>
+          <e type="function" args="4">butterworth</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3280" width="315" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|freqs(HP, 3 kHz)|) =", "h": "fc134f72f9813643"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">HP</e>
+          <e type="operand">3</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="2">freqs</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="3280" width="363" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|freqs(HP, 1 kHz)|) =", "h": "bb1be68b12556c60"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">HP</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">kHz</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="2">freqs</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">41.8441562703772</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3312" width="400" height="320" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "bode", "ys": ["freqs(B, f)", "freqs(Ch, f)", "freqs(HP, f)"], "xs": [], "zs": [], "x": "f", "xmin": "100", "xmax": "1e5", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Butterworth (r\u00f8d), Chebyshev (bl\u00e5), h\u00f8jpas (gr\u00f8n)", "xlabel": "", "ylabel": "", "width": 400, "height": 320, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">B</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">freqs</e>
+          <e type="operand">Ch</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">freqs</e>
+          <e type="operand">HP</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">freqs</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="464" top="3312" width="300" height="320" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "complex", "ys": ["polyroots(submatrix(B, 0, last(B), 1, 1))", "polyroots(submatrix(Ch, 0, last(Ch), 1, 1))"], "xs": [], "zs": [], "x": "t", "xmin": "0", "xmax": "6*\u03c0", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "points", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Poler i s-planen", "xlabel": "", "ylabel": "", "width": 300, "height": 320, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">B</e>
+          <e type="operand">0</e>
+          <e type="operand">B</e>
+          <e type="function" args="1">last</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">submatrix</e>
+          <e type="function" args="1">polyroots</e>
+          <e type="operand">Ch</e>
+          <e type="operand">0</e>
+          <e type="operand">Ch</e>
+          <e type="function" args="1">last</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">submatrix</e>
+          <e type="function" args="1">polyroots</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="3664" width="680" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>7. Digitalt filter via bilineær transformation</p>
+        <p>────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="3712" width="136" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "F.s := 48000", "h": "788ee94fd06bfc45"}-->
+      <math>
+        <input>
+          <e type="operand">F.s</e>
+          <e type="operand">48000</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="3712" width="197" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "D.z := bilinear(B, F.s)", "h": "d2f5a7d43e8b518f"}-->
+      <math>
+        <input>
+          <e type="operand">D.z</e>
+          <e type="operand">B</e>
+          <e type="operand">F.s</e>
+          <e type="function" args="2">bilinear</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3744" width="280" height="154" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "D.z =", "h": "b67fca2fabc9acab"}-->
+      <math>
+        <input>
+          <e type="operand">D.z</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3912" width="369" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|freqz(D.z, 1000, F.s)|) =", "h": "d94f196c741a7255"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">D.z</e>
+          <e type="operand">1000</e>
+          <e type="operand">F.s</e>
+          <e type="function" args="3">freqz</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.01283969452553</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3944" width="380" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "20*log10(|freqz(D.z, 3000, F.s)|) =", "h": "e13dcd74f4d7a9ed"}-->
+      <math>
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">D.z</e>
+          <e type="operand">3000</e>
+          <e type="operand">F.s</e>
+          <e type="function" args="3">freqz</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">42.4073113445634</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3984" width="480" height="240" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["20*log10(|freqz(D.z, f, F.s)|)", "20*log10(|freqs(B, f)|)"], "xs": [], "zs": [], "x": "f", "xmin": "100", "xmax": "20000", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "-80", "aymax": "5", "title": "Digital (r\u00f8d) og analog (bl\u00e5) amplituderespons [dB]", "xlabel": "", "ylabel": "", "width": 480, "height": 240, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">20</e>
+          <e type="operand">D.z</e>
+          <e type="operand">x</e>
+          <e type="operand">F.s</e>
+          <e type="function" args="3">freqz</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">20</e>
+          <e type="operand">B</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">freqs</e>
+          <e type="function" args="1">abs</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="4248" width="820" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>8. Stabilitet: Nyquist-diagram for en sløjfeforstærkning</p>
+        <p>──────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="4296" width="314" height="35" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "L.loop(\u03c9) := 2.5/((1i*\u03c9 + 1)*(1i*\u03c9/2 + 1)*(1i*\u03c9/4 + 1))", "h": "462ec9eb486e9fbf"}-->
+      <math>
+        <input>
+          <e type="operand">ω</e>
+          <e type="function" args="1">L.loop</e>
+          <e type="operand">2.5</e>
+          <e type="operand">1</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">ω</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">1</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">ω</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">ω</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">4</e>
+          <e type="operator" args="2">/</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="4344" width="317" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u03c9.180 := root(Im(L.loop(\u03c9)), \u03c9, 1, 10)", "h": "36f52d6067a5afaa"}-->
+      <math>
+        <input>
+          <e type="operand">ω.180</e>
+          <e type="operand">ω</e>
+          <e type="function" args="1">L.loop</e>
+          <e type="function" args="1">Im</e>
+          <e type="operand">ω</e>
+          <e type="operand">1</e>
+          <e type="operand">10</e>
+          <e type="function" args="4">root</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="384" top="4344" width="141" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u03c9.180 =", "h": "c3669b98e5091cd8"}-->
+      <math>
+        <input>
+          <e type="operand">ω.180</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">3.74165738677394</e>
+        </result>
+      </math>
+    </region>
+    <region left="552" top="4344" width="201" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "|L.loop(\u03c9.180)| =", "h": "b4c7c06441e8ffda"}-->
+      <math>
+        <input>
+          <e type="operand">ω.180</e>
+          <e type="function" args="1">L.loop</e>
+          <e type="function" args="1">abs</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.222222222222222</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="4376" width="1296" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Kurven omkranser ikke punktet −1, så den lukkede sløjfe er stabil (forstærkningsmargin &gt; 1).</p>
+      </text>
+    </region>
+    <region left="40" top="4416" width="380" height="300" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "nyquist", "ys": ["L.loop(\u03c9)"], "xs": [], "zs": [], "x": "\u03c9", "xmin": "0.01", "xmax": "100", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Nyquist-diagram", "xlabel": "", "ylabel": "", "width": 380, "height": 300, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">L.loop</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="4736" width="400" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>9. FFT af et firkantsignal</p>
+        <p>────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="4784" width="100" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "N := 64", "h": "4b0aaf92858990d1"}-->
+      <math>
+        <input>
+          <e type="operand">N</e>
+          <e type="operand">64</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="4784" width="152" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "k := 0 .. N - 1", "h": "0f1624a034e800ef"}-->
+      <math>
+        <input>
+          <e type="operand">k</e>
+          <e type="operand">0</e>
+          <e type="operand">N</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">-</e>
+          <e type="function" args="2">range</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="4784" width="209" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "x[k] := if(k < N/2, 1, -1)", "h": "3ab14afb8af47e90"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="operand">k</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">k</e>
+          <e type="operand">N</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">&lt;</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="function" args="3">if</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="4832" width="117" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "c := fft(x)", "h": "91feeef38a78c198"}-->
+      <math>
+        <input>
+          <e type="operand">c</e>
+          <e type="operand">x</e>
+          <e type="function" args="1">fft</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="4832" width="154" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "length(c) =", "h": "ab5b6f0f72adf2b9"}-->
+      <math>
+        <input>
+          <e type="operand">c</e>
+          <e type="function" args="1">length</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">33.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="408" top="4832" width="175" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "IFFT(FFT(x))[5] =", "h": "79e33e476ec1ebff"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">FFT</e>
+          <e type="function" args="1">IFFT</e>
+          <e type="operand">5</e>
+          <e type="operator" args="2">el</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="608" top="4832" width="142" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ifft(c)[40] =", "h": "07c32847a1cdc601"}-->
+      <math>
+        <input>
+          <e type="operand">c</e>
+          <e type="function" args="1">ifft</e>
+          <e type="operand">40</e>
+          <e type="operator" args="2">el</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="4864" width="133" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "C.f := cfft(x)", "h": "cd81e01781852b3f"}-->
+      <math>
+        <input>
+          <e type="operand">C.f</e>
+          <e type="operand">x</e>
+          <e type="function" args="1">cfft</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="4864" width="161" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "length(C.f) =", "h": "c82f292ab0f86ed9"}-->
+      <math>
+        <input>
+          <e type="operand">C.f</e>
+          <e type="function" args="1">length</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">64.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="416" top="4864" width="171" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Re(icfft(C.f)[3]) =", "h": "0cd2acebb7bae9fc"}-->
+      <math>
+        <input>
+          <e type="operand">C.f</e>
+          <e type="function" args="1">icfft</e>
+          <e type="operand">3</e>
+          <e type="operator" args="2">el</e>
+          <e type="function" args="1">Re</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="4896" width="232" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Re(ICFFT(CFFT(x))[3]) =", "h": "20500cd1f4944302"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">CFFT</e>
+          <e type="function" args="1">ICFFT</e>
+          <e type="operand">3</e>
+          <e type="operator" args="2">el</e>
+          <e type="function" args="1">Re</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="4936" width="186" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "|npfft(x)[1]| =", "h": "f24a46672c88ae7d"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">npfft</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">el</e>
+          <e type="function" args="1">abs</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">40.7600324941922</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="4936" width="229" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Re(npifft(npfft(x))[2]) =", "h": "4c004e42c2bf876c"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">npfft</e>
+          <e type="function" args="1">npifft</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">el</e>
+          <e type="function" args="1">Re</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="4968" width="114" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "j := 0 .. N/2", "h": "824f2a2ff1224a0f"}-->
+      <math>
+        <input>
+          <e type="operand">j</e>
+          <e type="operand">0</e>
+          <e type="operand">N</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="2">range</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="4968" width="104" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "A[j] := |c[j]|", "h": "bd3115fd79430ea5"}-->
+      <math>
+        <input>
+          <e type="operand">A</e>
+          <e type="operand">j</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">c</e>
+          <e type="operand">j</e>
+          <e type="operator" args="2">el</e>
+          <e type="function" args="1">abs</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="5008" width="340" height="220" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["x[k]"], "xs": [], "zs": [], "x": "k", "xmin": "-10", "xmax": "10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "step", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Firkantsignal x[k]", "xlabel": "", "ylabel": "", "width": 340, "height": 220, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">el</e>
+        </input>
+      </plot>
+    </region>
+    <region left="408" top="5008" width="340" height="220" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["A[j]"], "xs": [], "zs": [], "x": "j", "xmin": "-10", "xmax": "10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "stem", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "|fft(x)| \u2013 kun ulige harmoniske", "xlabel": "", "ylabel": "", "width": 340, "height": 220, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">A</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">el</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="5256" width="792" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>10. Diode i serie med modstand – arbejdspunkt med root</p>
+        <p>────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="5304" width="155" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "I.s := 1e-12", "h": "877d5a2225ed0746"}-->
+      <math>
+        <input>
+          <e type="operand">I.s</e>
+          <e type="operand">1e-12</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="5304" width="154" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "U.T := 0.02585", "h": "5b8cc2dde1692afe"}-->
+      <math>
+        <input>
+          <e type="operand">U.T</e>
+          <e type="operand">0.02585</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="408" top="5304" width="128" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.d := 1000", "h": "6f25061d601ff28d"}-->
+      <math>
+        <input>
+          <e type="operand">R.d</e>
+          <e type="operand">1000</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="576" top="5304" width="93" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "U.f := 5", "h": "89b61092535184ba"}-->
+      <math>
+        <input>
+          <e type="operand">U.f</e>
+          <e type="operand">5</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="5344" width="339" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "u.D := root(I.s*(exp(u/U.T) - 1) - (U.f - u)/R.d, u, 0, 1)", "h": "fce53bc105212a75"}-->
+      <math>
+        <input>
+          <e type="operand">u.D</e>
+          <e type="operand">I.s</e>
+          <e type="operand">u</e>
+          <e type="operand">U.T</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">exp</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">U.f</e>
+          <e type="operand">u</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">R.d</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">u</e>
+          <e type="operand">0</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">root</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="5384" width="125" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "u.D =", "h": "38e62e8282ec0f5e"}-->
+      <math>
+        <input>
+          <e type="operand">u.D</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.574147339189913</e>
+        </result>
+      </math>
+    </region>
+    <region left="280" top="5384" width="123" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "i.D := (U.f - u.D)/R.d", "h": "404c84a12c3bd303"}-->
+      <math>
+        <input>
+          <e type="operand">i.D</e>
+          <e type="operand">U.f</e>
+          <e type="operand">u.D</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">R.d</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="5384" width="119" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "i.D =", "h": "7af9c64a362156ee"}-->
+      <math>
+        <input>
+          <e type="operand">i.D</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.00442585266081009</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="5440" width="554" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>11. FM-spektrum med Bessel-funktioner</p>
+        <p>───────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="5496" width="1170" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Ved frekvensmodulation med modulationsindeks β er sidebåndenes amplituder Jn(n, β).</p>
+      </text>
+    </region>
+    <region left="40" top="5528" width="103" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u03b2 := 2.4", "h": "b5426c11f936d542"}-->
+      <math>
+        <input>
+          <e type="operand">β</e>
+          <e type="operand">2.4</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="5528" width="120" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "n := 0 .. 8", "h": "683b44f0f1b9249d"}-->
+      <math>
+        <input>
+          <e type="operand">n</e>
+          <e type="operand">0</e>
+          <e type="operand">8</e>
+          <e type="function" args="2">range</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="5528" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "J0(\u03b2) =", "h": "2de0780895479d16"}-->
+      <math>
+        <input>
+          <e type="operand">β</e>
+          <e type="function" args="1">J0</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.00250768329724386</e>
+        </result>
+      </math>
+    </region>
+    <region left="576" top="5528" width="134" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "J1(\u03b2) =", "h": "f2ecdffb291e5555"}-->
+      <math>
+        <input>
+          <e type="operand">β</e>
+          <e type="function" args="1">J1</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.520185268181931</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="5560" width="420" height="220" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "bar", "ys": ["|Jn(n, \u03b2)|"], "xs": [], "zs": [], "x": "n", "xmin": "-10", "xmax": "10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "bar", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "|Jn(n, \u03b2)|  (b\u00e6reb\u00f8lgen J0 er n\u00e6sten nul)", "xlabel": "", "ylabel": "", "width": 420, "height": 220, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="operand">β</e>
+          <e type="function" args="2">Jn</e>
+          <e type="function" args="1">abs</e>
+        </input>
+      </plot>
+    </region>
+  </regions>
+</worksheet>

@@ -1,0 +1,2855 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?application progid="MathcadDocument"?>
+<worksheet xmlns="http://schemas.mathsoft.com/worksheet30" xmlns:ml="http://schemas.mathsoft.com/math30" version="3.0.3">
+  <pointReleaseData />
+  <metadata>
+    <generator>Mathcad Professional 15.0</generator>
+    <userData />
+    <identityInfo />
+  </metadata>
+  <settings>
+    <presentation>
+      <textRendering default-font-style="Normal" text-equation-mode="false" />
+      <mathRendering equation-style="Variables" equation-color="#000" background-color="inherit" />
+      <operators multiplication="narrow-dot" derivative="derivative" literal-subscript="large" definition="colon-equal" global-definition="triple-equal" local-definition="left-arrow" equality="bold-equal" symbolic-evaluation="right-arrow" />
+      <mathFormat instance="general" />
+    </presentation>
+    <calculation>
+      <builtInVariables array-origin="0" convergence-tolerance="0.001" constraint-tolerance="0.001" random-seed="1" prn-precision="4" prn-colwidth="8" />
+      <calculationBehavior automatic-recalculation="true" matrix-strict-singularity-check="false" optimize-expressions="false" exact-boolean="true" strings-use-origin="false" zero-over-zero="0" />
+      <units>
+        <currentUnitSystem name="si" customized="false" />
+      </units>
+    </calculation>
+    <resultFormat>
+      <real display-style="auto-select" decimal-places="3" show-trailing-zeros="false" exponential-threshold="3" imaginary-value="i" fractions="decimal" group-digits="false" digit-grouping-symbol="," decimal-point-symbol="." />
+    </resultFormat>
+  </settings>
+  <pageModel>
+    <page width="612" height="792" />
+    <margins left="86.4" right="86.4" top="86.4" bottom="86.4" />
+    <header use-full-page-width="false" />
+    <footer use-full-page-width="false" />
+  </pageModel>
+  <regions>
+    <region region-id="0" left="40.0" top="16.0" width="1030.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">MATEMATIK – ALGEBRA, ANALYSE, KOMPLEKSE TAL, TRANSFORMATIONER OG MATRICER</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">════════════════════════════════════════════════════════════</p>
+      </text>
+    </region>
+    <region region-id="1" left="40.0" top="72.0" width="1338.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Ligningsløsning, grænseværdier, differential- og integralregning, komplekse funktioner og</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">kurveintegraler, Laplace-, Fourier- og z-transformationer, lineær algebra og specialfunktioner.</p>
+      </text>
+    </region>
+    <region region-id="2" left="40.0" top="136.0" width="372.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">1. Elementære funktioner</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">──────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="3" left="40.0" top="184.0" width="134" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sin(\u03c0/6) =", "h": "db885bc0980740ea"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">sin</ml:id>
+            <ml:apply>
+              <ml:div />
+              <ml:id xml:space="preserve">π</ml:id>
+              <ml:real>6</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="4" left="200.0" top="184.0" width="138" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cos(\u03c0/3) =", "h": "bd62016e06bde0a2"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cos</ml:id>
+            <ml:apply>
+              <ml:div />
+              <ml:id xml:space="preserve">π</ml:id>
+              <ml:real>3</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="5" left="368.0" top="184.0" width="121" height="27" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "tan(\u03c0/4) =", "h": "2a3e0a0152194b5a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">tan</ml:id>
+            <ml:apply>
+              <ml:div />
+              <ml:id xml:space="preserve">π</ml:id>
+              <ml:real>4</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="6" left="520.0" top="184.0" width="119" height="27" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cot(\u03c0/4) =", "h": "5e454a1dd3974bf3"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cot</ml:id>
+            <ml:apply>
+              <ml:div />
+              <ml:id xml:space="preserve">π</ml:id>
+              <ml:real>4</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="7" left="664.0" top="184.0" width="122" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sec(0) =", "h": "5201bedc9470d05f"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">sec</ml:id>
+            <ml:real>0</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="8" left="40.0" top="224.0" width="121" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "csc(\u03c0/2) =", "h": "60826147bed24205"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">csc</ml:id>
+            <ml:apply>
+              <ml:div />
+              <ml:id xml:space="preserve">π</ml:id>
+              <ml:real>2</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="9" left="40.0" top="264.0" width="189" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "asin(0.5) = deg", "h": "3188fa4a0d2b8e34"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">asin</ml:id>
+            <ml:real>0.5</ml:real>
+          </ml:apply>
+          <ml:unitOverride>
+            <ml:id xml:space="preserve" labels="UNIT">deg</ml:id>
+          </ml:unitOverride>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="10" left="256.0" top="264.0" width="193" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "acos(0.5) = deg", "h": "642c7841f1ed63eb"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">acos</ml:id>
+            <ml:real>0.5</ml:real>
+          </ml:apply>
+          <ml:unitOverride>
+            <ml:id xml:space="preserve" labels="UNIT">deg</ml:id>
+          </ml:unitOverride>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="11" left="480.0" top="264.0" width="177" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "atan(1) = deg", "h": "df8bbb46dd9bbf75"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">atan</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+          <ml:unitOverride>
+            <ml:id xml:space="preserve" labels="UNIT">deg</ml:id>
+          </ml:unitOverride>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="12" left="40.0" top="296.0" width="175" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "acot(1) = deg", "h": "9ae18fa7ccb862b4"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">acot</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+          <ml:unitOverride>
+            <ml:id xml:space="preserve" labels="UNIT">deg</ml:id>
+          </ml:unitOverride>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="13" left="40.0" top="336.0" width="230" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "atan2(-1, 1) = deg", "h": "ab605ab5f0c9785f"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">atan2</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:neg />
+                <ml:real>1</ml:real>
+              </ml:apply>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+          <ml:unitOverride>
+            <ml:id xml:space="preserve" labels="UNIT">deg</ml:id>
+          </ml:unitOverride>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="14" left="40.0" top="368.0" width="165" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sinh(1) =", "h": "c71778690668c6e3"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">sinh</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="15" left="232.0" top="368.0" width="169" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cosh(1) =", "h": "e62f67f8b308eb3e"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cosh</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="16" left="432.0" top="368.0" width="169" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "tanh(1) =", "h": "8fa3cde53085e81e"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">tanh</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="17" left="40.0" top="400.0" width="173" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "asinh(1) =", "h": "8b8965262ea41758"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">asinh</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="18" left="520.0" top="400.0" width="177" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "acosh(2) =", "h": "0d214a8d7bb8c8c1"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">acosh</ml:id>
+            <ml:real>2</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="19" left="40.0" top="440.0" width="192" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "atanh(0.5) =", "h": "61fdcdf3134c34f4"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">atanh</ml:id>
+            <ml:real>0.5</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="20" left="40.0" top="472.0" width="123" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "exp(1) =", "h": "b8ec7d6141b12616"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">exp</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="21" left="192.0" top="472.0" width="157" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ln(10) =", "h": "ba012bfc608eb856"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ln</ml:id>
+            <ml:real>10</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="22" left="376.0" top="472.0" width="167" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "log10(1000) =", "h": "b5cd832e7a630c77"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">log10</ml:id>
+            <ml:real>1000</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="23" left="568.0" top="472.0" width="127" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "log(8, 2) =", "h": "19a66957bd58e515"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">log</ml:id>
+            <ml:sequence>
+              <ml:real>8</ml:real>
+              <ml:real>2</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="24" left="40.0" top="512.0" width="123" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "e^2 =", "h": "b7e4ba30a9cf58ed"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:pow />
+            <ml:id xml:space="preserve">e</ml:id>
+            <ml:real>2</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="25" left="40.0" top="544.0" width="129" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sqrt(2) =", "h": "ed739a36b9ed3a81"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:sqrt />
+            <ml:real>2</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="26" left="200.0" top="544.0" width="131" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cbrt(-27) =", "h": "4cfbcebc7a8e6472"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cbrt</ml:id>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>27</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="27" left="352.0" top="544.0" width="103" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "nthroot(4, 81) =", "h": "60623d53a9e6a448"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:nthRoot />
+            <ml:real>4</ml:real>
+            <ml:real>81</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="28" left="488.0" top="544.0" width="114" height="30" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "recip(8) =", "h": "350ede872cef80e0"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">recip</ml:id>
+            <ml:real>8</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="29" left="632.0" top="544.0" width="139" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "|-3.5| =", "h": "7c1a39cc8c0b274c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:absval />
+            <ml:apply>
+              <ml:neg />
+              <ml:real>3.5</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="30" left="40.0" top="592.0" width="107" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "abs(-2) =", "h": "45ac82a5100403da"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:absval />
+            <ml:apply>
+              <ml:neg />
+              <ml:real>2</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="31" left="40.0" top="624.0" width="107" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "floor(2.7) =", "h": "8244444665ef2120"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">floor</ml:id>
+            <ml:real>2.7</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="32" left="176.0" top="624.0" width="107" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ceil(2.2) =", "h": "dfb6e4ec594d3cab"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ceil</ml:id>
+            <ml:real>2.2</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="33" left="312.0" top="624.0" width="223" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "round(2.567, 2) =", "h": "ca43826fe20ef3ae"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">round</ml:id>
+            <ml:sequence>
+              <ml:real>2.567</ml:real>
+              <ml:real>2</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="34" left="560.0" top="624.0" width="179" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "trunc(-2.7) =", "h": "25fed88840cd1fbc"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">trunc</ml:id>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>2.7</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="35" left="40.0" top="656.0" width="147" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "mod(17, 5) =", "h": "5d21219ef78e8335"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">mod</ml:id>
+            <ml:sequence>
+              <ml:real>17</ml:real>
+              <ml:real>5</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="36" left="40.0" top="696.0" width="154" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sign(-4) =", "h": "70ed147ffd52fc26"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">sign</ml:id>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>4</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="37" left="40.0" top="728.0" width="168" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "max(3, 7, 1) =", "h": "0d085681a7b090cb"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">max</ml:id>
+            <ml:sequence>
+              <ml:real>3</ml:real>
+              <ml:real>7</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="38" left="240.0" top="728.0" width="157" height="71" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "min([4; 2; 8]) =", "h": "fa2431fbf71e2db0"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">min</ml:id>
+            <ml:matrix rows="3" cols="1">
+              <ml:real>4</ml:real>
+              <ml:real>2</ml:real>
+              <ml:real>8</ml:real>
+            </ml:matrix>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="39" left="424.0" top="728.0" width="203" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "if(2 > 1, 10, 20) =", "h": "1c32cb3ae2617237"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">if</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:greaterThan />
+                <ml:real>2</ml:real>
+                <ml:real>1</ml:real>
+              </ml:apply>
+              <ml:real>10</ml:real>
+              <ml:real>20</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="40" left="656.0" top="728.0" width="109" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "5! =", "h": "59e309d13a582102"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:factorial />
+            <ml:real>5</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="41" left="40.0" top="824.0" width="400.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">2. Ligninger og polynomier</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">────────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="42" left="40.0" top="880.0" width="337" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "solve(x^3 - 6*x^2 + 11*x - 6, x) =", "h": "ffcbe8f1d555648d"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">solve</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:minus />
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:minus />
+                    <ml:apply>
+                      <ml:pow />
+                      <ml:id xml:space="preserve">x</ml:id>
+                      <ml:real>3</ml:real>
+                    </ml:apply>
+                    <ml:apply>
+                      <ml:mult />
+                      <ml:real>6</ml:real>
+                      <ml:apply>
+                        <ml:pow />
+                        <ml:id xml:space="preserve">x</ml:id>
+                        <ml:real>2</ml:real>
+                      </ml:apply>
+                    </ml:apply>
+                  </ml:apply>
+                  <ml:apply>
+                    <ml:mult />
+                    <ml:real>11</ml:real>
+                    <ml:id xml:space="preserve">x</ml:id>
+                  </ml:apply>
+                </ml:apply>
+                <ml:real>6</ml:real>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="43" left="408.0" top="880.0" width="336" height="90" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "solve(x^4 + 1, x) =", "h": "3cd0bcfa8c8fb426"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">solve</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:plus />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">x</ml:id>
+                  <ml:real>4</ml:real>
+                </ml:apply>
+                <ml:real>1</ml:real>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="44" left="40.0" top="976.0" width="396" height="68" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "solve(a*x^2 + b*x + c, x) \u2192", "h": "f97448f1ddf3ff31"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">solve</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:plus />
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:mult />
+                    <ml:id xml:space="preserve">a</ml:id>
+                    <ml:apply>
+                      <ml:pow />
+                      <ml:id xml:space="preserve">x</ml:id>
+                      <ml:real>2</ml:real>
+                    </ml:apply>
+                  </ml:apply>
+                  <ml:apply>
+                    <ml:mult />
+                    <ml:id xml:space="preserve">b</ml:id>
+                    <ml:id xml:space="preserve">x</ml:id>
+                  </ml:apply>
+                </ml:apply>
+                <ml:id xml:space="preserve">c</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="45" left="40.0" top="1056.0" width="270" height="26" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "solve(exp(x) == 3*x, x) =", "h": "3934607617456372"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">solve</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:equal />
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:id xml:space="preserve">x</ml:id>
+                </ml:apply>
+                <ml:apply>
+                  <ml:mult />
+                  <ml:real>3</ml:real>
+                  <ml:id xml:space="preserve">x</ml:id>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="46" left="400.0" top="1056.0" width="292" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "root(cos(x) - x, x, 0, 1) =", "h": "764fccf803b39102"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">root</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:minus />
+                <ml:apply>
+                  <ml:id xml:space="preserve">cos</ml:id>
+                  <ml:id xml:space="preserve">x</ml:id>
+                </ml:apply>
+                <ml:id xml:space="preserve">x</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+              <ml:real>0</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="47" left="40.0" top="1088.0" width="86" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "x := 2", "h": "9960821a7766c161"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">x</ml:id>
+          <ml:real>2</ml:real>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="48" left="400.0" top="1088.0" width="272" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "root(x^3 - 2*x - 5, x) =", "h": "7d40db3ec69892b4"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">root</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:minus />
+                <ml:apply>
+                  <ml:minus />
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">x</ml:id>
+                    <ml:real>3</ml:real>
+                  </ml:apply>
+                  <ml:apply>
+                    <ml:mult />
+                    <ml:real>2</ml:real>
+                    <ml:id xml:space="preserve">x</ml:id>
+                  </ml:apply>
+                </ml:apply>
+                <ml:real>5</ml:real>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="49" left="40.0" top="1128.0" width="234" height="94" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "polyroots([-6; 11; -6; 1]) =", "h": "a446f1c93deab928"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">polyroots</ml:id>
+            <ml:matrix rows="4" cols="1">
+              <ml:apply>
+                <ml:neg />
+                <ml:real>6</ml:real>
+              </ml:apply>
+              <ml:real>11</ml:real>
+              <ml:apply>
+                <ml:neg />
+                <ml:real>6</ml:real>
+              </ml:apply>
+              <ml:real>1</ml:real>
+            </ml:matrix>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="50" left="304.0" top="1128.0" width="348" height="47" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "polydiv(x^3 - 1, x - 1, x) \u2192", "h": "2200c94fa860a671"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">polydiv</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:minus />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">x</ml:id>
+                  <ml:real>3</ml:real>
+                </ml:apply>
+                <ml:real>1</ml:real>
+              </ml:apply>
+              <ml:apply>
+                <ml:minus />
+                <ml:id xml:space="preserve">x</ml:id>
+                <ml:real>1</ml:real>
+              </ml:apply>
+              <ml:id xml:space="preserve">x</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="51" left="40.0" top="1232.0" width="291" height="94" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "polydiv([-1; 0; 0; 1], [-1; 1]) =", "h": "30478adba03bc8cc"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">polydiv</ml:id>
+            <ml:sequence>
+              <ml:matrix rows="4" cols="1">
+                <ml:apply>
+                  <ml:neg />
+                  <ml:real>1</ml:real>
+                </ml:apply>
+                <ml:real>0</ml:real>
+                <ml:real>0</ml:real>
+                <ml:real>1</ml:real>
+              </ml:matrix>
+              <ml:matrix rows="2" cols="1">
+                <ml:apply>
+                  <ml:neg />
+                  <ml:real>1</ml:real>
+                </ml:apply>
+                <ml:real>1</ml:real>
+              </ml:matrix>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="52" left="40.0" top="1352.0" width="708.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">3. Grænseværdier, differentiation og integration</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">──────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="53" left="40.0" top="1400.0" width="130" height="37" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "limit(sin(t)/t, t, 0) \u2192", "h": "43a4790cf779769a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">limit</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:apply>
+                  <ml:id xml:space="preserve">sin</ml:id>
+                  <ml:id xml:space="preserve">t</ml:id>
+                </ml:apply>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">t</ml:id>
+              <ml:real>0</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="54" left="280.0" top="1400.0" width="160" height="35" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "limit((1 + 1/n)^n, n, \u221e) \u2192", "h": "032d8ec19065efb5"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">limit</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:pow />
+                <ml:parens>
+                  <ml:apply>
+                    <ml:plus />
+                    <ml:real>1</ml:real>
+                    <ml:apply>
+                      <ml:div />
+                      <ml:real>1</ml:real>
+                      <ml:id xml:space="preserve">n</ml:id>
+                    </ml:apply>
+                  </ml:apply>
+                </ml:parens>
+                <ml:id xml:space="preserve">n</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">n</ml:id>
+              <ml:id xml:space="preserve">∞</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="55" left="520.0" top="1400.0" width="125" height="35" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "limit(1/t, t, 0, \"left\") \u2192", "h": "229f24eb54ca765e"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">limit</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">t</ml:id>
+              <ml:real>0</ml:real>
+              <ml:str>left</ml:str>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="56" left="40.0" top="1448.0" width="207" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "diff(sin(t)^2, t) \u2192", "h": "c6ffbbb7949b4bd2"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:derivative />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:pow />
+                <ml:apply>
+                  <ml:id xml:space="preserve">sin</ml:id>
+                  <ml:id xml:space="preserve">t</ml:id>
+                </ml:apply>
+                <ml:real>2</ml:real>
+              </ml:apply>
+            </ml:lambda>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="57" left="280.0" top="1448.0" width="154" height="34" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "diff(t^5, t, 3) \u2192", "h": "ed4a9eeb997de21d"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:nthDerivative />
+            <ml:real>3</ml:real>
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:pow />
+                <ml:id xml:space="preserve">t</ml:id>
+                <ml:real>5</ml:real>
+              </ml:apply>
+            </ml:lambda>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="58" left="520.0" top="1448.0" width="206" height="30" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "pdiff(u^2*v^3, v) \u2192", "h": "92ade195a39bab15"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">pdiff</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:mult />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">u</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">v</ml:id>
+                  <ml:real>3</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">v</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="59" left="40.0" top="1496.0" width="156" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "f(t) := t^3 - 2*t", "h": "5c847244a3ff8d63"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:function>
+            <ml:id xml:space="preserve">f</ml:id>
+            <ml:boundVars>
+              <ml:id xml:space="preserve">t</ml:id>
+            </ml:boundVars>
+          </ml:function>
+          <ml:apply>
+            <ml:minus />
+            <ml:apply>
+              <ml:pow />
+              <ml:id xml:space="preserve">t</ml:id>
+              <ml:real>3</ml:real>
+            </ml:apply>
+            <ml:apply>
+              <ml:mult />
+              <ml:real>2</ml:real>
+              <ml:id xml:space="preserve">t</ml:id>
+            </ml:apply>
+          </ml:apply>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="60" left="400.0" top="1496.0" width="165" height="30" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "diff(f(t), t) \u2192", "h": "64ed4f586e2116eb"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:derivative />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:id xml:space="preserve">f</ml:id>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:apply>
+            </ml:lambda>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="61" left="40.0" top="1536.0" width="164" height="37" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "int(t^2*exp(-t), t, 0, \u221e) \u2192", "h": "f0553c23ae09e410"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:integral auto-algorithm="true" algorithm="adaptive" />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:mult />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">t</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:apply>
+                    <ml:neg />
+                    <ml:id xml:space="preserve">t</ml:id>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>0</ml:real>
+              <ml:id xml:space="preserve">∞</ml:id>
+            </ml:bounds>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="62" left="280.0" top="1536.0" width="164" height="37" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "int(exp(-t^2), t, -\u221e, \u221e) \u2192", "h": "b631301e84194a12"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:integral auto-algorithm="true" algorithm="adaptive" />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:id xml:space="preserve">exp</ml:id>
+                <ml:apply>
+                  <ml:neg />
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">t</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:apply>
+                <ml:neg />
+                <ml:id xml:space="preserve">∞</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">∞</ml:id>
+            </ml:bounds>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="63" left="520.0" top="1536.0" width="181" height="43" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "int(1/(1 + t^2), t, 0, 1) =", "h": "516967f6bb128c24"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:integral auto-algorithm="true" algorithm="adaptive" />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:real>1</ml:real>
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">t</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>0</ml:real>
+              <ml:real>1</ml:real>
+            </ml:bounds>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="64" left="40.0" top="1584.0" width="116" height="51" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sum(1/k^2, k, 1, \u221e) \u2192", "h": "34c013ae3552e057"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:summation />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">k</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">k</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>1</ml:real>
+              <ml:id xml:space="preserve">∞</ml:id>
+            </ml:bounds>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="65" left="224.0" top="1584.0" width="182" height="54" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sum(k, k, 1, 100) =", "h": "f1108dba16b185f1"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:summation />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">k</ml:id>
+              </ml:boundVars>
+              <ml:id xml:space="preserve">k</ml:id>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>1</ml:real>
+              <ml:real>100</ml:real>
+            </ml:bounds>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="66" left="432.0" top="1584.0" width="127" height="54" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "product(k, k, 1, 6) =", "h": "d11cc3060c2b8087"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:product />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">k</ml:id>
+              </ml:boundVars>
+              <ml:id xml:space="preserve">k</ml:id>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>1</ml:real>
+              <ml:real>6</ml:real>
+            </ml:bounds>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="67" left="592.0" top="1584.0" width="194" height="54" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "product(1 + 1/k^2, k, 1, 50) =", "h": "d99c7939c1bb95f8"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:product />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">k</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:plus />
+                <ml:real>1</ml:real>
+                <ml:apply>
+                  <ml:div />
+                  <ml:real>1</ml:real>
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">k</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>1</ml:real>
+              <ml:real>50</ml:real>
+            </ml:bounds>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="68" left="40.0" top="1664.0" width="260.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">4. Komplekse tal</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">──────────────────</p>
+      </text>
+    </region>
+    <region region-id="69" left="40.0" top="1712.0" width="121" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "z := 3 + 4i", "h": "9c060a6916eba21c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">z</ml:id>
+          <ml:apply>
+            <ml:plus />
+            <ml:real>3</ml:real>
+            <ml:imag symbol="i">4</ml:imag>
+          </ml:apply>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="70" left="192.0" top="1712.0" width="110" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Re(z) =", "h": "0963982ca85b14be"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Re</ml:id>
+            <ml:id xml:space="preserve">z</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="71" left="328.0" top="1712.0" width="110" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Im(z) =", "h": "6b673c81913c660a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Im</ml:id>
+            <ml:id xml:space="preserve">z</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="72" left="464.0" top="1712.0" width="82" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "|z| =", "h": "7819e428febe6fae"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:absval />
+            <ml:id xml:space="preserve">z</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="73" left="576.0" top="1712.0" width="194" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "arg(z) = deg", "h": "4797e6dde46c3166"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">arg</ml:id>
+            <ml:id xml:space="preserve">z</ml:id>
+          </ml:apply>
+          <ml:unitOverride>
+            <ml:id xml:space="preserve" labels="UNIT">deg</ml:id>
+          </ml:unitOverride>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="74" left="40.0" top="1752.0" width="112" height="26" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "conj(z) =", "h": "c91d87788a67d2a7"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">conj</ml:id>
+            <ml:id xml:space="preserve">z</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="75" left="40.0" top="1784.0" width="145" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "z^2 =", "h": "c0bc81f2d0af2902"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:pow />
+            <ml:id xml:space="preserve">z</ml:id>
+            <ml:real>2</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="76" left="216.0" top="1784.0" width="127" height="27" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sqrt(z) =", "h": "0475326005aa36ff"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:sqrt />
+            <ml:id xml:space="preserve">z</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="77" left="368.0" top="1784.0" width="118" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "exp(1i*\u03c0) =", "h": "4f54e599762680ab"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">exp</ml:id>
+            <ml:apply>
+              <ml:mult />
+              <ml:imag symbol="i">1</ml:imag>
+              <ml:id xml:space="preserve">π</ml:id>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="78" left="512.0" top="1784.0" width="165" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ln(-1) =", "h": "42880578797aa930"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ln</ml:id>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>1</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="79" left="40.0" top="1824.0" width="194" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "csgn(-2 + 1i) =", "h": "5950625b048e57cf"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">csgn</ml:id>
+            <ml:apply>
+              <ml:plus />
+              <ml:apply>
+                <ml:neg />
+                <ml:real>2</ml:real>
+              </ml:apply>
+              <ml:imag symbol="i">1</ml:imag>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="80" left="40.0" top="1856.0" width="764.0" height="24.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Komplekse rødder af enheden vist i den komplekse plan:</p>
+      </text>
+    </region>
+    <region region-id="81" left="40.0" top="1896.0" width="209" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "\u03c1 := solve(w^7 - 1, w)", "h": "4bd245bc95befae3"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">ρ</ml:id>
+          <ml:apply>
+            <ml:id xml:space="preserve">solve</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:minus />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">w</ml:id>
+                  <ml:real>7</ml:real>
+                </ml:apply>
+                <ml:real>1</ml:real>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="82" left="40.0" top="1936.0" width="300" height="300" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "complex", "ys": ["\u03c1", "exp(1i*t)"], "xs": [], "zs": [], "x": "t", "xmin": "0", "xmax": "2*\u03c0", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "linepoints", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Syvende enhedsr\u00f8dder", "xlabel": "", "ylabel": "", "width": 300, "height": 300, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (Kompleks plan (Argand)): ρ; exp(1i*t)]</p>
+      </text>
+    </region>
+    <region region-id="83" left="368.0" top="1936.0" width="360" height="300" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "complex", "ys": ["(1 + 1i*t)^2", "exp((0.2 + 1i)*t)"], "xs": [], "zs": [], "x": "t", "xmin": "-2", "xmax": "3", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Kurver i den komplekse plan", "xlabel": "", "ylabel": "", "width": 360, "height": 300, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (Kompleks plan (Argand)): (1 + 1i*t)^2; exp((0.2 + 1i)*t)]</p>
+      </text>
+    </region>
+    <region region-id="84" left="40.0" top="2256.0" width="596.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">5. Komplekse kurveintegraler og residuer</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">──────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="85" left="40.0" top="2304.0" width="1352.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">int med komplekse grænser integrerer langs den rette linje; cint integrerer mod uret rundt om en</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">cirkel; pathint følger en polygon gennem punkterne i en vektor.</p>
+      </text>
+    </region>
+    <region region-id="86" left="40.0" top="2360.0" width="173" height="40" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "int(1/w, w, 1, 1i) =", "h": "00c0f8a69330f5aa"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:integral auto-algorithm="true" algorithm="adaptive" />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">w</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:id xml:space="preserve">w</ml:id>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>1</ml:real>
+              <ml:imag symbol="i">1</ml:imag>
+            </ml:bounds>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="87" left="400.0" top="2360.0" width="141" height="40" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "int(1/w, w, 1, 1i) \u2192", "h": "9f1e82d713333356"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:integral auto-algorithm="true" algorithm="adaptive" />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">w</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:id xml:space="preserve">w</ml:id>
+              </ml:apply>
+            </ml:lambda>
+            <ml:bounds>
+              <ml:real>1</ml:real>
+              <ml:imag symbol="i">1</ml:imag>
+            </ml:bounds>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="88" left="40.0" top="2408.0" width="217" height="35" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cint(1/w, w, 0, 1) \u2192", "h": "16446cb2a4556a3a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cint</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:id xml:space="preserve">w</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:real>0</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="89" left="288.0" top="2408.0" width="307" height="35" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cint(exp(w)/(w^2 + 1), w, 0, 2) \u2192", "h": "51af3970a174c227"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cint</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:id xml:space="preserve">w</ml:id>
+                </ml:apply>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">w</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                  <ml:real>1</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:real>0</ml:real>
+              <ml:real>2</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="90" left="40.0" top="2456.0" width="249" height="35" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cint(exp(w)/(w^2 + 1), w, 0, 2) =", "h": "2579aded54b90acf"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cint</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:id xml:space="preserve">w</ml:id>
+                </ml:apply>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">w</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                  <ml:real>1</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:real>0</ml:real>
+              <ml:real>2</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="91" left="40.0" top="2496.0" width="308" height="35" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cint(w^2, w, 0, 1) =", "h": "be504f4433ea5ca8"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cint</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:pow />
+                <ml:id xml:space="preserve">w</ml:id>
+                <ml:real>2</ml:real>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:real>0</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="92" left="400.0" top="2496.0" width="309" height="117" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "pathint(conj(w), w, [0; 1; 1 + 1i; 1i; 0]) =", "h": "15d4cb3d70ac7da6"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">pathint</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:id xml:space="preserve">conj</ml:id>
+                <ml:id xml:space="preserve">w</ml:id>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:matrix rows="5" cols="1">
+                <ml:real>0</ml:real>
+                <ml:real>1</ml:real>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:real>1</ml:real>
+                  <ml:imag symbol="i">1</ml:imag>
+                </ml:apply>
+                <ml:imag symbol="i">1</ml:imag>
+                <ml:real>0</ml:real>
+              </ml:matrix>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="93" left="40.0" top="2624.0" width="161" height="33" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "residue(exp(w)/w^3, w, 0) \u2192", "h": "4d0b81dd73ec54b1"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">residue</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:id xml:space="preserve">w</ml:id>
+                </ml:apply>
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">w</ml:id>
+                  <ml:real>3</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:real>0</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="94" left="400.0" top="2624.0" width="199" height="32" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "residue(1/(w^2 + 4), w, 2i) \u2192", "h": "0b303edb57b67fb3"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">residue</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">w</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                  <ml:real>4</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">w</ml:id>
+              <ml:imag symbol="i">2</ml:imag>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="95" left="40.0" top="2688.0" width="414.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">6. Integraltransformationer</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">─────────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="96" left="40.0" top="2736.0" width="202" height="33" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "laplace(t^2*exp(-a*t), t, s) \u2192", "h": "8cf4f3549919aa01"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">laplace</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:mult />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">t</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:apply>
+                    <ml:mult />
+                    <ml:apply>
+                      <ml:neg />
+                      <ml:id xml:space="preserve">a</ml:id>
+                    </ml:apply>
+                    <ml:id xml:space="preserve">t</ml:id>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">t</ml:id>
+              <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="97" left="400.0" top="2736.0" width="323" height="32" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ilaplace((s + 3)/((s + 1)*(s + 2)), s, t) \u2192", "h": "95c1c5395ca151ec"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ilaplace</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:apply>
+                  <ml:plus />
+                  <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+                  <ml:real>3</ml:real>
+                </ml:apply>
+                <ml:apply>
+                  <ml:mult />
+                  <ml:parens>
+                    <ml:apply>
+                      <ml:plus />
+                      <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+                      <ml:real>1</ml:real>
+                    </ml:apply>
+                  </ml:parens>
+                  <ml:parens>
+                    <ml:apply>
+                      <ml:plus />
+                      <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+                      <ml:real>2</ml:real>
+                    </ml:apply>
+                  </ml:parens>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+              <ml:id xml:space="preserve">t</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="98" left="40.0" top="2776.0" width="248" height="33" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "invlaplace(1/(s^2 + 2*s + 5), s, t) \u2192", "h": "87a7712f97b97f9a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">invlaplace</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:real>1</ml:real>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:plus />
+                    <ml:apply>
+                      <ml:pow />
+                      <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+                      <ml:real>2</ml:real>
+                    </ml:apply>
+                    <ml:apply>
+                      <ml:mult />
+                      <ml:real>2</ml:real>
+                      <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+                    </ml:apply>
+                  </ml:apply>
+                  <ml:real>5</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+              <ml:id xml:space="preserve">t</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="99" left="400.0" top="2776.0" width="227" height="32" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "laplace(sin(\u03c9.0*t)) \u2192", "h": "beb70bea4bc60be3"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">laplace</ml:id>
+            <ml:apply>
+              <ml:id xml:space="preserve">sin</ml:id>
+              <ml:apply>
+                <ml:mult />
+                <ml:id xml:space="preserve" subscript="0">ω</ml:id>
+                <ml:id xml:space="preserve">t</ml:id>
+              </ml:apply>
+            </ml:apply>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="100" left="40.0" top="2816.0" width="159" height="32" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "fourier(exp(-|t|), t, \u03c9) \u2192", "h": "8494388c76bcac20"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">fourier</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:id xml:space="preserve">exp</ml:id>
+                <ml:apply>
+                  <ml:neg />
+                  <ml:apply>
+                    <ml:absval />
+                    <ml:id xml:space="preserve">t</ml:id>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">t</ml:id>
+              <ml:id xml:space="preserve">ω</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="101" left="400.0" top="2816.0" width="169" height="33" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ifourier(2/(\u03c9^2 + 1), \u03c9, t) \u2192", "h": "dcf9debf84d687ca"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ifourier</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:real>2</ml:real>
+                <ml:apply>
+                  <ml:plus />
+                  <ml:apply>
+                    <ml:pow />
+                    <ml:id xml:space="preserve">ω</ml:id>
+                    <ml:real>2</ml:real>
+                  </ml:apply>
+                  <ml:real>1</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">ω</ml:id>
+              <ml:id xml:space="preserve">t</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="102" left="40.0" top="2864.0" width="203" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "invfourier(sqrt(\u03c0)*exp(-\u03c9^2/4), \u03c9, t) \u2192", "h": "d01941d9573ec820"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">invfourier</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:mult />
+                <ml:apply>
+                  <ml:sqrt />
+                  <ml:id xml:space="preserve">π</ml:id>
+                </ml:apply>
+                <ml:apply>
+                  <ml:id xml:space="preserve">exp</ml:id>
+                  <ml:apply>
+                    <ml:div />
+                    <ml:apply>
+                      <ml:neg />
+                      <ml:apply>
+                        <ml:pow />
+                        <ml:id xml:space="preserve">ω</ml:id>
+                        <ml:real>2</ml:real>
+                      </ml:apply>
+                    </ml:apply>
+                    <ml:real>4</ml:real>
+                  </ml:apply>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">ω</ml:id>
+              <ml:id xml:space="preserve">t</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="103" left="400.0" top="2864.0" width="187" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "fourier(exp(-t^2)) \u2192", "h": "70c8fe40ce421958"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">fourier</ml:id>
+            <ml:apply>
+              <ml:id xml:space="preserve">exp</ml:id>
+              <ml:apply>
+                <ml:neg />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">t</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+              </ml:apply>
+            </ml:apply>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="104" left="40.0" top="2904.0" width="146" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ztrans(n, n, z) \u2192", "h": "b576e1843f569aa8"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ztrans</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">n</ml:id>
+              <ml:id xml:space="preserve">n</ml:id>
+              <ml:id xml:space="preserve">z</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="105" left="224.0" top="2904.0" width="171" height="30" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "ztrans(0.5^n) \u2192", "h": "3fa6262fc1a0fbba"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">ztrans</ml:id>
+            <ml:apply>
+              <ml:pow />
+              <ml:real>0.5</ml:real>
+              <ml:id xml:space="preserve">n</ml:id>
+            </ml:apply>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="106" left="424.0" top="2904.0" width="174" height="31" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "iztrans(z/(z - 0.5), z, n) \u2192", "h": "8628e01c168e3181"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">iztrans</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:id xml:space="preserve">z</ml:id>
+                <ml:apply>
+                  <ml:minus />
+                  <ml:id xml:space="preserve">z</ml:id>
+                  <ml:real>0.5</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">z</ml:id>
+              <ml:id xml:space="preserve">n</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="107" left="40.0" top="2944.0" width="262" height="33" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "invztrans(z^2/((z - 1)*(z - 2)), z, n) \u2192", "h": "0b4c1c79abfbbc41"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">invztrans</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:div />
+                <ml:apply>
+                  <ml:pow />
+                  <ml:id xml:space="preserve">z</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+                <ml:apply>
+                  <ml:mult />
+                  <ml:parens>
+                    <ml:apply>
+                      <ml:minus />
+                      <ml:id xml:space="preserve">z</ml:id>
+                      <ml:real>1</ml:real>
+                    </ml:apply>
+                  </ml:parens>
+                  <ml:parens>
+                    <ml:apply>
+                      <ml:minus />
+                      <ml:id xml:space="preserve">z</ml:id>
+                      <ml:real>2</ml:real>
+                    </ml:apply>
+                  </ml:parens>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">z</ml:id>
+              <ml:id xml:space="preserve">n</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="108" left="40.0" top="2992.0" width="104" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Heaviside(0) =", "h": "a371dcd913a729d2"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Heaviside</ml:id>
+            <ml:real>0</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="109" left="224.0" top="2992.0" width="118" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "\u03a6(-1) =", "h": "b1bce4f4484e6753"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Φ</ml:id>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>1</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="110" left="400.0" top="2992.0" width="195" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Kronecker(2, 2) =", "h": "27e5be4242ecfae8"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Kronecker</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>2</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="111" left="40.0" top="3024.0" width="228" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "laplace(Dirac(t - 2), t, s) \u2192", "h": "5fd1ba5e58325b66"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:id xml:space="preserve">laplace</ml:id>
+            <ml:sequence>
+              <ml:apply>
+                <ml:id xml:space="preserve">Dirac</ml:id>
+                <ml:apply>
+                  <ml:minus />
+                  <ml:id xml:space="preserve">t</ml:id>
+                  <ml:real>2</ml:real>
+                </ml:apply>
+              </ml:apply>
+              <ml:id xml:space="preserve">t</ml:id>
+              <ml:id xml:space="preserve" labels="UNIT">s</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="112" left="40.0" top="3080.0" width="442.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">7. Matricer og lineær algebra</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">───────────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="113" left="40.0" top="3128.0" width="200" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "A := [4, -2, 1; -2, 4, -2; 1, -2, 4]", "h": "2c13dc516b8d490a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">A</ml:id>
+          <ml:matrix rows="3" cols="3">
+            <ml:real>4</ml:real>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>2</ml:real>
+            </ml:apply>
+            <ml:real>1</ml:real>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>2</ml:real>
+            </ml:apply>
+            <ml:real>4</ml:real>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>2</ml:real>
+            </ml:apply>
+            <ml:real>1</ml:real>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>2</ml:real>
+            </ml:apply>
+            <ml:real>4</ml:real>
+          </ml:matrix>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="114" left="400.0" top="3128.0" width="131" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "v := [11; -16; 17]", "h": "e78acc62e08e890d"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">v</ml:id>
+          <ml:matrix rows="3" cols="1">
+            <ml:real>11</ml:real>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>16</ml:real>
+            </ml:apply>
+            <ml:real>17</ml:real>
+          </ml:matrix>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="115" left="40.0" top="3200.0" width="200" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "A^T =", "h": "fbbeb7d5f7df5410"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:transpose />
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="116" left="272.0" top="3200.0" width="203" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "transpose(v) =", "h": "3a76363f8b9f0a71"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">transpose</ml:id>
+            <ml:id xml:space="preserve">v</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="117" left="496.0" top="3200.0" width="279" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "A^-1 =", "h": "78144ee69ad015af"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:pow />
+            <ml:id xml:space="preserve">A</ml:id>
+            <ml:apply>
+              <ml:neg />
+              <ml:real>1</ml:real>
+            </ml:apply>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="118" left="40.0" top="3280.0" width="191" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "inverse(A)*A =", "h": "ac8f86ed1016225c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:mult />
+            <ml:apply>
+              <ml:id xml:space="preserve">inverse</ml:id>
+              <ml:id xml:space="preserve">A</ml:id>
+            </ml:apply>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="119" left="40.0" top="3360.0" width="133" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "det(A) =", "h": "f6813ffc38785dc0"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">det</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="120" left="200.0" top="3360.0" width="98" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "|A| =", "h": "bdf365b4602ec673"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:absval />
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="121" left="328.0" top="3360.0" width="116" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "tr(A) =", "h": "76392598927ff742"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">tr</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="122" left="472.0" top="3360.0" width="129" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "rank(A) =", "h": "cce9bba7271a6354"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">rank</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="123" left="624.0" top="3360.0" width="131" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "rows(A) =", "h": "edf9df28dbee58b1"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">rows</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="124" left="40.0" top="3392.0" width="125" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cols(A) =", "h": "14c3ab5b541134e4"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cols</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="125" left="40.0" top="3424.0" width="193" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "lsolve(A, v) =", "h": "2bceaafe7cb3dccc"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">lsolve</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">A</ml:id>
+              <ml:id xml:space="preserve">v</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="126" left="280.0" top="3424.0" width="229" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "eigenvals(A) =", "h": "9a76355672b5535c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">eigenvals</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="127" left="40.0" top="3504.0" width="438" height="70" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "eigenvecs(A) =", "h": "c69c67408a1afa4a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">eigenvecs</ml:id>
+            <ml:id xml:space="preserve">A</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="128" left="40.0" top="3584.0" width="225" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "identity(3) =", "h": "05b2894b78fec00b"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">identity</ml:id>
+            <ml:real>3</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="129" left="296.0" top="3584.0" width="225" height="44" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "zeros(2, 3) =", "h": "c4ced7601fbf6011"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">zeros</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>3</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="130" left="544.0" top="3584.0" width="137" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "g(i, j) := i + j", "h": "2beb50df0b210ec7"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:function>
+            <ml:id xml:space="preserve" labels="UNIT">g</ml:id>
+            <ml:boundVars>
+              <ml:id xml:space="preserve">i</ml:id>
+              <ml:id xml:space="preserve">j</ml:id>
+            </ml:boundVars>
+          </ml:function>
+          <ml:apply>
+            <ml:plus />
+            <ml:id xml:space="preserve">i</ml:id>
+            <ml:id xml:space="preserve">j</ml:id>
+          </ml:apply>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="131" left="40.0" top="3664.0" width="254" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "matrix(3, 3, g) =", "h": "4bb5667c66ebf80b"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">matrix</ml:id>
+            <ml:sequence>
+              <ml:real>3</ml:real>
+              <ml:real>3</ml:real>
+              <ml:id xml:space="preserve">g</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="132" left="40.0" top="3736.0" width="347" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "augment(A, v) =", "h": "b931a9690a1665aa"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">augment</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">A</ml:id>
+              <ml:id xml:space="preserve">v</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="133" left="416.0" top="3736.0" width="370" height="90" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "stack(A, [1, 1, 1]) =", "h": "7e785b58766b2c6b"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">stack</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">A</ml:id>
+              <ml:matrix rows="1" cols="3">
+                <ml:real>1</ml:real>
+                <ml:real>1</ml:real>
+                <ml:real>1</ml:real>
+              </ml:matrix>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="134" left="40.0" top="3840.0" width="326" height="44" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "submatrix(A, 0, 1, 1, 2) =", "h": "86223c20bcef048a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">submatrix</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">A</ml:id>
+              <ml:real>0</ml:real>
+              <ml:real>1</ml:real>
+              <ml:real>1</ml:real>
+              <ml:real>2</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="135" left="40.0" top="3896.0" width="107" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "a := [1; 2; 3]", "h": "07773e9868ddae55"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">a</ml:id>
+          <ml:matrix rows="3" cols="1">
+            <ml:real>1</ml:real>
+            <ml:real>2</ml:real>
+            <ml:real>3</ml:real>
+          </ml:matrix>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="136" left="176.0" top="3896.0" width="107" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "b := [4; 5; 6]", "h": "905ee098b4ec20c8"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:id xml:space="preserve">b</ml:id>
+          <ml:matrix rows="3" cols="1">
+            <ml:real>4</ml:real>
+            <ml:real>5</ml:real>
+            <ml:real>6</ml:real>
+          </ml:matrix>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="137" left="312.0" top="3896.0" width="187" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "cross(a, b) =", "h": "cca36a8c7b5ab819"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">cross</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">a</ml:id>
+              <ml:id xml:space="preserve">b</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="138" left="528.0" top="3896.0" width="148" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "dot(a, b) =", "h": "b41f66ba9b568272"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">dot</ml:id>
+            <ml:sequence>
+              <ml:id xml:space="preserve">a</ml:id>
+              <ml:id xml:space="preserve">b</ml:id>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="139" left="40.0" top="3968.0" width="111" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "a*b =", "h": "d28c913c5923adac"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:mult />
+            <ml:id xml:space="preserve">a</ml:id>
+            <ml:id xml:space="preserve">b</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="140" left="640.0" top="3968.0" width="124" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "norme(a) =", "h": "48bef2b30d348b0b"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">norme</ml:id>
+            <ml:id xml:space="preserve">a</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="141" left="40.0" top="4008.0" width="144" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "length(a) =", "h": "6ee0b9a07bc1056c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">length</ml:id>
+            <ml:id xml:space="preserve">a</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="142" left="208.0" top="4008.0" width="121" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "last(a) =", "h": "69eececca5e1221a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">last</ml:id>
+            <ml:id xml:space="preserve">a</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="143" left="360.0" top="4008.0" width="175" height="71" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "sort([3; 1; 2]) =", "h": "0176825b31960843"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">sort</ml:id>
+            <ml:matrix rows="3" cols="1">
+              <ml:real>3</ml:real>
+              <ml:real>1</ml:real>
+              <ml:real>2</ml:real>
+            </ml:matrix>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="144" left="560.0" top="4008.0" width="174" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "reverse(a) =", "h": "da57b5adab777596"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">reverse</ml:id>
+            <ml:id xml:space="preserve">a</ml:id>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="145" left="40.0" top="4088.0" width="263" height="67" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "A^3 =", "h": "b2f1db6e46080de5"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:pow />
+            <ml:id xml:space="preserve">A</ml:id>
+            <ml:real>3</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="146" left="40.0" top="4160.0" width="156" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "inverse(A)[0, 0] =", "h": "2737f656f6197c8d"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:indexer />
+            <ml:apply>
+              <ml:id xml:space="preserve">inverse</ml:id>
+              <ml:id xml:space="preserve">A</ml:id>
+            </ml:apply>
+            <ml:sequence>
+              <ml:real>0</ml:real>
+              <ml:real>0</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="147" left="40.0" top="4216.0" width="316.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">8. Specialfunktioner</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">──────────────────────</p>
+      </text>
+    </region>
+    <region region-id="148" left="40.0" top="4264.0" width="161" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Gamma(0.5)^2 =", "h": "0c83714e4fef32c8"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:pow />
+            <ml:apply>
+              <ml:id xml:space="preserve">Gamma</ml:id>
+              <ml:real>0.5</ml:real>
+            </ml:apply>
+            <ml:real>2</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="149" left="232.0" top="4264.0" width="100" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "\u0393(4) =", "h": "f84ffa46641176e2"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Γ</ml:id>
+            <ml:real>4</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="150" left="360.0" top="4264.0" width="112" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "gamma(5) =", "h": "4c827a35987fa0a3"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">gamma</ml:id>
+            <ml:real>5</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="151" left="496.0" top="4264.0" width="186" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Beta(2, 3) =", "h": "98c2eb1c13835c0d"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Beta</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>3</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="152" left="40.0" top="4304.0" width="151" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "erf(1) =", "h": "ac3ff7678fb2269c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">erf</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="153" left="40.0" top="4336.0" width="160" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "erfc(1) =", "h": "da590a04ceda7093"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">erfc</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="154" left="40.0" top="4376.0" width="144" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "J0(1) =", "h": "4738772c63560a64"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">J0</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="155" left="208.0" top="4376.0" width="134" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "J1(1) =", "h": "0048c93cd1eda58f"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">J1</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="156" left="376.0" top="4376.0" width="163" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Jn(2, 1) =", "h": "9c38c97e13f7a6a0"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Jn</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="157" left="568.0" top="4376.0" width="149" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Y0(1) =", "h": "58694a6c47c58fca"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Y0</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="158" left="40.0" top="4408.0" width="163" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Y1(1) =", "h": "e037cde8e2dded86"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Y1</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="159" left="40.0" top="4448.0" width="182" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Yn(2, 1) =", "h": "a705557d329eed48"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Yn</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="160" left="40.0" top="4480.0" width="144" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "I0(1) =", "h": "1ffbf64d4b698a65"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">I0</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="161" left="208.0" top="4480.0" width="144" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "I1(1) =", "h": "647e1a7629cfa37e"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">I1</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="162" left="384.0" top="4480.0" width="163" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "In(2, 1) =", "h": "dc0ced6853efffb7"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">In</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="163" left="576.0" top="4480.0" width="150" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "K0(1) =", "h": "f888028c846fd60c"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">K0</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="164" left="40.0" top="4512.0" width="150" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "K1(1) =", "h": "9618f8695602d03a"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">K1</ml:id>
+            <ml:real>1</ml:real>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="165" left="40.0" top="4552.0" width="169" height="25" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "Kn(2, 1) =", "h": "dc37105719c3aef7"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:eval>
+          <ml:apply>
+            <ml:id xml:space="preserve">Kn</ml:id>
+            <ml:sequence>
+              <ml:real>2</ml:real>
+              <ml:real>1</ml:real>
+            </ml:sequence>
+          </ml:apply>
+        </ml:eval>
+      </math>
+    </region>
+    <region region-id="166" left="40.0" top="4584.0" width="340" height="230" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["J0(x)", "J1(x)", "Jn(2, x)", "Y0(x)"], "xs": [], "zs": [], "x": "x", "xmin": "0.1", "xmax": "15", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "-1", "aymax": "1.1", "title": "Bessel-funktioner", "xlabel": "", "ylabel": "", "width": 340, "height": 230, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (X-Y-graf): J0(x); J1(x); Jn(2, x); Y0(x)]</p>
+      </text>
+    </region>
+    <region region-id="167" left="408.0" top="4584.0" width="340" height="230" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["Gamma(x)", "erf(x)"], "xs": [], "zs": [], "x": "x", "xmin": "0.05", "xmax": "4", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "-1", "aymax": "6", "title": "\u0393(x) og erf(x)", "xlabel": "", "ylabel": "", "width": 340, "height": 230, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (X-Y-graf): Gamma(x); erf(x)]</p>
+      </text>
+    </region>
+    <region region-id="168" left="40.0" top="4840.0" width="890.0" height="40.0" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">9. Funktioner af to variable: flade, konturer og gradientfelt</p>
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">───────────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region region-id="169" left="40.0" top="4888.0" width="280" height="28" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "F(x, y) := (x^2 + y^2 - 1)^2 + x*y", "h": "c9d4fb26502340de"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:define>
+          <ml:function>
+            <ml:id xml:space="preserve" labels="UNIT">F</ml:id>
+            <ml:boundVars>
+              <ml:id xml:space="preserve">x</ml:id>
+              <ml:id xml:space="preserve">y</ml:id>
+            </ml:boundVars>
+          </ml:function>
+          <ml:apply>
+            <ml:plus />
+            <ml:apply>
+              <ml:pow />
+              <ml:parens>
+                <ml:apply>
+                  <ml:minus />
+                  <ml:apply>
+                    <ml:plus />
+                    <ml:apply>
+                      <ml:pow />
+                      <ml:id xml:space="preserve">x</ml:id>
+                      <ml:real>2</ml:real>
+                    </ml:apply>
+                    <ml:apply>
+                      <ml:pow />
+                      <ml:id xml:space="preserve">y</ml:id>
+                      <ml:real>2</ml:real>
+                    </ml:apply>
+                  </ml:apply>
+                  <ml:real>1</ml:real>
+                </ml:apply>
+              </ml:parens>
+              <ml:real>2</ml:real>
+            </ml:apply>
+            <ml:apply>
+              <ml:mult />
+              <ml:id xml:space="preserve">x</ml:id>
+              <ml:id xml:space="preserve">y</ml:id>
+            </ml:apply>
+          </ml:apply>
+        </ml:define>
+      </math>
+    </region>
+    <region region-id="170" left="40.0" top="4928.0" width="237" height="30" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "diff(F(x, y), x) \u2192", "h": "5f59b31efcbe8d9f"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:derivative />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">x</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:id xml:space="preserve">F</ml:id>
+                <ml:sequence>
+                  <ml:id xml:space="preserve">x</ml:id>
+                  <ml:id xml:space="preserve">y</ml:id>
+                </ml:sequence>
+              </ml:apply>
+            </ml:lambda>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="171" left="400.0" top="4928.0" width="260" height="32" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-text:{"t": "diff(F(x, y), y) \u2192", "h": "ce0aca13c3f1b784"}-->
+      <math optimize="false" disable-calc="false">
+        <ml:symEval>
+          <ml:apply>
+            <ml:derivative />
+            <ml:lambda>
+              <ml:boundVars>
+                <ml:id xml:space="preserve">y</ml:id>
+              </ml:boundVars>
+              <ml:apply>
+                <ml:id xml:space="preserve">F</ml:id>
+                <ml:sequence>
+                  <ml:id xml:space="preserve">x</ml:id>
+                  <ml:id xml:space="preserve">y</ml:id>
+                </ml:sequence>
+              </ml:apply>
+            </ml:lambda>
+          </ml:apply>
+        </ml:symEval>
+      </math>
+    </region>
+    <region region-id="172" left="40.0" top="4968.0" width="330" height="290" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "surface", "ys": ["F(x, y)"], "xs": [], "zs": [], "x": "x", "xmin": "-1.5", "xmax": "1.5", "y": "y", "ymin": "-1.5", "ymax": "1.5", "npts": 40, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "F(x, y)", "xlabel": "", "ylabel": "", "width": 330, "height": 290, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (3D-overflade): F(x, y)]</p>
+      </text>
+    </region>
+    <region region-id="173" left="400.0" top="4968.0" width="360" height="290" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "contour", "ys": ["F(x, y)"], "xs": [], "zs": [], "x": "x", "xmin": "-1.5", "xmax": "1.5", "y": "y", "ymin": "-1.5", "ymax": "1.5", "npts": 80, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Niveaukurver", "xlabel": "", "ylabel": "", "width": 360, "height": 290, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (Konturplot): F(x, y)]</p>
+      </text>
+    </region>
+    <region region-id="174" left="40.0" top="5272.0" width="330" height="300" align-x="0" align-y="0" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+      <!--pymathpad-plot:{"type": "vector", "ys": ["-(4*x*(x^2 + y^2 - 1) + y)", "-(4*y*(x^2 + y^2 - 1) + x)"], "xs": [], "zs": [], "x": "x", "xmin": "-1.5", "xmax": "1.5", "y": "y", "ymin": "-1.5", "ymax": "1.5", "npts": 17, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "\u2212\u2207F (retning mod minimum)", "xlabel": "", "ylabel": "", "width": 330, "height": 300, "smith": "z", "z0": "50", "bins": 10}-->
+      <text use-page-width="false" push-down="false" lock-width="false">
+        <p style="Normal" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">[PyMathPad-graf (Vektorfelt): -(4*x*(x^2 + y^2 - 1) + y); -(4*y*(x^2 + y^2 - 1) + x)]</p>
+      </text>
+    </region>
+  </regions>
+  <binaryContent />
+</worksheet>

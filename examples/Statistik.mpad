@@ -1,0 +1,2166 @@
+{
+ "format": "PyMathPad",
+ "version": 1,
+ "settings": {
+  "decimals": 3,
+  "exp_threshold": 3,
+  "origin": 0
+ },
+ "regions": [
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 16.0,
+   "text": "STATISTIK OG SANDSYNLIGHEDSREGNING\n══════════════════════════════════════",
+   "plot": null,
+   "w": 540.0,
+   "h": 40.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 72.0,
+   "text": "Beskrivende statistik, alle sandsynlighedsfordelinger (tæthed d…, fordelingsfunktion p…, fraktil q…\nog tilfældige tal r…), kombinatorik, konfidensintervaller og test, lineær og ikke-lineær regression,\nsplines, udglatning og prediktion.",
+   "plot": null,
+   "w": 1408.0,
+   "h": 56.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 152.0,
+   "text": "1. Datasæt: trykstyrke af 20 betonprøver [MPa]\n────────────────────────────────────────────────",
+   "plot": null,
+   "w": 680.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 200.0,
+   "text": "d := [31.2; 29.8; 33.5; 30.1; 32.7; 28.9; 31.9; 30.6; 34.2; 29.5; 31.1; 32.3; 30.0; 33.1; 31.7; 29.2; 32.8; 30.9; 31.4; 31.1]",
+   "plot": null,
+   "w": 134,
+   "h": 458
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 672.0,
+   "text": "length(d) =",
+   "plot": null,
+   "w": 155,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 672.0,
+   "text": "sum(d) =",
+   "plot": null,
+   "w": 148,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 672.0,
+   "text": "max(d) =",
+   "plot": null,
+   "w": 157,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 584.0,
+   "y": 672.0,
+   "text": "min(d) =",
+   "plot": null,
+   "w": 152,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 704.0,
+   "text": "range(d) =",
+   "plot": null,
+   "w": 156,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 736.0,
+   "text": "mean(d) =",
+   "plot": null,
+   "w": 165,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 232.0,
+   "y": 736.0,
+   "text": "median(d) =",
+   "plot": null,
+   "w": 191,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 448.0,
+   "y": 736.0,
+   "text": "mode(d) =",
+   "plot": null,
+   "w": 165,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 776.0,
+   "text": "gmean(d) =",
+   "plot": null,
+   "w": 197,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 808.0,
+   "text": "hmean(d) =",
+   "plot": null,
+   "w": 197,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 848.0,
+   "text": "var(d) =",
+   "plot": null,
+   "w": 155,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 848.0,
+   "text": "Var(d) =",
+   "plot": null,
+   "w": 156,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 408.0,
+   "y": 848.0,
+   "text": "stdev(d) =",
+   "plot": null,
+   "w": 174,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 608.0,
+   "y": 848.0,
+   "text": "Stdev(d) =",
+   "plot": null,
+   "w": 176,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 880.0,
+   "text": "skew(d) =",
+   "plot": null,
+   "w": 170,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 240.0,
+   "y": 880.0,
+   "text": "kurt(d) =",
+   "plot": null,
+   "w": 176,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 440.0,
+   "y": 880.0,
+   "text": "percentile(d, 0.05) =",
+   "plot": null,
+   "w": 269,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 912.0,
+   "text": "quantile(d, 0.95) =",
+   "plot": null,
+   "w": 253,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 952.0,
+   "text": "sort(d)[0] =",
+   "plot": null,
+   "w": 158,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 952.0,
+   "text": "reverse(sort(d))[0] =",
+   "plot": null,
+   "w": 234,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 544.0,
+   "y": 952.0,
+   "text": "cumsum(d)[19] =",
+   "plot": null,
+   "w": 199,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 984.0,
+   "text": "hist(5, d) =",
+   "plot": null,
+   "w": 161,
+   "h": 113
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 984.0,
+   "text": "histogram(5, d) =",
+   "plot": null,
+   "w": 277,
+   "h": 113
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 1104.0,
+   "text": "",
+   "plot": {
+    "type": "hist",
+    "ys": [
+     "d"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "x",
+    "xmin": "-10",
+    "xmax": "10",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Histogram over trykstyrke",
+    "xlabel": "MPa",
+    "ylabel": "",
+    "width": 340,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 7
+   },
+   "w": 340,
+   "h": 220
+  },
+  {
+   "kind": "plot",
+   "x": 408.0,
+   "y": 1104.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "dnorm(x, mean(d), Stdev(d))"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "x",
+    "xmin": "27",
+    "xmax": "36",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "area",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Tilpasset normalfordeling",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 340,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 340,
+   "h": 220
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1352.0,
+   "text": "2. Konfidensinterval og hypotesetest\n──────────────────────────────────────",
+   "plot": null,
+   "w": 540.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1408.0,
+   "text": "tconf(d, 0.05) =",
+   "plot": null,
+   "w": 247,
+   "h": 44
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 1408.0,
+   "text": "ttest1(d, 30) =",
+   "plot": null,
+   "w": 267,
+   "h": 28
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1456.0,
+   "text": "d2 := [30.1; 31.0; 29.4; 30.8; 29.9; 30.2; 31.3; 29.7]",
+   "plot": null,
+   "w": 145,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 1456.0,
+   "text": "ttest2(d, d2) =",
+   "plot": null,
+   "w": 207,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1648.0,
+   "text": "Karakteristisk styrke (5 %-fraktil, normalfordelt): f.k = μ − 1,645·s:",
+   "plot": null,
+   "w": 988.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1680.0,
+   "text": "f.k := mean(d) + qnorm(0.05, 0, 1)*Stdev(d)",
+   "plot": null,
+   "w": 397,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 464.0,
+   "y": 1680.0,
+   "text": "f.k =",
+   "plot": null,
+   "w": 129,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1720.0,
+   "text": "obs := [18; 22; 20; 40]",
+   "plot": null,
+   "w": 137,
+   "h": 90
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 1720.0,
+   "text": "forv := [25; 25; 25; 25]",
+   "plot": null,
+   "w": 140,
+   "h": 90
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 1720.0,
+   "text": "chisqtest(obs, forv) =",
+   "plot": null,
+   "w": 264,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1832.0,
+   "text": "3. Alle fordelinger: tæthed, fordelingsfunktion, fraktil og tilfældige tal\n──────────────────────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 1044.0,
+   "h": 40.0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1888.0,
+   "text": "Navngivning som i Mathcad: dnorm(x, μ, σ), pnorm(x, μ, σ), qnorm(p, μ, σ), rnorm(m, μ, σ) osv.\nseed(n) gør tilfældige tal reproducerbare.",
+   "plot": null,
+   "w": 1324.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1936.0,
+   "text": "seed(42)",
+   "plot": null,
+   "w": 83,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1968.0,
+   "text": "Normalfordeling N(μ, σ)",
+   "plot": null,
+   "w": 330.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2000.0,
+   "text": "dnorm(1.2, 0, 1) =",
+   "plot": null,
+   "w": 237,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 304.0,
+   "y": 2000.0,
+   "text": "pnorm(1.2, 0, 1) =",
+   "plot": null,
+   "w": 237,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2040.0,
+   "text": "qnorm(0.9, 0, 1) =",
+   "plot": null,
+   "w": 237,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2072.0,
+   "text": "mean(rnorm(2000, 0, 1)) =",
+   "plot": null,
+   "w": 323,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2112.0,
+   "text": "Lognormal (μ, σ for ln X)",
+   "plot": null,
+   "w": 358.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2144.0,
+   "text": "dlnorm(1.5, 0, 0.5) =",
+   "plot": null,
+   "w": 257,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 328.0,
+   "y": 2144.0,
+   "text": "plnorm(1.5, 0, 0.5) =",
+   "plot": null,
+   "w": 257,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2176.0,
+   "text": "qlnorm(0.5, 0, 0.5) =",
+   "plot": null,
+   "w": 220,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2216.0,
+   "text": "mean(rlnorm(2000, 0, 0.5)) =",
+   "plot": null,
+   "w": 330,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2248.0,
+   "text": "Ligefordeling på [a, b]",
+   "plot": null,
+   "w": 330.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2280.0,
+   "text": "dunif(0.3, 0, 2) =",
+   "plot": null,
+   "w": 204,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 272.0,
+   "y": 2280.0,
+   "text": "punif(0.3, 0, 2) =",
+   "plot": null,
+   "w": 215,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 512.0,
+   "y": 2280.0,
+   "text": "qunif(0.25, 0, 2) =",
+   "plot": null,
+   "w": 214,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2320.0,
+   "text": "mean(runif(2000, 0, 2)) =",
+   "plot": null,
+   "w": 297,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2352.0,
+   "text": "Eksponentialfordeling (rate r)",
+   "plot": null,
+   "w": 428.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2384.0,
+   "text": "dexp(1, 2) =",
+   "plot": null,
+   "w": 189,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 256.0,
+   "y": 2384.0,
+   "text": "pexp(1, 2) =",
+   "plot": null,
+   "w": 189,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 472.0,
+   "y": 2384.0,
+   "text": "qexp(0.5, 2) =",
+   "plot": null,
+   "w": 204,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2424.0,
+   "text": "mean(rexp(2000, 2)) =",
+   "plot": null,
+   "w": 277,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2456.0,
+   "text": "Students t (d frihedsgrader)",
+   "plot": null,
+   "w": 400.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2488.0,
+   "text": "dt(1, 5) =",
+   "plot": null,
+   "w": 154,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 2488.0,
+   "text": "pt(1, 5) =",
+   "plot": null,
+   "w": 164,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 416.0,
+   "y": 2488.0,
+   "text": "qt(0.975, 5) =",
+   "plot": null,
+   "w": 202,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2528.0,
+   "text": "mean(rt(2000, 5)) =",
+   "plot": null,
+   "w": 267,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2560.0,
+   "text": "χ²-fordeling (d frihedsgrader)",
+   "plot": null,
+   "w": 428.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2592.0,
+   "text": "dchisq(2, 3) =",
+   "plot": null,
+   "w": 201,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 272.0,
+   "y": 2592.0,
+   "text": "pchisq(2, 3) =",
+   "plot": null,
+   "w": 201,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 496.0,
+   "y": 2592.0,
+   "text": "qchisq(0.95, 3) =",
+   "plot": null,
+   "w": 228,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2632.0,
+   "text": "mean(rchisq(2000, 3)) =",
+   "plot": null,
+   "w": 290,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2664.0,
+   "text": "F-fordeling (d1, d2)",
+   "plot": null,
+   "w": 288.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2696.0,
+   "text": "dF(1, 4, 10) =",
+   "plot": null,
+   "w": 197,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 264.0,
+   "y": 2696.0,
+   "text": "pF(1, 4, 10) =",
+   "plot": null,
+   "w": 197,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 488.0,
+   "y": 2696.0,
+   "text": "qF(0.95, 4, 10) =",
+   "plot": null,
+   "w": 224,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2736.0,
+   "text": "mean(rF(2000, 4, 10)) =",
+   "plot": null,
+   "w": 286,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2768.0,
+   "text": "Gammafordeling (form s)",
+   "plot": null,
+   "w": 330.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2800.0,
+   "text": "dgamma(2, 3) =",
+   "plot": null,
+   "w": 221,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 288.0,
+   "y": 2800.0,
+   "text": "pgamma(2, 3) =",
+   "plot": null,
+   "w": 221,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 536.0,
+   "y": 2800.0,
+   "text": "qgamma(0.5, 3) =",
+   "plot": null,
+   "w": 237,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2840.0,
+   "text": "mean(rgamma(2000, 3)) =",
+   "plot": null,
+   "w": 310,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2872.0,
+   "text": "Betafordeling (s1, s2)",
+   "plot": null,
+   "w": 316.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2904.0,
+   "text": "dbeta(0.3, 2, 5) =",
+   "plot": null,
+   "w": 231,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 296.0,
+   "y": 2904.0,
+   "text": "pbeta(0.3, 2, 5) =",
+   "plot": null,
+   "w": 221,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 544.0,
+   "y": 2904.0,
+   "text": "qbeta(0.5, 2, 5) =",
+   "plot": null,
+   "w": 231,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2944.0,
+   "text": "mean(rbeta(2000, 2, 5)) =",
+   "plot": null,
+   "w": 303,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2976.0,
+   "text": "Weibull (form s)",
+   "plot": null,
+   "w": 232.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3008.0,
+   "text": "dweibull(1, 2) =",
+   "plot": null,
+   "w": 217,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 288.0,
+   "y": 3008.0,
+   "text": "pweibull(1, 2) =",
+   "plot": null,
+   "w": 217,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 528.0,
+   "y": 3008.0,
+   "text": "qweibull(0.5, 2) =",
+   "plot": null,
+   "w": 233,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3048.0,
+   "text": "mean(rweibull(2000, 2)) =",
+   "plot": null,
+   "w": 305,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3080.0,
+   "text": "Logistisk (l, s)",
+   "plot": null,
+   "w": 232.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3112.0,
+   "text": "dlogis(0, 0, 1) =",
+   "plot": null,
+   "w": 206,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 272.0,
+   "y": 3112.0,
+   "text": "plogis(0, 0, 1) =",
+   "plot": null,
+   "w": 195,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 496.0,
+   "y": 3112.0,
+   "text": "qlogis(0.9, 0, 1) =",
+   "plot": null,
+   "w": 232,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3152.0,
+   "text": "mean(rlogis(2000, 0, 1)) =",
+   "plot": null,
+   "w": 304,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3184.0,
+   "text": "Cauchy (l, s)",
+   "plot": null,
+   "w": 190.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3216.0,
+   "text": "dcauchy(0, 0, 1) =",
+   "plot": null,
+   "w": 237,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 304.0,
+   "y": 3216.0,
+   "text": "pcauchy(0, 0, 1) =",
+   "plot": null,
+   "w": 216,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 552.0,
+   "y": 3216.0,
+   "text": "qcauchy(0.75, 0, 1) =",
+   "plot": null,
+   "w": 226,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3256.0,
+   "text": "mean(rcauchy(2000, 0, 1)) =",
+   "plot": null,
+   "w": 325,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3288.0,
+   "text": "Binomial (n, p)",
+   "plot": null,
+   "w": 218.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3320.0,
+   "text": "dbinom(3, 10, 0.4) =",
+   "plot": null,
+   "w": 256,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 320.0,
+   "y": 3320.0,
+   "text": "pbinom(3, 10, 0.4) =",
+   "plot": null,
+   "w": 256,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3360.0,
+   "text": "qbinom(0.5, 10, 0.4) =",
+   "plot": null,
+   "w": 235,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3392.0,
+   "text": "mean(rbinom(2000, 10, 0.4)) =",
+   "plot": null,
+   "w": 344,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3424.0,
+   "text": "Poisson (λ)",
+   "plot": null,
+   "w": 162.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3464.0,
+   "text": "dpois(2, 3) =",
+   "plot": null,
+   "w": 192,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 256.0,
+   "y": 3464.0,
+   "text": "ppois(2, 3) =",
+   "plot": null,
+   "w": 192,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 480.0,
+   "y": 3464.0,
+   "text": "qpois(0.5, 3) =",
+   "plot": null,
+   "w": 171,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3496.0,
+   "text": "mean(rpois(2000, 3)) =",
+   "plot": null,
+   "w": 280,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3528.0,
+   "text": "Geometrisk (p) – fiaskoer før 1. succes",
+   "plot": null,
+   "w": 554.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3568.0,
+   "text": "dgeom(2, 0.3) =",
+   "plot": null,
+   "w": 221,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 288.0,
+   "y": 3568.0,
+   "text": "pgeom(2, 0.3) =",
+   "plot": null,
+   "w": 221,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 536.0,
+   "y": 3568.0,
+   "text": "qgeom(0.5, 0.3) =",
+   "plot": null,
+   "w": 200,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3600.0,
+   "text": "mean(rgeom(2000, 0.3)) =",
+   "plot": null,
+   "w": 309,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3632.0,
+   "text": "Negativ binomial (n, p)",
+   "plot": null,
+   "w": 330.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3672.0,
+   "text": "dnbinom(2, 3, 0.5) =",
+   "plot": null,
+   "w": 256,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 320.0,
+   "y": 3672.0,
+   "text": "pnbinom(2, 3, 0.5) =",
+   "plot": null,
+   "w": 235,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3704.0,
+   "text": "qnbinom(0.5, 3, 0.5) =",
+   "plot": null,
+   "w": 235,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3736.0,
+   "text": "mean(rnbinom(2000, 3, 0.5)) =",
+   "plot": null,
+   "w": 344,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3776.0,
+   "text": "Hypergeometrisk (a hvide, b sorte, n trukket)",
+   "plot": null,
+   "w": 638.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3808.0,
+   "text": "dhypergeom(1, 5, 10, 4) =",
+   "plot": null,
+   "w": 292,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 360.0,
+   "y": 3808.0,
+   "text": "phypergeom(1, 5, 10, 4) =",
+   "plot": null,
+   "w": 302,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3840.0,
+   "text": "qhypergeom(0.5, 5, 10, 4) =",
+   "plot": null,
+   "w": 281,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3880.0,
+   "text": "mean(rhypergeom(2000, 5, 10, 4)) =",
+   "plot": null,
+   "w": 391,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 3912.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "dnorm(x, 0, 1)",
+     "dt(x, 2)",
+     "dlogis(x, 0, 0.6)",
+     "dcauchy(x, 0, 1)"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "x",
+    "xmin": "-5",
+    "xmax": "5",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Tætheder: normal, t, logistisk, Cauchy",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 340,
+    "height": 230,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 340,
+   "h": 230
+  },
+  {
+   "kind": "plot",
+   "x": 408.0,
+   "y": 3912.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "pnorm(x, 0, 1)",
+     "pt(x, 2)",
+     "pexp(x, 1)",
+     "pchisq(x, 3)"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "x",
+    "xmin": "-4",
+    "xmax": "8",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Fordelingsfunktioner",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 340,
+    "height": 230,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 340,
+   "h": 230
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4152.0,
+   "text": "k := 0 .. 15",
+   "plot": null,
+   "w": 130,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 4192.0,
+   "text": "",
+   "plot": {
+    "type": "bar",
+    "ys": [
+     "dbinom(k, 15, 0.3)"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "k",
+    "xmin": "-10",
+    "xmax": "10",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "bar",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Binomial(15; 0,3)",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 340,
+    "height": 210,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 340,
+   "h": 210
+  },
+  {
+   "kind": "plot",
+   "x": 408.0,
+   "y": 4192.0,
+   "text": "",
+   "plot": {
+    "type": "bar",
+    "ys": [
+     "dpois(k, 4)"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "k",
+    "xmin": "-10",
+    "xmax": "10",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "bar",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Poisson(4)",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 340,
+    "height": 210,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 340,
+   "h": 210
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 4424.0,
+   "text": "4. Kombinatorik\n─────────────────",
+   "plot": null,
+   "w": 246.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4472.0,
+   "text": "combin(10, 3) =",
+   "plot": null,
+   "w": 121,
+   "h": 30
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 4472.0,
+   "text": "permut(10, 3) =",
+   "plot": null,
+   "w": 203,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 456.0,
+   "y": 4472.0,
+   "text": "6! =",
+   "plot": null,
+   "w": 109,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 592.0,
+   "y": 4472.0,
+   "text": "Gamma(5.5) =",
+   "plot": null,
+   "w": 164,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 4512.0,
+   "text": "Sandsynlighed for præcis 2 seksere i 5 kast med en terning:",
+   "plot": null,
+   "w": 834.0,
+   "h": 24.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4544.0,
+   "text": "combin(5, 2)*(1/6)^2*(5/6)^3 =",
+   "plot": null,
+   "w": 219,
+   "h": 34
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 4544.0,
+   "text": "dbinom(2, 5, 1/6) =",
+   "plot": null,
+   "w": 231,
+   "h": 30
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 4608.0,
+   "text": "5. Monte Carlo-estimat af π\n─────────────────────────────",
+   "plot": null,
+   "w": 414.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4656.0,
+   "text": "seed(7)",
+   "plot": null,
+   "w": 72,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 4656.0,
+   "text": "n.mc := 4000",
+   "plot": null,
+   "w": 137,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 4656.0,
+   "text": "U.x := runif(n.mc, 0, 1)",
+   "plot": null,
+   "w": 204,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4696.0,
+   "text": "U.y := runif(n.mc, 0, 1)",
+   "plot": null,
+   "w": 204,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4728.0,
+   "text": "j := 0 .. n.mc - 1",
+   "plot": null,
+   "w": 163,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 232.0,
+   "y": 4728.0,
+   "text": "inde[j] := if(U.x[j]^2 + U.y[j]^2 < 1, 1, 0)",
+   "plot": null,
+   "w": 284,
+   "h": 29
+  },
+  {
+   "kind": "math",
+   "x": 544.0,
+   "y": 4728.0,
+   "text": "π.mc := 4*mean(inde)",
+   "plot": null,
+   "w": 213,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4768.0,
+   "text": "π.mc =",
+   "plot": null,
+   "w": 133,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4800.0,
+   "text": "rnd(10) < 10 =",
+   "plot": null,
+   "w": 171,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 4800.0,
+   "text": "rows(rand(3, 2)) =",
+   "plot": null,
+   "w": 201,
+   "h": 25
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 4856.0,
+   "text": "6. Lineær regression\n──────────────────────",
+   "plot": null,
+   "w": 316.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 4904.0,
+   "text": "x := [1; 2; 3; 4; 5; 6; 7; 8]",
+   "plot": null,
+   "w": 106,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 4904.0,
+   "text": "y := [2.3; 4.1; 6.2; 7.8; 10.3; 11.9; 14.2; 15.8]",
+   "plot": null,
+   "w": 133,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5096.0,
+   "text": "slope(x, y) =",
+   "plot": null,
+   "w": 180,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 248.0,
+   "y": 5096.0,
+   "text": "intercept(x, y) =",
+   "plot": null,
+   "w": 221,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 496.0,
+   "y": 5096.0,
+   "text": "line(x, y) =",
+   "plot": null,
+   "w": 196,
+   "h": 44
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5152.0,
+   "text": "stderr(x, y) =",
+   "plot": null,
+   "w": 196,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5184.0,
+   "text": "corr(x, y) =",
+   "plot": null,
+   "w": 179,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 5184.0,
+   "text": "rsquared(x, y) =",
+   "plot": null,
+   "w": 220,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 528.0,
+   "y": 5184.0,
+   "text": "cvar(x, y) =",
+   "plot": null,
+   "w": 193,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 5216.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "y",
+     "intercept(x, y) + slope(x, y)*t"
+    ],
+    "xs": [
+     "x",
+     "t"
+    ],
+    "zs": [],
+    "x": "t",
+    "xmin": "0",
+    "xmax": "9",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "linepoints",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Data og regressionslinje",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 420,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 420,
+   "h": 220
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 5464.0,
+   "text": "7. Polynomiel og generel regression\n─────────────────────────────────────",
+   "plot": null,
+   "w": 526.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5520.0,
+   "text": "y2 := [1.2; 3.9; 9.1; 16.2; 24.8; 36.1; 49.3; 63.8]",
+   "plot": null,
+   "w": 144,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5712.0,
+   "text": "c.p := regress(x, y2, 2)",
+   "plot": null,
+   "w": 217,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 288.0,
+   "y": 5712.0,
+   "text": "c.p =",
+   "plot": null,
+   "w": 142,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 456.0,
+   "y": 5712.0,
+   "text": "polyfit(x, y2, 2) =",
+   "plot": null,
+   "w": 248,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5784.0,
+   "text": "polyval(c.p, 4.5) =",
+   "plot": null,
+   "w": 241,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5824.0,
+   "text": "interp(c.p, x, y2, 4.5) =",
+   "plot": null,
+   "w": 278,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5856.0,
+   "text": "rsquared(x, y2, c.p) =",
+   "plot": null,
+   "w": 220,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5896.0,
+   "text": "f.b(t) := [1; t; t^2]",
+   "plot": null,
+   "w": 135,
+   "h": 69
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 5896.0,
+   "text": "linfit(x, y2, f.b) =",
+   "plot": null,
+   "w": 236,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 5968.0,
+   "text": "y.e := [2.7; 7.3; 20.2; 54.5; 148.6; 403.1; 1097.2; 2981.5]",
+   "plot": null,
+   "w": 162,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 5968.0,
+   "text": "expfit(x, y.e) =",
+   "plot": null,
+   "w": 235,
+   "h": 67
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 6160.0,
+   "text": "y.ln := [0.1; 1.5; 2.3; 2.8; 3.2; 3.6; 3.9; 4.2]",
+   "plot": null,
+   "w": 133,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 6160.0,
+   "text": "lnfit(x, y.ln) =",
+   "plot": null,
+   "w": 209,
+   "h": 44
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 6352.0,
+   "text": "logfit(x, y.ln, [2; 0.1; 0]) =",
+   "plot": null,
+   "w": 341,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 6440.0,
+   "text": "y.pw := [3.1; 11.9; 27.2; 47.8; 75.3; 107.9; 147.2; 191.8]",
+   "plot": null,
+   "w": 161,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 6440.0,
+   "text": "pwrfit(x, y.pw, [3; 2; 0]) =",
+   "plot": null,
+   "w": 338,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 6632.0,
+   "text": "y.s := [1.8; 1.9; 1.1; -0.1; -1.0; -1.3; -0.6; 0.6]",
+   "plot": null,
+   "w": 143,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 6632.0,
+   "text": "sinfit(x, y.s, [1.5; 0; 0.3]) =",
+   "plot": null,
+   "w": 335,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 6824.0,
+   "text": "y.g := [1.0; 2.6; 6.1; 12.1; 17.9; 21.4; 23.0; 23.6]",
+   "plot": null,
+   "w": 141,
+   "h": 182
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 6824.0,
+   "text": "lgsfit(x, y.g, [24; 50; 1]) =",
+   "plot": null,
+   "w": 328,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7016.0,
+   "text": "M(t, p) := p[0]*t/(p[1] + t)",
+   "plot": null,
+   "w": 153,
+   "h": 34
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 7016.0,
+   "text": "genfit(x, [1.6; 2.5; 3.0; 3.3; 3.6; 3.7; 3.8; 3.9], [4; 1], M) =",
+   "plot": null,
+   "w": 387,
+   "h": 186
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 7224.0,
+   "text": "8. Interpolation, splines, udglatning og prediktion\n─────────────────────────────────────────────────────",
+   "plot": null,
+   "w": 750.0,
+   "h": 40.0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7272.0,
+   "text": "v.x := [0; 1; 2; 3; 4; 5]",
+   "plot": null,
+   "w": 114,
+   "h": 136
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 7272.0,
+   "text": "v.y := [0; 0.8; 0.9; 0.1; -0.8; -1.0]",
+   "plot": null,
+   "w": 144,
+   "h": 136
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7424.0,
+   "text": "v.s := cspline(v.x, v.y)",
+   "plot": null,
+   "w": 197,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 7424.0,
+   "text": "interp(v.s, v.x, v.y, 2.5) =",
+   "plot": null,
+   "w": 270,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7456.0,
+   "text": "linterp(v.x, v.y, 2.5) =",
+   "plot": null,
+   "w": 229,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7496.0,
+   "text": "interp(lspline(v.x, v.y), v.x, v.y, 2.5) =",
+   "plot": null,
+   "w": 364,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7528.0,
+   "text": "interp(pspline(v.x, v.y), v.x, v.y, 2.5) =",
+   "plot": null,
+   "w": 370,
+   "h": 26
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 7568.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "v.y",
+     "interp(v.s, v.x, v.y, t)",
+     "linterp(v.x, v.y, t)"
+    ],
+    "xs": [
+     "v.x",
+     "t",
+     "t"
+    ],
+    "zs": [],
+    "x": "t",
+    "xmin": "0",
+    "xmax": "5",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 120,
+    "style": "linepoints",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Kubisk spline (blå) og lineær interpolation (grøn)",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 440,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 440,
+   "h": 220
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7792.0,
+   "text": "seed(3)",
+   "plot": null,
+   "w": 72,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 7792.0,
+   "text": "n.s := 0 .. 59",
+   "plot": null,
+   "w": 138,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 7792.0,
+   "text": "t.s[n.s] := n.s/6",
+   "plot": null,
+   "w": 106,
+   "h": 30
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7832.0,
+   "text": "s.n[n.s] := sin(t.s[n.s]) + rnorm(1, 0, 0.25)[0]",
+   "plot": null,
+   "w": 328,
+   "h": 26
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 7872.0,
+   "text": "s.k := ksmooth(t.s, s.n, 1.5)",
+   "plot": null,
+   "w": 240,
+   "h": 25
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 7872.0,
+   "text": "s.m := medsmooth(s.n, 5)",
+   "plot": null,
+   "w": 235,
+   "h": 25
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 7904.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "s.n",
+     "s.k",
+     "s.m"
+    ],
+    "xs": [
+     "t.s",
+     "t.s",
+     "t.s"
+    ],
+    "zs": [],
+    "x": "x",
+    "xmin": "-10",
+    "xmax": "10",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Støjfyldt signal, ksmooth (blå) og medsmooth (grøn)",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 440,
+    "height": 220,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 440,
+   "h": 220
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 8136.0,
+   "text": "predict([1; 2; 3; 4; 5; 6; 7; 8], 2, 3) =",
+   "plot": null,
+   "w": 292,
+   "h": 186
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 8336.0,
+   "text": "csort([3, 9; 1, 7; 2, 8], 0) =",
+   "plot": null,
+   "w": 274,
+   "h": 71
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 8336.0,
+   "text": "rsort([3, 1, 2; 9, 7, 8], 0) =",
+   "plot": null,
+   "w": 322,
+   "h": 48
+  }
+ ]
+}

@@ -1,0 +1,1504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?application progid="SMath Studio Desktop" version="1.1.8763.0"?>
+<worksheet xmlns="http://smath.info/schemas/worksheet/1.0">
+  <settings ppi="96">
+    <identity>
+      <id>7f895029-0b05-4311-a677-34b8bfe4852c</id>
+      <revision>1</revision>
+    </identity>
+    <calculation>
+      <precision>3</precision>
+      <exponentialThreshold>3</exponentialThreshold>
+      <trailingZeros>false</trailingZeros>
+      <significantDigitsMode>false</significantDigitsMode>
+      <roundingMode>0</roundingMode>
+      <fractions>decimal</fractions>
+    </calculation>
+    <pageModel active="false" viewMode="2" printGrid="false" printAreas="true" simpleEqualsOnly="false" printBackgroundImages="true">
+      <paper id="9" orientation="Portrait" width="827" height="1169" />
+      <margins left="39" right="39" top="39" bottom="39" />
+      <header alignment="Center" color="#a9a9a9" />
+      <footer alignment="Center" color="#a9a9a9" />
+      <backgrounds />
+    </pageModel>
+    <dependencies>
+      <assembly name="SMath Studio Desktop" version="1.1.8763.0" guid="a37cba83-b69c-4c71-9992-55ff666763bd" />
+    </dependencies>
+  </settings>
+  <regions type="content">
+    <region left="40" top="16" width="708" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>KEMI – GASSER, LIGEVÆGTE, KINETIK OG TITRERING</p>
+        <p>══════════════════════════════════════════════════</p>
+      </text>
+    </region>
+    <region left="40" top="72" width="1366" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Idealgasloven med enheder, pH i svage syrer, afstemning af reaktionsskemaer med lsolve,</p>
+        <p>reaktionskinetik med odesolve og dsolve, Arrhenius-analyse med regression samt kurvetilpasning af</p>
+        <p>måledata (expfit, genfit, lgsfit).</p>
+      </text>
+    </region>
+    <region left="40" top="152" width="456" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>1. Idealgasloven (med enheder)</p>
+        <p>────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="200" width="128" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "R.g := 8.314 J/(mol*K)", "h": "3461db60db2cdf90"}-->
+      <math>
+        <input>
+          <e type="operand">R.g</e>
+          <e type="operand">8.314</e>
+          <e type="operand" style="unit">J</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">mol</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="200" width="132" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "n.g := 2 mol", "h": "a651704a5742634c"}-->
+      <math>
+        <input>
+          <e type="operand">n.g</e>
+          <e type="operand">2</e>
+          <e type="operand" style="unit">mol</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="200" width="133" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "T.g := 298 K", "h": "bfa65e504f747509"}-->
+      <math>
+        <input>
+          <e type="operand">T.g</e>
+          <e type="operand">298</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="576" top="200" width="121" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "V.g := 50 L", "h": "29da9b3a8b3ce921"}-->
+      <math>
+        <input>
+          <e type="operand">V.g</e>
+          <e type="operand">50</e>
+          <e type="operand" style="unit">L</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="240" width="142" height="36" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.g := n.g*R.g*T.g/V.g", "h": "f55d01c325127c5b"}-->
+      <math>
+        <input>
+          <e type="operand">p.g</e>
+          <e type="operand">n.g</e>
+          <e type="operand">R.g</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">T.g</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">V.g</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="240" width="168" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.g = kPa", "h": "a4920cf19ffe7f89"}-->
+      <math>
+        <input>
+          <e type="operand">p.g</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">kPa</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">99102.88</e>
+        </result>
+      </math>
+    </region>
+    <region left="416" top="240" width="156" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.g = bar", "h": "19d909c9f3e03317"}-->
+      <math>
+        <input>
+          <e type="operand">p.g</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">bar</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">99102.88</e>
+        </result>
+      </math>
+    </region>
+    <region left="608" top="240" width="162" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.g = atm", "h": "ce3e179256395d8c"}-->
+      <math>
+        <input>
+          <e type="operand">p.g</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">atm</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">99102.88</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="288" width="722" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Volumen ved normaltilstand (0 °C, 1 atm) for 1 mol:</p>
+      </text>
+    </region>
+    <region left="40" top="320" width="207" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "V.m := 1 mol*R.g*273.15 K/(1 atm)", "h": "2bd87218c12898a5"}-->
+      <math>
+        <input>
+          <e type="operand">V.m</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">mol</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">R.g</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">273.15</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">1</e>
+          <e type="operand" style="unit">atm</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="320" width="154" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "V.m = L", "h": "a28c91895a3957e7"}-->
+      <math>
+        <input>
+          <e type="operand">V.m</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">L</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">0.0224127224278312</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="384" width="498" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>2. pH i en svag syre (eddikesyre)</p>
+        <p>───────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="432" width="171" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "K.a := 1.8e-5", "h": "d91bbf13c217e0f6"}-->
+      <math>
+        <input>
+          <e type="operand">K.a</e>
+          <e type="operand">1.8e-5</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="432" width="109" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "c.a := 0.1", "h": "e6c16d16e237acc9"}-->
+      <math>
+        <input>
+          <e type="operand">c.a</e>
+          <e type="operand">0.1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="472" width="361" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "solve(x^2 + K.a*x - K.a*c.a, x) =", "h": "76d239e834f4b189"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand">K.a</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">K.a</e>
+          <e type="operand">c.a</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">solve</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="528" width="352" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "h := max(solve(x^2 + K.a*x - K.a*c.a, x))", "h": "ce90b2a85393909e"}-->
+      <math>
+        <input>
+          <e type="operand">h</e>
+          <e type="operand">x</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand">K.a</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">K.a</e>
+          <e type="operand">c.a</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">solve</e>
+          <e type="function" args="1">max</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="416" top="528" width="171" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH := -log10(h)", "h": "a6616ee3d737ff94"}-->
+      <math>
+        <input>
+          <e type="operand">pH</e>
+          <e type="operand">h</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="616" top="528" width="128" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH =", "h": "11b2d094c8dca622"}-->
+      <math>
+        <input>
+          <e type="operand">pH</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">2.87527706155014</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="560" width="820" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Symbolsk: koncentrationen af H3O+ som funktion af Ka og c:</p>
+      </text>
+    </region>
+    <region left="40" top="600" width="403" height="62" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "solve(x^2 + K*x - K*c, x) \u2192", "h": "27a63fa3afd15741"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operand">c</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">x</e>
+          <e type="function" args="2">solve</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="688" width="876" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>3. Afstemning af reaktionsskema: C3H8 + a O2 → b CO2 + c H2O</p>
+        <p>──────────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="736" width="1394" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Atombalancer for C, H og O giver et lineært ligningssystem i (a, b, c):  3 = b,  8 = 2c,  2a = 2b +</p>
+        <p>c.</p>
+      </text>
+    </region>
+    <region left="40" top="784" width="192" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "A.s := [0, 1, 0; 0, 0, 2; 2, -2, -1]", "h": "ac56d2e656d20c9e"}-->
+      <math>
+        <input>
+          <e type="operand">A.s</e>
+          <e type="operand">0</e>
+          <e type="operand">1</e>
+          <e type="operand">0</e>
+          <e type="operand">0</e>
+          <e type="operand">0</e>
+          <e type="operand">2</e>
+          <e type="operand">2</e>
+          <e type="operand">2</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">3</e>
+          <e type="operand">3</e>
+          <e type="function" args="11">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="784" width="113" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "v.s := [3; 8; 0]", "h": "bef3723d682af8e5"}-->
+      <math>
+        <input>
+          <e type="operand">v.s</e>
+          <e type="operand">3</e>
+          <e type="operand">8</e>
+          <e type="operand">0</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="864" width="192" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "lsolve(A.s, v.s) =", "h": "6c85134fc78b656a"}-->
+      <math>
+        <input>
+          <e type="operand">A.s</e>
+          <e type="operand">v.s</e>
+          <e type="function" args="2">lsolve</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="280" top="864" width="151" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "A.s^-1*v.s =", "h": "27fd80edc7b6967a"}-->
+      <math>
+        <input>
+          <e type="operand">A.s</e>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand">v.s</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="520" top="864" width="95" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "|A.s| =", "h": "5149ead9cd614c57"}-->
+      <math>
+        <input>
+          <e type="operand">A.s</e>
+          <e type="function" args="1">abs</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">4.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="960" width="554" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>4. Følgereaktion A → B → C – odesolve</p>
+        <p>───────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="1008" width="110" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "k.1 := 0.5", "h": "efe0a0f32f3c2ee1"}-->
+      <math>
+        <input>
+          <e type="operand">k.1</e>
+          <e type="operand">0.5</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="1008" width="110" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "k.2 := 0.2", "h": "219a7649b0f0078d"}-->
+      <math>
+        <input>
+          <e type="operand">k.2</e>
+          <e type="operand">0.2</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1040" width="875" height="74" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Kin := odesolve([a'(t) = -k.1*a(t); b'(t) = k.1*a(t) - k.2*b(t); c'(t) = k.2*b(t)], [a; b; c], t, 0, 30, a(0) = 1, b(0) = 0, c(0) = 0)", "h": "a9180d07300fa322"}-->
+      <math>
+        <input>
+          <e type="operand">Kin</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">a'</e>
+          <e type="operand">k.1</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">a</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">b'</e>
+          <e type="operand">k.1</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">a</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">k.2</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">b</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">c'</e>
+          <e type="operand">k.2</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">b</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">mat</e>
+          <e type="operand">a</e>
+          <e type="operand">b</e>
+          <e type="operand">c</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">mat</e>
+          <e type="operand">t</e>
+          <e type="operand">0</e>
+          <e type="operand">30</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">a</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">b</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">c</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≡</e>
+          <e type="function" args="8">odesolve</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1128" width="174" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Kin(5) =", "h": "bb0d5a2314523989"}-->
+      <math>
+        <input>
+          <e type="operand">5</e>
+          <e type="function" args="1">Kin</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="240" top="1128" width="139" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "t.max := ln(k.1/k.2)/(k.1 - k.2)", "h": "3796148e97ad8244"}-->
+      <math>
+        <input>
+          <e type="operand">t.max</e>
+          <e type="operand">k.1</e>
+          <e type="operand">k.2</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">ln</e>
+          <e type="operand">k.1</e>
+          <e type="operand">k.2</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="408" top="1128" width="137" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "t.max =", "h": "97d92228f0951ec8"}-->
+      <math>
+        <input>
+          <e type="operand">t.max</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">3.05430243958052</e>
+        </result>
+      </math>
+    </region>
+    <region left="576" top="1128" width="184" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Kin(t.max)[1] =", "h": "5a0547f70ab3b0f9"}-->
+      <math>
+        <input>
+          <e type="operand">t.max</e>
+          <e type="function" args="1">Kin</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">el</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.542883523363989</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="1200" width="460" height="230" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["Kin(t)[0]", "Kin(t)[1]", "Kin(t)[2]"], "xs": [], "zs": [], "x": "t", "xmin": "0", "xmax": "30", "y": "y", "ymin": "-5", "ymax": "5", "npts": 150, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Koncentrationer [A] (r\u00f8d), [B] (bl\u00e5), [C] (gr\u00f8n)", "xlabel": "", "ylabel": "", "width": 460, "height": 230, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">Kin</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">x</e>
+          <e type="function" args="1">Kin</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">x</e>
+          <e type="function" args="1">Kin</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="1456" width="764" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>5. Radioaktivt henfald og 1. ordens kinetik – dsolve</p>
+        <p>──────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="1504" width="455" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "dsolve(N'(t) = -\u03bb*N(t), N, t, N(0) = N.0) \u2192", "h": "f7f9342811fc3565"}-->
+      <math>
+        <input>
+          <e type="operand">t</e>
+          <e type="function" args="1">N'</e>
+          <e type="operand">λ</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">N</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand" style="unit">N</e>
+          <e type="operand">t</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">N</e>
+          <e type="operand">N.0</e>
+          <e type="operator" args="2">≡</e>
+          <e type="function" args="4">dsolve</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="1544" width="434" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "dsolve(c'(t) = -k*c(t)^2, c, t, c(0) = c.0) \u2192", "h": "0a18fe6b985a9ee7"}-->
+      <math>
+        <input>
+          <e type="operand">t</e>
+          <e type="function" args="1">c'</e>
+          <e type="operand">k</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">c</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">≡</e>
+          <e type="operand">c</e>
+          <e type="operand">t</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">c</e>
+          <e type="operand">c.0</e>
+          <e type="operator" args="2">≡</e>
+          <e type="function" args="4">dsolve</e>
+        </input>
+        <result action="symbolic" />
+      </math>
+    </region>
+    <region left="40" top="1584" width="141" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "T.half := 5730", "h": "252ca7b15cbaf69b"}-->
+      <math>
+        <input>
+          <e type="operand">T.half</e>
+          <e type="operand">5730</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="1584" width="116" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u03bb.C := ln(2)/T.half", "h": "3a919a67d2faed45"}-->
+      <math>
+        <input>
+          <e type="operand">λ.C</e>
+          <e type="operand">2</e>
+          <e type="function" args="1">ln</e>
+          <e type="operand">T.half</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="1584" width="172" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u03bb.C =", "h": "bef9200c2e7ae217"}-->
+      <math>
+        <input>
+          <e type="operand">λ.C</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.000120968094338559</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="1632" width="167" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "alder(r) := -ln(r)/\u03bb.C", "h": "346a155c528e4055"}-->
+      <math>
+        <input>
+          <e type="operand">r</e>
+          <e type="function" args="1">alder</e>
+          <e type="operand">r</e>
+          <e type="function" args="1">ln</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">λ.C</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="1632" width="247" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "alder(0.25) =", "h": "4da1caf1eb1cae77"}-->
+      <math>
+        <input>
+          <e type="operand">0.25</e>
+          <e type="function" args="1">alder</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">11460.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="1688" width="974" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>6. Arrhenius-plot: aktiveringsenergi fra målte hastighedskonstanter</p>
+        <p>─────────────────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="1736" width="135" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "T.k := [300; 310; 320; 330; 340]", "h": "8d9758142f17d530"}-->
+      <math>
+        <input>
+          <e type="operand">T.k</e>
+          <e type="operand">300</e>
+          <e type="operand">310</e>
+          <e type="operand">320</e>
+          <e type="operand">330</e>
+          <e type="operand">340</e>
+          <e type="operand">5</e>
+          <e type="operand">1</e>
+          <e type="function" args="7">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="1736" width="166" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "k.m := [0.0012; 0.0029; 0.0066; 0.0141; 0.0287]", "h": "dac9d6d2b404f697"}-->
+      <math>
+        <input>
+          <e type="operand">k.m</e>
+          <e type="operand">0.0012</e>
+          <e type="operand">0.0029</e>
+          <e type="operand">0.0066</e>
+          <e type="operand">0.0141</e>
+          <e type="operand">0.0287</e>
+          <e type="operand">5</e>
+          <e type="operand">1</e>
+          <e type="function" args="7">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1864" width="114" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "i := 0 .. 4", "h": "52e8c4aef279d111"}-->
+      <math>
+        <input>
+          <e type="operand">i</e>
+          <e type="operand">0</e>
+          <e type="operand">4</e>
+          <e type="function" args="2">range</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="1864" width="98" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "X[i] := 1/T.k[i]", "h": "86a22eccf6091220"}-->
+      <math>
+        <input>
+          <e type="operand">X</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">1</e>
+          <e type="operand">T.k</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">el</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="1864" width="136" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Y[i] := ln(k.m[i])", "h": "16f1d2cb9c346c49"}-->
+      <math>
+        <input>
+          <e type="operand">Y</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">k.m</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">el</e>
+          <e type="function" args="1">ln</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1904" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "E.a := -slope(X, Y)*8.314", "h": "11f8a366813c9d67"}-->
+      <math>
+        <input>
+          <e type="operand">E.a</e>
+          <e type="operand">X</e>
+          <e type="operand">Y</e>
+          <e type="function" args="2">slope</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">8.314</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="312" top="1904" width="173" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "E.a =", "h": "f5c1b22b23f9e894"}-->
+      <math>
+        <input>
+          <e type="operand">E.a</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">67309.0388376734</e>
+        </result>
+      </math>
+    </region>
+    <region left="512" top="1904" width="175" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "A.f := exp(intercept(X, Y))", "h": "7e0eeba52714f6c2"}-->
+      <math>
+        <input>
+          <e type="operand">A.f</e>
+          <e type="operand">X</e>
+          <e type="operand">Y</e>
+          <e type="function" args="2">intercept</e>
+          <e type="function" args="1">exp</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="1944" width="170" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "A.f =", "h": "30103389a6653acf"}-->
+      <math>
+        <input>
+          <e type="operand">A.f</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">634813636.280342</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="1976" width="158" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "corr(X, Y) =", "h": "7c405ec4b288891a"}-->
+      <math>
+        <input>
+          <e type="operand">X</e>
+          <e type="operand">Y</e>
+          <e type="function" args="2">corr</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.999979675118103</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="1976" width="185" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "rsquared(X, Y) =", "h": "38d6686e59fa2315"}-->
+      <math>
+        <input>
+          <e type="operand">X</e>
+          <e type="operand">Y</e>
+          <e type="function" args="2">rsquared</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.999959350649307</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="2016" width="420" height="220" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["Y", "intercept(X, Y) + slope(X, Y)*x"], "xs": ["X", "x"], "zs": [], "x": "x", "xmin": "0.0029", "xmax": "0.0034", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "linepoints", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "ln k mod 1/T", "xlabel": "", "ylabel": "", "width": 420, "height": 220, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">Y</e>
+          <e type="operand">X</e>
+          <e type="operand">Y</e>
+          <e type="function" args="2">intercept</e>
+          <e type="operand">X</e>
+          <e type="operand">Y</e>
+          <e type="function" args="2">slope</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="2256" width="456" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>7. Kurvetilpasning af måledata</p>
+        <p>────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="2312" width="1310" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Henfaldskurve tilpasses a·e^(b·t) + c med expfit; enzymkinetik (Michaelis-Menten) med genfit;</p>
+        <p>vækstkurve med logistisk funktion (lgsfit).</p>
+      </text>
+    </region>
+    <region left="40" top="2360" width="111" height="159" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "t.d := [0; 1; 2; 3; 4; 5; 6]", "h": "bbef35d2909f9937"}-->
+      <math>
+        <input>
+          <e type="operand">t.d</e>
+          <e type="operand">0</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">3</e>
+          <e type="operand">4</e>
+          <e type="operand">5</e>
+          <e type="operand">6</e>
+          <e type="operand">7</e>
+          <e type="operand">1</e>
+          <e type="function" args="9">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="2360" width="141" height="159" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "y.d := [10.1; 6.2; 3.8; 2.4; 1.6; 1.1; 0.8]", "h": "a7a86e7f92854ce8"}-->
+      <math>
+        <input>
+          <e type="operand">y.d</e>
+          <e type="operand">10.1</e>
+          <e type="operand">6.2</e>
+          <e type="operand">3.8</e>
+          <e type="operand">2.4</e>
+          <e type="operand">1.6</e>
+          <e type="operand">1.1</e>
+          <e type="operand">0.8</e>
+          <e type="operand">7</e>
+          <e type="operand">1</e>
+          <e type="function" args="9">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="2528" width="308" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.e := expfit(t.d, y.d, [10; -0.5; 0])", "h": "880d6c92e63ca35b"}-->
+      <math>
+        <input>
+          <e type="operand">p.e</e>
+          <e type="operand">t.d</e>
+          <e type="operand">y.d</e>
+          <e type="operand">10</e>
+          <e type="operand">0.5</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">0</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">mat</e>
+          <e type="function" args="3">expfit</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="2528" width="157" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.e =", "h": "5917abea8e07e650"}-->
+      <math>
+        <input>
+          <e type="operand">p.e</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="2608" width="130" height="136" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "S.c := [0.5; 1; 2; 4; 8; 16]", "h": "0a5b69a1ab90ddf2"}-->
+      <math>
+        <input>
+          <e type="operand">S.c</e>
+          <e type="operand">0.5</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">4</e>
+          <e type="operand">8</e>
+          <e type="operand">16</e>
+          <e type="operand">6</e>
+          <e type="operand">1</e>
+          <e type="function" args="8">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="2608" width="128" height="136" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "v.r := [0.9; 1.5; 2.3; 3.0; 3.5; 3.8]", "h": "6400a44ae81abc24"}-->
+      <math>
+        <input>
+          <e type="operand">v.r</e>
+          <e type="operand">0.9</e>
+          <e type="operand">1.5</e>
+          <e type="operand">2.3</e>
+          <e type="operand">3.0</e>
+          <e type="operand">3.5</e>
+          <e type="operand">3.8</e>
+          <e type="operand">6</e>
+          <e type="operand">1</e>
+          <e type="function" args="8">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="2752" width="171" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "MM(s, p) := p[0]*s/(p[1] + s)", "h": "840b9868601daf98"}-->
+      <math>
+        <input>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">p</e>
+          <e type="function" args="2">MM</e>
+          <e type="operand">p</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">p</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="2752" width="342" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.m := genfit(S.c, v.r, [4; 2], MM)", "h": "36ecccf6f995646a"}-->
+      <math>
+        <input>
+          <e type="operand">p.m</e>
+          <e type="operand">S.c</e>
+          <e type="operand">v.r</e>
+          <e type="operand">4</e>
+          <e type="operand">2</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">mat</e>
+          <e type="operand">MM</e>
+          <e type="function" args="4">genfit</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="2816" width="147" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.m =", "h": "7dbbc8ba59a55094"}-->
+      <math>
+        <input>
+          <e type="operand">p.m</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="2864" width="122" height="159" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "t.g := [0; 2; 4; 6; 8; 10; 12]", "h": "ae15ba04eb05fc57"}-->
+      <math>
+        <input>
+          <e type="operand">t.g</e>
+          <e type="operand">0</e>
+          <e type="operand">2</e>
+          <e type="operand">4</e>
+          <e type="operand">6</e>
+          <e type="operand">8</e>
+          <e type="operand">10</e>
+          <e type="operand">12</e>
+          <e type="operand">7</e>
+          <e type="operand">1</e>
+          <e type="function" args="9">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="224" top="2864" width="126" height="159" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "n.b := [2; 6; 17; 38; 60; 72; 77]", "h": "6865ae39a33fa765"}-->
+      <math>
+        <input>
+          <e type="operand">n.b</e>
+          <e type="operand">2</e>
+          <e type="operand">6</e>
+          <e type="operand">17</e>
+          <e type="operand">38</e>
+          <e type="operand">60</e>
+          <e type="operand">72</e>
+          <e type="operand">77</e>
+          <e type="operand">7</e>
+          <e type="operand">1</e>
+          <e type="function" args="9">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="2864" width="284" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.l := lgsfit(t.g, n.b, [80; 40; 0.6])", "h": "0dd9807dfc77d5ee"}-->
+      <math>
+        <input>
+          <e type="operand">p.l</e>
+          <e type="operand">t.g</e>
+          <e type="operand">n.b</e>
+          <e type="operand">80</e>
+          <e type="operand">40</e>
+          <e type="operand">0.6</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">mat</e>
+          <e type="function" args="3">lgsfit</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3040" width="150" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "p.l =", "h": "3d7c431db49d8206"}-->
+      <math>
+        <input>
+          <e type="operand">p.l</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3112" width="330" height="220" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["y.d", "p.e[0]*exp(p.e[1]*x) + p.e[2]"], "xs": ["t.d", "x"], "zs": [], "x": "x", "xmin": "0", "xmax": "6", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "linepoints", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Henfald: data og expfit", "xlabel": "", "ylabel": "", "width": 330, "height": 220, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">y.d</e>
+          <e type="operand">p.e</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">p.e</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">exp</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">p.e</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">el</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="400" top="3112" width="330" height="220" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["v.r", "MM(x, p.m)"], "xs": ["S.c", "x"], "zs": [], "x": "x", "xmin": "0.5", "xmax": "16", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "linepoints", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Michaelis-Menten: genfit", "xlabel": "", "ylabel": "", "width": 330, "height": 220, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">v.r</e>
+          <e type="operand">x</e>
+          <e type="operand">p.m</e>
+          <e type="function" args="2">MM</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">sys</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="3360" width="806" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>8. Titrerkurve: 25 mL 0,1 M HCl titreres med 0,1 M NaOH</p>
+        <p>─────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="3408" width="122" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "c.HCl := 0.1", "h": "a0fff5dd290e28c2"}-->
+      <math>
+        <input>
+          <e type="operand">c.HCl</e>
+          <e type="operand">0.1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="3408" width="107" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "V.a := 25", "h": "c4ba6e7c778e5b4b"}-->
+      <math>
+        <input>
+          <e type="operand">V.a</e>
+          <e type="operand">25</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="3408" width="110" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "c.b := 0.1", "h": "d2638ccd8152cf66"}-->
+      <math>
+        <input>
+          <e type="operand">c.b</e>
+          <e type="operand">0.1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3448" width="662" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH.t(V) := if(V < V.a, -log10((c.HCl*V.a - c.b*V)/(V.a + V)), if(V > V.a, 14 + log10((c.b*V - c.HCl*V.a)/(V.a + V)), 7))", "h": "007094cffa962a94"}-->
+      <math>
+        <input>
+          <e type="operand" style="unit">V</e>
+          <e type="function" args="1">pH.t</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operand">V.a</e>
+          <e type="operator" args="2">&lt;</e>
+          <e type="operand">c.HCl</e>
+          <e type="operand">V.a</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">c.b</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">V.a</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operand">V.a</e>
+          <e type="operator" args="2">&gt;</e>
+          <e type="operand">14</e>
+          <e type="operand">c.b</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">c.HCl</e>
+          <e type="operand">V.a</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">V.a</e>
+          <e type="operand" style="unit">V</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">log10</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">7</e>
+          <e type="function" args="3">if</e>
+          <e type="function" args="3">if</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3488" width="167" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH.t(10) =", "h": "94d5c6604c3d74b8"}-->
+      <math>
+        <input>
+          <e type="operand">10</e>
+          <e type="function" args="1">pH.t</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.36797678529459</e>
+        </result>
+      </math>
+    </region>
+    <region left="232" top="3488" width="183" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH.t(24.9) =", "h": "1a83ddae085142c5"}-->
+      <math>
+        <input>
+          <e type="operand">24.9</e>
+          <e type="function" args="1">pH.t</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">3.6981005456234</e>
+        </result>
+      </math>
+    </region>
+    <region left="448" top="3488" width="130" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH.t(25) =", "h": "2b8641e7a419e156"}-->
+      <math>
+        <input>
+          <e type="operand">25</e>
+          <e type="function" args="1">pH.t</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">7.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="608" top="3488" width="178" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pH.t(30) =", "h": "95d4f517b7bb68b8"}-->
+      <math>
+        <input>
+          <e type="operand">30</e>
+          <e type="function" args="1">pH.t</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">11.9586073148418</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3520" width="440" height="230" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-plot:{"type": "xy", "ys": ["pH.t(V)"], "xs": [], "zs": [], "x": "V", "xmin": "0", "xmax": "50", "y": "y", "ymin": "-5", "ymax": "5", "npts": 500, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "pH som funktion af tilsat NaOH [mL]", "xlabel": "", "ylabel": "", "width": 440, "height": 230, "smith": "z", "z0": "50", "bins": 10}-->
+      <plot type="2d" render="lines" grid="true" axesStyle="crossed">
+        <title />
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">pH.t</e>
+        </input>
+      </plot>
+    </region>
+    <region left="40" top="3776" width="820" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>9. Gibbs fri energi og ligevægtstemperatur (med enheder)</p>
+        <p>──────────────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="3832" width="141" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u0394H := -92.2 kJ/mol", "h": "060ac31e3e65fe6c"}-->
+      <math>
+        <input>
+          <e type="operand">ΔH</e>
+          <e type="operand">92.2</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand" style="unit">kJ</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">mol</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="3832" width="140" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u0394S := -198.7 J/(mol*K)", "h": "3730748b0aaa697e"}-->
+      <math>
+        <input>
+          <e type="operand">ΔS</e>
+          <e type="operand">198.7</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand" style="unit">J</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand" style="unit">mol</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3872" width="202" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u0394G(T) := \u0394H - T*\u0394S", "h": "973b5ae4657930e0"}-->
+      <math>
+        <input>
+          <e type="operand" style="unit">T</e>
+          <e type="function" args="1">ΔG</e>
+          <e type="operand">ΔH</e>
+          <e type="operand" style="unit">T</e>
+          <e type="operand">ΔS</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="272" top="3872" width="244" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "\u0394G(298 K) = kJ/mol", "h": "a38cc7362f79e426"}-->
+      <math>
+        <input>
+          <e type="operand">298</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">ΔG</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">kJ</e>
+          <e type="operand" style="unit">mol</e>
+          <e type="operator" args="2">/</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">32987.4</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="544" top="3872" width="110" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "T.eq := \u0394H/\u0394S", "h": "85ff533cf8330100"}-->
+      <math>
+        <input>
+          <e type="operand">T.eq</e>
+          <e type="operand">ΔH</e>
+          <e type="operand">ΔS</e>
+          <e type="operator" args="2">/</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="3912" width="168" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "T.eq = K", "h": "c15b4ccc9ab35f66"}-->
+      <math>
+        <input>
+          <e type="operand">T.eq</e>
+        </input>
+        <contract>
+          <e type="operand" style="unit">K</e>
+        </contract>
+        <result action="numeric">
+          <e type="operand">464.016104680423</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3952" width="158" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "K.eq(T) := exp(-\u0394G(T)/(R.g*T))", "h": "7eea00dd67c4802a"}-->
+      <math>
+        <input>
+          <e type="operand" style="unit">T</e>
+          <e type="function" args="1">K.eq</e>
+          <e type="operand" style="unit">T</e>
+          <e type="function" args="1">ΔG</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">R.g</e>
+          <e type="operand" style="unit">T</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">exp</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="3952" width="242" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "K.eq(298 K) =", "h": "bcaf03977931ce9a"}-->
+      <math>
+        <input>
+          <e type="operand">298</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">K.eq</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">605861.20302735</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="3992" width="252" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "K.eq(700 K) =", "h": "955b36270db15712"}-->
+      <math>
+        <input>
+          <e type="operand">700</e>
+          <e type="operand" style="unit">K</e>
+          <e type="operator" args="2">*</e>
+          <e type="function" args="1">K.eq</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.000316883010890784</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="4048" width="722" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>10. Ligevægt: tredjegradsligning for opløselighed</p>
+        <p>───────────────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="4096" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>For en opløsning med fælles ion fører ligevægten til et polynomium; polyroots finder alle rødder</p>
+        <p>(koefficienter med laveste grad først).</p>
+      </text>
+    </region>
+    <region left="40" top="4144" width="184" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "K.sp := 1.6e-10", "h": "cfb146d3755a5429"}-->
+      <math>
+        <input>
+          <e type="operand">K.sp</e>
+          <e type="operand">1.6e-10</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="4144" width="121" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "c.0 := 0.01", "h": "54e7a55902065045"}-->
+      <math>
+        <input>
+          <e type="operand">c.0</e>
+          <e type="operand">0.01</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="4184" width="240" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "r.s := polyroots([-K.sp; c.0; 1])", "h": "14af40d0fb2d125f"}-->
+      <math>
+        <input>
+          <e type="operand">r.s</e>
+          <e type="operand">K.sp</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">c.0</e>
+          <e type="operand">1</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">mat</e>
+          <e type="function" args="1">polyroots</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="4264" width="177" height="47" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "r.s =", "h": "6764c70a204fdf9b"}-->
+      <math>
+        <input>
+          <e type="operand">r.s</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="400" top="4264" width="209" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "max(r.s) =", "h": "0dc6aea7a601f4c4"}-->
+      <math>
+        <input>
+          <e type="operand">r.s</e>
+          <e type="function" args="1">max</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.59999744000819E-08</e>
+        </result>
+      </math>
+    </region>
+  </regions>
+</worksheet>
