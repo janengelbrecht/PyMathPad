@@ -38,9 +38,9 @@ UNITS = {
 
 PREFIX = {'p': sp.Rational(1, 10**12), 'n': sp.Rational(1, 10**9), 'u': sp.Rational(1, 10**6),
           'μ': sp.Rational(1, 10**6), 'm': sp.Rational(1, 1000), 'c': sp.Rational(1, 100),
-          'k': 1000, 'M': 10**6, 'G': 10**9}
+          'd': sp.Rational(1, 10), 'k': 1000, 'M': 10**6, 'G': 10**9}
 PREFIXABLE = {
-    'm': 'pnuμmck', 's': 'pnuμm', 'A': 'pnuμmk', 'V': 'nuμmkM', 'W': 'uμmkMG', 'Ω': 'mkMG',
+    'm': 'pnuμmcdk', 's': 'pnuμm', 'A': 'pnuμmk', 'V': 'nuμmkM', 'W': 'uμmkMG', 'Ω': 'mkMG',
     'ohm': 'mkMG', 'F': 'pnuμm', 'H': 'nuμm', 'Hz': 'kMG', 'N': 'mkM', 'J': 'kMG',
     'Pa': 'kMG', 'C': 'nuμm', 'S': 'uμm', 'T': 'uμm', 'mol': 'm',
 }

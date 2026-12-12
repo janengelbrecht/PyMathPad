@@ -200,11 +200,102 @@ _OPTEX = {'+': '+', '-': '-', '*': r'\cdot', '<': '<', '>': '>', '<=': r'\leq', 
           '==': '=', '!=': r'\neq'}
 
 
+def vstack(images, gap=3, indent=0):
+    images = [i for i in images if i is not None and not i.isNull()]
+    if not images:
+        return QImage(1, 1, QImage.Format_ARGB32_Premultiplied)
+    W = max(i.width() for i in images) + indent
+    H = sum(i.height() for i in images) + gap * (len(images) - 1)
+    out = QImage(W, H, QImage.Format_ARGB32_Premultiplied)
+    out.fill(Qt.transparent)
+    p = QPainter(out)
+    y = 0
+    for i in images:
+        p.drawImage(indent, y, i)
+        y += i.height() + gap
+    p.end()
+    return out
+
+
+def _bar_image(inner, color):
+    """Mathcad-programblok: lodret streg til venstre for sætningerne."""
+    out = QImage(inner.width() + 8, inner.height() + 4, QImage.Format_ARGB32_Premultiplied)
+    out.fill(Qt.transparent)
+    p = QPainter(out)
+    p.setPen(QPen(QColor(color), 1.4))
+    p.drawLine(QPointF(2, 1), QPointF(2, out.height() - 1))
+    p.drawImage(7, 2, inner)
+    p.end()
+    return out
+
+
+def _is_prog(n):
+    from .parser import Call, Assign, Id, PROGRAM_FUNCS
+    return isinstance(n, Assign) or (isinstance(n, Call) and (n.name in PROGRAM_FUNCS or (
+        n.name == 'if' and (len(n.args) == 2 or any(_has_prog(a) for a in n.args[1:]))))) or \
+        (isinstance(n, Id) and n.name in ('break', 'continue'))
+
+
+def _has_prog(n):
+    from .parser import walk
+    return any(_is_prog(x) for x in walk(n))
+
+
+def program_image(n, L, color='#000000'):
+    """Programkonstruktioner som i Mathcad: blokke med lodret streg, ←, if/otherwise, for, while."""
+    from .parser import Call, Assign, Id
+    img = lambda c: program_image(c, L, color) if _has_prog(c) else node_image(c, L, color)
+    kw = lambda t: latex_image(r'\ \mathbf{%s}\ ' % t, color)
+
+    def block(c):
+        i = img(c)
+        return _bar_image(i, color) if isinstance(c, Call) and c.name == 'program' else i
+    if isinstance(n, Assign):
+        return hconcat([img(n.lhs), latex_image(r'\ \leftarrow\ ', color), img(n.rhs)], gap=0)
+    if isinstance(n, Id):
+        return latex_image(r'\mathbf{%s}' % n.name, color)
+    a = n.args
+    if n.name == 'program':
+        return _bar_image(vstack([img(s) for s in a]), color)
+    if n.name == 'if' and len(a) == 2:
+        return hconcat([block(a[1]), kw('if'), img(a[0])], gap=0)
+    if n.name == 'if' and len(a) == 3:
+        return vstack([hconcat([block(a[1]), kw('if'), img(a[0])], gap=0),
+                       hconcat([block(a[2]), kw('otherwise')], gap=0)])
+    if n.name == 'otherwise' and len(a) == 1:
+        return hconcat([block(a[0]), kw('otherwise')], gap=0)
+    if n.name == 'while' and len(a) == 2:
+        return vstack([hconcat([kw('while'), img(a[0])], gap=0), _bar_image(img(a[1]), color)], indent=0)
+    if n.name == 'for' and len(a) == 3:
+        head = hconcat([kw('for'), img(a[0]), latex_image(r'\ \in\ ', color), img(a[1])], gap=0)
+        return vstack([head, _bar_image(img(a[2]), color)])
+    if n.name == 'for' and len(a) == 4:
+        head = hconcat([kw('for'), img(a[0]), latex_image(r';\ ', color), img(a[1]),
+                        latex_image(r';\ ', color), img(a[2])], gap=0)
+        return vstack([head, _bar_image(img(a[3]), color)])
+    if n.name == 'return':
+        return hconcat([kw('return')] + [img(x) for x in a], gap=0)
+    if n.name == 'onerror' and len(a) == 2:
+        return hconcat([block(a[0]), kw(r'on\ error'), block(a[1])], gap=0)
+    if isinstance(n, Call):                     # fx sum(...) med et program inde i
+        from .latexfmt import func_latex
+        parts = []
+        for k, x in enumerate(a):
+            if k:
+                parts.append(latex_image(',', color))
+            parts.append(img(x))
+        return hconcat([latex_image(func_latex(n.name), color), _bracket_image(hconcat(parts), color)], gap=0)
+    return latex_image(L(n), color)
+
+
 def node_image(n, L, color='#000000'):
     """Gengiv en AST-node. Udtryk uden matricer -> mathtext; med matricer sammensættes
     billedet, så matricer vises som rigtige matricer (som i Mathcad)."""
     from .parser import Matrix, Bin, Neg, Call, Index, Abs, prec, PREC
-    if not _has_matrix(n):
+    if _has_prog(n):
+        if _is_prog(n) or isinstance(n, Call):
+            return program_image(n, L, color)
+    if not _has_matrix(n) and not _has_prog(n):
         return latex_image(L(n), color)
     img = lambda c: node_image(c, L, color)
 

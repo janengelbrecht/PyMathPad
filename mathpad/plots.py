@@ -163,7 +163,7 @@ def _vec_modules(expr):
 def _sym_eval(engine, node, env, local, syms):
     engine.plot_symbols = set(syms)
     try:
-        return sp.N(engine.ev(node, env, local))
+        return sp.N(engine.ev_piecewise(node, env, local))
     finally:
         engine.plot_symbols = None
 

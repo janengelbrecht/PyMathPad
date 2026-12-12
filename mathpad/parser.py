@@ -73,6 +73,20 @@ class Matrix(Node):
 class Abs(Node):
     a: Node
 
+@dataclass
+class Assign(Node):
+    """Lokal tildeling i et program:  x := udtryk  (Mathcad ←, SMath : inde i line/while/for)."""
+    lhs: Node
+    rhs: Node
+
+# Programkonstruktioner (skrives som funktionskald i den lineære syntaks):
+#   program(s1, s2, ...)        programblok (SMath: line); værdien er den sidst udførte sætning
+#   if(c, a)                    Mathcad "a if c" (uden else)      if(c, a, b) med else
+#   otherwise(a)                Mathcad "a otherwise"
+#   while(c, krop)              for(i, område/vektor, krop)       for(init, c, skridt, krop) (SMath)
+#   return(x)  break  continue  onerror(alternativ, udtryk)
+PROGRAM_FUNCS = {'program', 'while', 'for', 'otherwise', 'return', 'onerror'}
+
 # ---------------------------------------------------------- statements
 @dataclass
 class Stmt:
@@ -139,11 +153,15 @@ def tokenize(s: str) -> List[Tok]:
             j = i + 1
             while j < n and _is_id_char(s[j]):
                 j += 1
-            # literal subscript  x.max
-            if j < n and s[j] == '.' and j + 1 < n and _is_id_char(s[j + 1]):
+            # literal subscript  x.max  (Mathcad tillader punktum i subscript: I.100.472)
+            while j < n and s[j] == '.' and j + 1 < n and _is_id_char(s[j + 1]):
                 j += 1
                 while j < n and _is_id_char(s[j]):
                     j += 1
+            # Mathcad-subscript, der slutter med punktum (ΔP.p.): punktum er ingen operator, så entydigt
+            # ('..' er områdeoperatoren: x.min..x.max)
+            if j < n and s[j] == '.' and '.' in s[i:j] and not s.startswith('..', j):
+                j += 1
             toks.append(Tok('id', s[i:j]))
             i = j
             continue
@@ -200,7 +218,7 @@ class Parser:
 
     def expr(self):
         a = self.add()
-        if self.at(*CMP):
+        while self.at(*CMP):          # kædede uligheder  a <= x <= b  (Mathcad-solve-blokke)
             op = self.next().val
             b = self.add()
             a = Bin(op, a, b)
@@ -269,8 +287,15 @@ class Parser:
             if self.at('('):
                 self.next()
                 args = []
-                if not self.at(')'):
+                if tk.val == 'for' and not self.at(')'):
+                    # for(i, a .. b, krop): løkkevariablen må ikke læses som starten på "i, a .. b"
+                    args.append(self.expr())
+                    if self.at(':='):
+                        self.next()
+                        args[0] = Assign(args[0], self.arg())
+                elif not self.at(')'):
                     args.append(self.arg())
+                if args:
                     while self.at(',', ';'):   # SMath/dansk: ; som separator
                         self.next()
                         args.append(self.arg())
@@ -312,8 +337,17 @@ class Parser:
         return a
 
     def arg(self):
-        """Funktionsargument – må være et område eller en ligning  a = b."""
+        """Funktionsargument – må være et område, en ligning  a = b  eller en lokal
+        tildeling  x := udtryk  (programblokke)."""
         a = self.range_or_expr()
+        if self.at(':='):
+            self.next()
+            if isinstance(a, Call):
+                if not all(isinstance(x, Id) for x in a.args):
+                    raise ParseError("Funktionsparametre skal være navne")
+            elif not isinstance(a, (Id, Index, Matrix)):
+                raise ParseError("Kun navne og indekserede variable kan tildeles")
+            return Assign(a, self.arg())
         if self.at('='):
             self.next()
             a = Bin('==', a, self.expr())
@@ -383,6 +417,9 @@ def parse_statement(text: str) -> Stmt:
             for a in lhs.args:
                 if not isinstance(a, Id):
                     raise ParseError("Funktionsparametre skal være navne")
+        elif isinstance(lhs, Matrix):
+            if not all(isinstance(e, Id) for r in lhs.rows for e in r):
+                raise ParseError("Flervariabel-definition kræver navne, fx [a; b] := v")
         elif not isinstance(lhs, (Id, Index)):
             raise ParseError("Kun navne, funktioner og indekserede variable kan defineres")
         rp = Parser(body[k + 1:] + [Tok('end', '')])
@@ -415,6 +452,8 @@ def parse_statement(text: str) -> Stmt:
 PREC = {'cmp': 1, '+': 2, '-': 2, '*': 3, '/': 3, 'neg': 4, '^': 5, 'post': 6, 'atom': 7}
 
 def prec(n: Node) -> int:
+    if isinstance(n, Assign):
+        return 0
     if isinstance(n, Bin):
         return PREC['cmp'] if n.op in CMP else PREC[n.op]
     if isinstance(n, Neg):
@@ -460,6 +499,8 @@ def to_text(n: Node) -> str:
         return '[' + '; '.join(', '.join(to_text(e) for e in r) for r in n.rows) + ']'
     if isinstance(n, Abs):
         return f"|{to_text(n.a)}|"
+    if isinstance(n, Assign):
+        return f"{to_text(n.lhs)} := {to_text(n.rhs)}"
     raise TypeError(n)
 
 def stmt_to_text(s: Stmt) -> str:
@@ -494,6 +535,33 @@ def walk(n: Node):
         for r in n.rows:
             for e in r:
                 yield from walk(e)
+    elif isinstance(n, Assign):
+        yield from walk(n.lhs); yield from walk(n.rhs)
+
+
+def children(n: Node):
+    """De direkte undernoder."""
+    if isinstance(n, Bin):
+        return [n.a, n.b]
+    if isinstance(n, (Neg, Fact, Abs)):
+        return [n.a]
+    if isinstance(n, Call):
+        return list(n.args)
+    if isinstance(n, Index):
+        return [n.base] + list(n.idx)
+    if isinstance(n, Range):
+        return [n.start, n.end] + ([n.second] if n.second is not None else [])
+    if isinstance(n, Matrix):
+        return [e for r in n.rows for e in r]
+    if isinstance(n, Assign):
+        return [n.lhs, n.rhs]
+    return []
+
+
+def is_program(n: Node) -> bool:
+    """Indeholder udtrykket programkonstruktioner (lokale tildelinger, løkker ...)?"""
+    return any(isinstance(x, Assign) or (isinstance(x, Call) and x.name in PROGRAM_FUNCS) or
+               (isinstance(x, Id) and x.name in ('break', 'continue')) for x in walk(n))
 
 
 # ------------------------------------------------- tolerant (live) parsing

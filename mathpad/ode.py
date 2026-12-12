@@ -118,6 +118,30 @@ def _equations(node):
 
 
 # --------------------------------------------------------------- odesolve
+def _solve_linear(exprs, top):
+    """Isolér de højeste afledte, når ligningerne er lineære i dem (også med Piecewise-led,
+    som sp.solve ikke altid klarer). None, hvis systemet ikke er lineært."""
+    tops = set(top)
+    A = sp.zeros(len(exprs), len(top))
+    rhs = sp.zeros(len(exprs), 1)
+    for i, e in enumerate(exprs):
+        for j, s in enumerate(top):
+            c = sp.diff(e, s)
+            if c.free_symbols & tops:
+                return None
+            A[i, j] = c
+        rest = e.subs({s: 0 for s in top})
+        if rest.free_symbols & tops:
+            return None
+        rhs[i] = -rest
+    if not all(A[i, j].is_number for i in range(A.rows) for j in range(A.cols)):
+        return None
+    if A.det() == 0:
+        return None
+    x = A.LUsolve(rhs)
+    return [dict(zip(top, x))]
+
+
 def _build_system(engine, eq_nodes, funcs, tvar, env, local):
     """Returnér (orders, rhs(t, Y) -> dY) for et system af ODE'er."""
     orders = {f: 0 for f in funcs}
@@ -139,16 +163,28 @@ def _build_system(engine, eq_nodes, funcs, tvar, env, local):
         raise _err(f"Ingen afledte af {', '.join(missing)} i ligningerne")
     syms = {_sym_name(f, k): sp.Symbol(_sym_name(f, k)) for f in funcs for k in range(orders[f] + 1)}
     loc = {**local, **syms, tvar: T}
+    from .engine import EvalError
     exprs = []
     for eq in rewritten:
         a, b = _eq_parts(eq)
-        e = engine.ev(a, env, loc, 'num') - engine.ev(b, env, loc, 'num')
-        exprs.append(sp.N(_mag(e)))
+        try:
+            e = engine.ev(a, env, loc, 'num') - engine.ev(b, env, loc, 'num')
+        except EvalError:
+            # if-programmer i ligningen (fx  Flow(t, y) := if ... otherwise ...) → Piecewise
+            e = engine.ev_piecewise(a, env, loc, 'num') - engine.ev_piecewise(b, env, loc, 'num')
+        e = _mag(e)
+        try:
+            e = sp.N(e)
+        except Exception:
+            pass
+        exprs.append(e)
     top = [syms[_sym_name(f, orders[f])] for f in funcs]
     if len(exprs) != len(funcs):
         raise _err(f'{len(exprs)} ligning(er) men {len(funcs)} ukendt(e) funktion(er)')
     try:
-        sol = sp.solve(exprs, top, dict=True)
+        sol = _solve_linear(exprs, top)
+        if sol is None:
+            sol = sp.solve(exprs, top, dict=True)
     except Exception as ex:
         raise _err(f'Kunne ikke isolere de højeste afledte: {ex}')
     if not sol:
@@ -168,10 +204,28 @@ def _build_system(engine, eq_nodes, funcs, tvar, env, local):
                     raise _err(f"{', '.join(sorted(str(s) for s in free))} er ikke defineret")
                 rhs.append(e)
     g = sp.lambdify([T] + state, rhs, ['numpy', 'scipy'])
+    F = _fast_scalar(g, [T] + state, rhs)
+    return orders, state, F
+
+
+def _fast_scalar(g, args, exprs):
+    """Hurtig skalar-evaluering af en lambdify'et højreside: math-modulet er langt hurtigere end numpy
+    på enkelttal og evaluerer kun den valgte gren af en Piecewise. Fejler math (fx kvadratrod af et
+    negativt tal), bruges numpy-udgaven g."""
+    try:
+        gm = sp.lambdify(args, exprs, 'math')
+    except Exception:
+        gm = None
 
     def F(t, Y):
-        return np.array(g(t, *Y), dtype=float)
-    return orders, state, F
+        if gm is not None:
+            try:
+                return np.array(gm(t, *Y), dtype=float)
+            except (ValueError, ZeroDivisionError, OverflowError, TypeError, NameError):
+                pass
+        with np.errstate(all='ignore'):
+            return np.array(g(t, *Y), dtype=float)
+    return F
 
 
 def _conditions(engine, cond_nodes, funcs, env, local):
@@ -190,6 +244,57 @@ def _conditions(engine, cond_nodes, funcs, env, local):
 
 METHODS = {'rk45': 'RK45', 'rk23': 'RK23', 'dop853': 'DOP853', 'radau': 'Radau', 'bdf': 'BDF',
            'lsoda': 'LSODA', 'stiff': 'Radau', 'adams': 'LSODA'}
+
+
+class _TooMany(Exception):
+    pass
+
+
+def _ivp(F, span, y0, method):
+    """solve_ivp med værn mod at gå i stå: ikke-glatte højresider (fx sqrt(|Δp|) med fortegnsskift)
+    kan give uendeligt små skridt ved høj præcision. Så prøves lavere præcision og en stiv løser."""
+    from scipy.integrate import solve_ivp
+    from scipy.interpolate import CubicHermiteSpline
+    attempts = [(method, 1e-9, 1e-11, 20000), ('LSODA', 1e-6, 1e-9, 300000)]
+    last = None
+    for meth, rtol, atol, cap in attempts:
+        count = [0]
+
+        def G(t, y, cap=cap):
+            count[0] += 1
+            if count[0] > cap:
+                raise _TooMany()
+            return F(t, y)
+        try:
+            r = solve_ivp(G, span, y0, method=meth, dense_output=True, rtol=rtol, atol=atol)
+        except _TooMany:
+            last = 'for mange skridt (ligningen er stiv eller ikke glat)'
+            continue
+        if r.success:
+            return r.sol
+        last = r.message
+    # sidste udvej: fast skridtlængde (RK4, som Mathcads rkfixed) med kubisk interpolation
+    n = 4000
+    ts = np.linspace(span[0], span[1], n + 1)
+    h = ts[1] - ts[0]
+    Y = np.zeros((n + 1, len(y0)))
+    D = np.zeros_like(Y)
+    Y[0] = y0
+    for i in range(n):
+        y = Y[i]
+        k1 = np.asarray(F(ts[i], y), dtype=float)
+        k2 = np.asarray(F(ts[i] + h / 2, y + h / 2 * k1), dtype=float)
+        k3 = np.asarray(F(ts[i] + h / 2, y + h / 2 * k2), dtype=float)
+        k4 = np.asarray(F(ts[i] + h, y + h * k3), dtype=float)
+        D[i] = k1
+        Y[i + 1] = y + h / 6 * (k1 + 2 * k2 + 2 * k3 + k4)
+    D[n] = np.asarray(F(ts[n], Y[n]), dtype=float)
+    if not np.all(np.isfinite(Y)):
+        raise _err(f'odesolve: {last}')
+    if h < 0:
+        ts, Y, D = ts[::-1], Y[::-1], D[::-1]
+    spl = CubicHermiteSpline(ts, Y, D, axis=0)
+    return lambda t: spl(t)
 
 
 def odesolve(engine, args, env, local):
@@ -229,17 +334,10 @@ def odesolve(engine, args, env, local):
         for f, k, _, v in conds:
             y0[idx[(f, k)]] = v
         pieces = []
-        opts = dict(method=method, dense_output=True, rtol=1e-9, atol=1e-11)
         if t0 < t2:
-            r = solve_ivp(F, (t0, t2), y0, **opts)
-            if not r.success:
-                raise _err(f'odesolve: {r.message}')
-            pieces.append((t0, t2, r.sol))
+            pieces.append((t0, t2, _ivp(F, (t0, t2), y0, method)))
         if t0 > t1:
-            r = solve_ivp(F, (t0, t1), y0, **opts)
-            if not r.success:
-                raise _err(f'odesolve: {r.message}')
-            pieces.append((t1, t0, r.sol))
+            pieces.append((t1, t0, _ivp(F, (t0, t1), y0, method)))
 
         def solution(t):
             for a, b, s in pieces:

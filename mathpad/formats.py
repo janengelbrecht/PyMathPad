@@ -5,7 +5,7 @@ import uuid
 import zipfile
 import xml.etree.ElementTree as ET
 
-from .parser import (Num, Id, Str, Bin, Neg, Fact, Call, Index, Range, Matrix, Abs, Stmt,
+from .parser import (Num, Id, Str, Bin, Neg, Fact, Call, Index, Range, Matrix, Abs, Assign, Stmt,
                      stmt_to_text, to_text, parse_statement, ParseError)
 from .document import Document, Region, default_plot
 from .engine import Settings
@@ -52,6 +52,8 @@ def _plot_from(reg):
 #      kommer uændret tilbage. Et fingeraftryk af formlens XML sikrer, at kommentaren ignoreres,
 #      hvis formlen er rettet i SMath eller Mathcad siden.
 TEXT_TAG = 'pymathpad-text:'
+ORIGIN_TAG = 'pymathpad-origin:'
+MCCONST_TAG = 'pymathpad-mathcad-constants'
 _SKIP_FP = {'result', 'resultFormat'}          # resultater skifter ved genberegning – ikke en del af formlen
 
 
@@ -115,6 +117,9 @@ def _num_or_id(text):
     return Id(text)
 
 
+SM_LOGIC = {'&': 'and', '|': 'or', '¬': 'not', '⊕': 'xor'}
+
+
 def sm_rpn_to_ast(elems):
     st = []
 
@@ -123,7 +128,8 @@ def sm_rpn_to_ast(elems):
             raise FormatError('Ugyldigt SMath-udtryk')
         vals = st[-k:] if k else []
         del st[len(st) - k:]
-        return vals
+        # en definition (:) inde i et andet udtryk er en lokal tildeling i en programblok
+        return [Assign(v.lhs, v.rhs) if isinstance(v, _Def) else v for v in vals]
 
     for e in elems:
         if local(e.tag) != 'e':
@@ -156,11 +162,13 @@ def sm_rpn_to_ast(elems):
                 elif v == '+':
                     st.append(a)
                 else:
-                    st.append(Call(v, [a]))
+                    st.append(Call(SM_LOGIC.get(v, v), [a]))
             else:
                 args = pop(k)
                 if v == ':':
                     st.append(_Def(args[0], args[1]))
+                elif v in SM_LOGIC:
+                    st.append(Call(SM_LOGIC[v], args))
                 elif v == 'el':
                     st.append(Index(args[0], args[1:]))
                 elif v in ('*', '+', '-', '/', '^', '<', '>') or v in SM_OP_IN:
@@ -191,6 +199,9 @@ def sm_rpn_to_ast(elems):
                 st.append(Abs(args[0]))
             elif v == 'transpose' and len(args) == 1:
                 st.append(Bin('^', args[0], Id('T')))
+            elif v == 'line' and len(args) >= 2:
+                # line(s1, ..., sn, rækker, kolonner) – SMath-programblok
+                st.append(Call('program', args[:-2]))
             else:
                 st.append(Call(v, args))
     if len(st) != 1:
@@ -262,12 +273,31 @@ def ast_to_sm(n, out, defined):
         E('operand', str(len(n.rows)))
         E('operand', str(len(n.rows[0])))
         E('function', 'mat', len(n.rows) * len(n.rows[0]) + 2)
+    elif isinstance(n, Assign):
+        if isinstance(n.lhs, Call):
+            for a in n.lhs.args:
+                ast_to_sm(a, out, defined)
+            E('function', n.lhs.name, len(n.lhs.args))
+        else:
+            ast_to_sm(n.lhs, out, defined)
+        ast_to_sm(n.rhs, out, defined)
+        E('operator', ':', 2)
     elif isinstance(n, Call):
         for a in n.args:
             ast_to_sm(a, out, defined)
-        E('function', n.name, len(n.args))
+        if n.name == 'program':
+            E('operand', str(len(n.args)))
+            E('operand', '1')
+            E('function', 'line', len(n.args) + 2)
+        elif n.name in SM_LOGIC_OUT and len(n.args) == (1 if n.name == 'not' else 2):
+            E('operator', SM_LOGIC_OUT[n.name], len(n.args))
+        else:
+            E('function', n.name, len(n.args))
     else:
         raise FormatError(f'Kan ikke skrive {n}')
+
+
+SM_LOGIC_OUT = {v: k for k, v in SM_LOGIC.items()}
 
 
 def read_sm(path) -> Document:
@@ -279,6 +309,21 @@ def read_sm(path) -> Document:
             doc.settings.decimals = int(st.text)
         if local(st.tag) == 'exponentialThreshold' and (st.text or '').strip().isdigit():
             doc.settings.exp_threshold = int(st.text)
+    # SMath-arrays starter ved indeks 1. Ark gemt af PyMathPad bærer deres egen ORIGIN i en
+    # kommentar; ældre PyMathPad-ark (med formeltekst-kommentarer, uden ORIGIN) brugte 0.
+    origin = None
+    pymathpad = False
+    for c in root.iter():
+        if c.tag is ET.Comment:
+            t = c.text or ''
+            if t.startswith(ORIGIN_TAG):
+                try:
+                    origin = int(t[len(ORIGIN_TAG):])
+                except ValueError:
+                    pass
+            elif t.startswith(TEXT_TAG) or t.startswith(PLOT_TAG):
+                pymathpad = True
+    doc.settings.origin = origin if origin is not None else (0 if pymathpad else 1)
     exact = set()          # regioner hvor den originale PyMathPad-tekst er genskabt
     for reg in root.iter():
         if local(reg.tag) != 'region':
@@ -321,6 +366,12 @@ def read_sm(path) -> Document:
             except Exception as ex:
                 text = f'"[SMath-import fejlede: {ex}]"'
                 doc.regions.append(Region('text', x, y, text.strip('"')))
+                continue
+            try:
+                parse_statement(text)
+            except ParseError:
+                # SMath-notation uden PyMathPad-modstykke (fx '…' i en matrix): vis som tekst
+                doc.regions.append(Region('text', x, y, text))
                 continue
             doc.regions.append(Region('math', x, y, text))
         elif 'text' in kids:
@@ -384,6 +435,7 @@ def write_sm(doc: Document, path, sizes=None):
     ET.SubElement(calc, q('significantDigitsMode')).text = 'false'
     ET.SubElement(calc, q('roundingMode')).text = '0'
     ET.SubElement(calc, q('fractions')).text = 'decimal'
+    calc.append(ET.Comment(f'{ORIGIN_TAG}{doc.settings.origin}'))
     pm = ET.SubElement(st, q('pageModel'), {'active': 'false', 'viewMode': '2', 'printGrid': 'false',
                                             'printAreas': 'true', 'simpleEqualsOnly': 'false',
                                             'printBackgroundImages': 'true'})
@@ -523,9 +575,72 @@ MC_UNIT_IN = {'ohm': 'Ω', 'kohm': 'kΩ', 'Mohm': 'MΩ', 'deg': 'deg', 'μF': 'u
               'μs': 'us', 'μm': 'um', 'μA': 'uA', 'μV': 'uV'}
 
 
+_PROV_META = {'originRef', 'parentRef', 'comment', 'originComment', 'contentHash', 'hash'}
+ML_SOLVERS = {'Find', 'Minerr', 'Maximize', 'Minimize', 'Odesolve', 'Pdesolve'}
+ML_LOGIC = {'and': 'and', 'or': 'or', 'not': 'not', 'xor': 'xor'}
+
+
+def _unwrap(el):
+    """<provenance> (kopieret fra et andet ark) omslutter selve udtrykket – pak det ud."""
+    while local(el.tag) == 'provenance':
+        inner = [c for c in el if isinstance(c.tag, str) and local(c.tag) not in _PROV_META]
+        if not inner:
+            raise FormatError('Tom provenance')
+        el = inner[0]
+    return el
+
+
+def _ml_program_stmt(el):
+    """Én sætning i et Mathcad-program -> AST."""
+    el = _unwrap(el)
+    ln = local(el.tag)
+    kids = [_unwrap(c) for c in el if isinstance(c.tag, str)]
+    if ln == 'localDefine':
+        lhs_el = kids[0]
+        if local(lhs_el.tag) == 'function':
+            fk = [c for c in lhs_el if isinstance(c.tag, str)]
+            lhs = Call(ml_to_ast(fk[0]).name, [ml_to_ast(p) for p in fk[1]] if len(fk) > 1 else [])
+        else:
+            lhs = ml_to_ast(lhs_el)
+        return Assign(lhs, ml_to_ast(kids[1]))
+    if ln in ('ifThen', 'if'):
+        return Call('if', [ml_to_ast(kids[0]), _ml_program_stmt(kids[1])])
+    if ln == 'otherwise':
+        return Call('otherwise', [_ml_program_stmt(kids[0])])
+    if ln == 'for':
+        return Call('for', [ml_to_ast(kids[0]), ml_to_ast(kids[1]), _ml_program_stmt(kids[2])])
+    if ln == 'while':
+        return Call('while', [ml_to_ast(kids[0]), _ml_program_stmt(kids[1])])
+    if ln in ('break', 'continue'):
+        return Id(ln)
+    if ln == 'return':
+        return Call('return', [_ml_program_stmt(kids[0])] if kids else [])
+    if ln in ('onError', 'tryCatch'):
+        # Mathcad viser "a on error b": b regnes, og ved fejl bruges a
+        return Call('onerror', [_ml_program_stmt(kids[0]), _ml_program_stmt(kids[1])])
+    if ln == 'program':
+        stmts = [_ml_program_stmt(k) for k in kids]
+        return stmts[0] if len(stmts) == 1 and not isinstance(stmts[0], Assign) else Call('program', stmts)
+    return ml_to_ast(el)
+
+
 def ml_to_ast(el):
+    el = _unwrap(el)
     ln = local(el.tag)
     kids = [c for c in el if isinstance(c.tag, str)]
+    if ln in ('program', 'localDefine', 'ifThen', 'if', 'otherwise', 'for', 'while', 'break', 'continue',
+              'return', 'onError', 'tryCatch'):
+        return _ml_program_stmt(el)
+    if ln == 'symEval':
+        # "x := udtryk → nøgleord": brug Mathcads gemte symbolske resultat, hvis der er et nøgleord
+        # (coeffs, solve, ...), som PyMathPad ikke selv kan genskabe; ellers selve udtrykket
+        cmd = next((k for k in kids if local(k.tag) == 'command'), None)
+        res = next((k for k in kids if local(k.tag) == 'symResult'), None)
+        if cmd is not None and res is not None and len([c for c in res if isinstance(c.tag, str)]):
+            return ml_to_ast([c for c in res if isinstance(c.tag, str)][0])
+        return ml_to_ast(kids[0])
+    if ln == 'eval':                                # "x := udtryk = resultat" – definitionen er udtrykket
+        return ml_to_ast(kids[0])
     if ln == 'id':
         name = (el.text or '').strip()
         sub = el.get('subscript')
@@ -556,7 +671,7 @@ def ml_to_ast(el):
         cells = [ml_to_ast(k) for k in kids]
         return Matrix([[cells[j * r + i] for j in range(c)] for i in range(r)])  # kolonne-major
     if ln == 'apply':
-        op = kids[0]
+        op = _unwrap(kids[0])
         opn = local(op.tag)
         rest = kids[1:]
 
@@ -590,6 +705,18 @@ def ml_to_ast(el):
         if opn == 'indexer':
             a = args()
             return Index(a[0], a[1:])
+        if opn == 'matcol':                     # M⟨j⟩
+            return Call('col', args())
+        if opn == 'determinant':
+            return Abs(args()[0])
+        if opn == 'polyroots':
+            return Call('polyroots', args())
+        if opn in ML_LOGIC:
+            return Call(ML_LOGIC[opn], args())
+        if opn in ML_SOLVERS:
+            return Call(opn, args())
+        if opn == 'vectorize':                  # elementvis beregning – udtrykket regnes som det er
+            return args()[0]
         if opn in ('summation', 'product', 'integral', 'derivative', 'nthDerivative'):
             lam = next(k for k in rest if local(k.tag) == 'lambda')
             bv = next(k for k in lam if local(k.tag) == 'boundVars')
@@ -614,14 +741,15 @@ def ml_to_ast(el):
 
 
 def ml_stmt(el) -> Stmt:
+    el = _unwrap(el)
     ln = local(el.tag)
-    kids = [c for c in el if isinstance(c.tag, str)]
+    kids = [_unwrap(c) for c in el if isinstance(c.tag, str)]
     if ln in ('define', 'globalDefine'):
         lhs_el = kids[0]
         if local(lhs_el.tag) == 'function':
-            fk = [c for c in lhs_el]
+            fk = [c for c in lhs_el if isinstance(c.tag, str)]
             name = ml_to_ast(fk[0]).name
-            params = [ml_to_ast(p) for p in fk[1]] if len(fk) > 1 else []
+            params = [ml_to_ast(p) for p in fk[1] if isinstance(p.tag, str)] if len(fk) > 1 else []
             lhs = Call(name, params)
         else:
             lhs = ml_to_ast(lhs_el)
@@ -637,6 +765,39 @@ def ml_stmt(el) -> Stmt:
     return Stmt('expr', rhs=ml_to_ast(el))
 
 
+def _stored_result(math_el):
+    """Mathcads gemte numeriske resultat af en evaluering: tal (SI) eller liste af tal (matrix,
+    søjlevis), ellers None. Bruges kun til at sammenligne med vores egen beregning."""
+    res = next((e for e in math_el.iter() if isinstance(e.tag, str) and local(e.tag) == 'result'), None)
+    if res is None:
+        return None
+
+    def num(e):
+        t = local(e.tag)
+        if t == 'real':
+            return float(e.text)
+        if t == 'complex':
+            parts = [float(k.text) for k in e if isinstance(k.tag, str) and local(k.tag) == 'real']
+            return complex(*parts) if len(parts) == 2 else None
+        if t == 'unitedValue':
+            k = next((k for k in e if isinstance(k.tag, str) and local(k.tag) in ('real', 'complex')), None)
+            return num(k) if k is not None else None
+        return None
+    try:
+        for e in res:
+            if not isinstance(e.tag, str):
+                continue
+            if local(e.tag) == 'matrix':
+                vals = [num(k) for k in e if isinstance(k.tag, str)]
+                return vals if vals and all(v is not None for v in vals) else None
+            v = num(e)
+            if v is not None:
+                return v
+    except (TypeError, ValueError):
+        return None
+    return None
+
+
 def _read_mathcad_root(root, doc: Document, prime=False):
     y_auto = 20
     for reg in root.iter():
@@ -647,35 +808,74 @@ def _read_mathcad_root(root, doc: Document, prime=False):
         y = float(y) if y is not None else y_auto
         y_auto = y + 40
         kids = {local(c.tag): c for c in reg if isinstance(c.tag, str)}
+        try:
+            base = max(0.0, float(reg.get('align-y')) - y)    # Mathcad regner i grundlinjens rækkefølge
+        except (TypeError, ValueError):
+            base = 0.0
+
+        def add(r, base=base):
+            r.base = base
+            doc.regions.append(r)
         spec = _plot_from(reg)
         if spec is not None:
-            doc.regions.append(Region('plot', x, y, plot=spec))
+            add(Region('plot', x, y, plot=spec))
             continue
         if 'math' in kids:
+            mc_err = kids['math'].get('error')      # fejl, som Mathcad selv viste ved sidste beregning
+            mc_res = _stored_result(kids['math'])   # resultat, som Mathcad gemte (til kontrol)
+
+            def add(r, base=base, mc_err=mc_err, mc_res=mc_res):
+                r.base = base
+                if mc_err:
+                    r.mc_error = mc_err
+                if mc_res is not None:
+                    r.mc_result = mc_res
+                doc.regions.append(r)
             orig = _text_from(reg, kids['math'])
             if orig is not None:
-                doc.regions.append(Region('math', x, y, orig))
+                add(Region('math', x, y, orig))
                 continue
             mk = [c for c in kids['math'] if isinstance(c.tag, str)]
             if not mk:
                 continue
+            disabled = kids['math'].get('disable-calc') == 'true'
+            txt = None
             try:
                 txt = stmt_to_text(ml_stmt(mk[0]))
                 parse_statement(txt)
-                doc.regions.append(Region('math', x, y, txt))
             except Exception as ex:
-                doc.regions.append(Region('text', x, y, f'[Mathcad-import fejlede: {ex}]'))
+                if disabled:
+                    add(Region('text', x, y, f'[deaktiveret] {txt or ""}'.strip()))
+                elif txt is not None and txt.strip() in ('.', ','):
+                    add(Region('text', x, y, txt.strip()))      # løst tegnsætningstegn i en matematikregion
+                else:
+                    add(Region('text', x, y, f'[Mathcad-import fejlede: {ex}]'))
+                continue
+            if disabled:
+                # deaktiveret i Mathcad (beregnes ikke) – vises som tekst
+                add(Region('text', x, y, f'[deaktiveret] {txt}'))
+            else:
+                add(Region('math', x, y, txt))
         elif 'text' in kids:
-            paras = [ftext(p) for p in kids['text'].iter() if local(p.tag) in ('p', 'Paragraph')]
+            paras = [' '.join(ftext(p).split()) for p in kids['text'].iter() if local(p.tag) in ('p', 'Paragraph')]
             txt = '\n'.join(paras) if paras else ftext(kids['text'])
-            doc.regions.append(Region('text', x, y, txt.strip()))
+            add(Region('text', x, y, txt.strip()))
+        elif 'pageBreak' in kids:
+            continue
         elif 'plot' in kids:
-            doc.regions.append(Region('text', x, y, '[Mathcad-graf – ikke importeret]'))
+            add(Region('text', x, y, '[Mathcad-graf – ikke importeret]'))
         else:
-            doc.regions.append(Region('text', x, y, f'[Mathcad-region ({", ".join(kids)}) ikke understøttet]'))
+            add(Region('text', x, y, f'[Mathcad-region ({", ".join(kids)}) ikke understøttet]'))
+    ours = False
+    mcconst = False
     for el in root.iter():
-        if local(el.tag) == 'builtInVariables' and el.get('array-origin'):
+        if el.tag is ET.Comment and 'pymathpad' in (el.text or ''):
+            ours = True
+            mcconst = mcconst or (el.text or '').strip() == MCCONST_TAG
+        elif isinstance(el.tag, str) and local(el.tag) == 'builtInVariables' and el.get('array-origin'):
             doc.settings.origin = int(el.get('array-origin'))
+    # ark fra Mathcad selv: Mathcads indbyggede konstanter (γ = Eulers konstant) gælder
+    doc.settings.mathcad_constants = mcconst or not ours
 
 
 def read_xmcd(path) -> Document:
@@ -790,8 +990,87 @@ def ast_to_ml(n, defined, parent_prec=0):
             for i in range(rows):
                 m.append(ast_to_ml(n.rows[i][j], defined))
         return m
+    def stmt(s):
+        """Sætning i et program."""
+        if isinstance(s, Assign):
+            d = el('localDefine')
+            if isinstance(s.lhs, Call):
+                f = el('function')
+                f.append(ident(s.lhs.name))
+                bv = el('boundVars')
+                for p in s.lhs.args:
+                    bv.append(ident(p.name))
+                f.append(bv)
+                d.append(f)
+            else:
+                d.append(ast_to_ml(s.lhs, defined))
+            d.append(ast_to_ml(s.rhs, defined))
+            return d
+        if isinstance(s, Id) and s.name in ('break', 'continue'):
+            return el(s.name)
+        if isinstance(s, Call):
+            a = s.args
+            if s.name == 'program':
+                p = el('program')
+                for x in a:
+                    p.append(stmt(x))
+                return p
+            if s.name == 'if' and len(a) == 2:
+                e = el('ifThen')
+                e.append(ast_to_ml(a[0], defined))
+                e.append(stmt(a[1]))
+                return e
+            if s.name == 'otherwise' and len(a) == 1:
+                e = el('otherwise')
+                e.append(stmt(a[0]))
+                return e
+            if s.name == 'for' and len(a) == 3:
+                e = el('for')
+                e.append(ast_to_ml(a[0], defined))
+                e.append(ast_to_ml(a[1], defined))
+                e.append(stmt(a[2]))
+                return e
+            if s.name == 'while' and len(a) == 2:
+                e = el('while')
+                e.append(ast_to_ml(a[0], defined))
+                e.append(stmt(a[1]))
+                return e
+            if s.name == 'return' and len(a) <= 1:
+                e = el('return')
+                for x in a:
+                    e.append(stmt(x))
+                return e
+            if s.name == 'onerror' and len(a) == 2:
+                e = el('onError')
+                e.append(stmt(a[0]))
+                e.append(stmt(a[1]))
+                return e
+        return ast_to_ml(s, defined)
+
+    PROG = ('program', 'otherwise', 'for', 'while', 'return', 'onerror')
+    if isinstance(n, Assign) or (isinstance(n, Id) and n.name in ('break', 'continue')) or \
+            (isinstance(n, Call) and (n.name in PROG or (n.name == 'if' and len(n.args) == 2))):
+        if isinstance(n, Call) and n.name == 'program':
+            return stmt(n)
+        p = el('program')
+        p.append(stmt(n))
+        return p
     if isinstance(n, Call):
         a = n.args
+        if n.name == 'col' and len(a) == 2:
+            return apply('matcol', ast_to_ml(a[0], defined), ast_to_ml(a[1], defined))
+        if n.name in ('and', 'or', 'xor') and len(a) == 2:
+            return apply(n.name, sub(a[0], 2), sub(a[1], 2))
+        if n.name == 'not' and len(a) == 1:
+            return apply('not', ast_to_ml(a[0], defined))
+        if n.name in ML_SOLVERS:
+            op = el(n.name)
+            if len(a) == 1:
+                return apply(None, ast_to_ml(a[0], defined), op_el=op)
+            seq = el('sequence')
+            for x in a:
+                seq.append(ast_to_ml(x, defined))
+            return apply(None, seq, op_el=op)
         if n.name == 'sqrt' and len(a) == 1:
             return apply('sqrt', ast_to_ml(a[0], defined))
         if n.name == 'nthroot' and len(a) == 2:
@@ -848,6 +1127,8 @@ def write_xmcd(doc: Document, path, sizes=None):
                                           'equality': 'bold-equal', 'symbolic-evaluation': 'right-arrow'})
     ET.SubElement(pres, w('mathFormat'), {'instance': 'general'})
     calc = ET.SubElement(st, w('calculation'))
+    if getattr(doc.settings, 'mathcad_constants', False):
+        calc.append(ET.Comment(MCCONST_TAG))
     ET.SubElement(calc, w('builtInVariables'), {'array-origin': str(doc.settings.origin),
                                                 'convergence-tolerance': '0.001',
                                                 'constraint-tolerance': '0.001', 'random-seed': '1',

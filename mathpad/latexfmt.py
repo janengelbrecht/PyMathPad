@@ -1,7 +1,7 @@
 """AST -> LaTeX (matplotlib mathtext-kompatibel delmængde) og talformatering."""
 import math
 import sympy as sp
-from .parser import (Num, Id, Str, Bin, Neg, Fact, Call, Index, Range, Matrix, Abs,
+from .parser import (Num, Id, Str, Bin, Neg, Fact, Call, Index, Range, Matrix, Abs, Assign,
                      prec, PREC, CMP)
 from . import units as U
 
@@ -124,6 +124,8 @@ def node_latex(n, defined=frozenset()):
         return r'%s\,..\,%s' % (L(n.start), L(n.end))
     if isinstance(n, Matrix):
         return r'\left[%s\right]' % r';\ '.join(','.join(L(e) for e in r) for r in n.rows)
+    if isinstance(n, Assign):
+        return r'%s \leftarrow %s' % (L(n.lhs), L(n.rhs))
     if isinstance(n, Call):
         a = n.args
         if n.name == 'sqrt' and len(a) == 1:

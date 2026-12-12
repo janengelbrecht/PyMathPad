@@ -25,10 +25,11 @@ class Region:
     w: float = 0
     h: float = 0
     id: int = field(default_factory=new_id)
+    base: float = 0           # grundlinjens afstand fra toppen (Mathcad: align-y) – bruges til beregningsrækkefølgen
 
     def copy(self):
         return Region(self.kind, self.x, self.y, self.text,
-                      dict(self.plot) if self.plot else None, self.w, self.h)
+                      dict(self.plot) if self.plot else None, self.w, self.h, base=self.base)
 
 
 def default_plot():
@@ -44,8 +45,9 @@ class Document:
     env: dict = field(default_factory=dict)
 
     def ordered(self):
-        # Mathcad: top->bund; regioner hvis top ligger inden for samme linje beregnes venstre->højre
-        return sorted(self.regions, key=lambda r: (round(r.y / 4), r.x))
+        # Mathcad: top->bund; regioner hvis grundlinje ligger inden for samme linje beregnes
+        # venstre->højre (en høj formel med brøk til højre for en lav regnes efter den)
+        return sorted(self.regions, key=lambda r: (round((r.y + r.base) / 4), r.x))
 
     def defined_names(self):
         names = set()
