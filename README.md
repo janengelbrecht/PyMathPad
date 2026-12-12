@@ -55,7 +55,10 @@ Klik på arket for at sætte det røde kors, og skriv. Mens du skriver, vises ud
 | Numerisk / i enhed | `x =`, `F = kN` |
 | Symbolsk | `(x+1)^2 →` (eller `->`, Ctrl+.) |
 | Område / indeks | `i := 0 .. 10`, `t := 0, 0.1 .. 1`, `v[i] := i^2` |
-| Matrix | `M := [1, 2; 3, 4]`, `M^T`, `M^-1`, `|M|` |
+| Matrix | `M := [1, 2; 3, 4]`, `M^T`, `M^-1`, `|M|`, `col(M, j)` (Mathcad M⟨j⟩), `row(M, i)`, `[a; b] := v` |
+| Programmer | `f(n) := program(s := 0, for(k, 1 .. n, s := s + k), s)` – `x := …` er lokal tildeling (Mathcad ←). `if(c, a)` / `otherwise(b)` (Mathcad "a if c", "b otherwise"), `if(c, a, b)`, `while(c, krop)`, `for(i, område eller vektor, krop)`, `break`, `continue`, `return(x)`, `onerror(alternativ, udtryk)`, `and or xor not`. Et program direkte i arket (SMath `line`) definerer sine variable i arket |
+| Solve-blokke | `Given`, derefter betingelser som `x^2 + y^2 == 4`, `0 <= x <= 3`, og `Find(x, y)`, `Minerr(x, y)`, `Maximize(f, x)`, `Minimize(f, x)` (gæt defineres før `Given`); `F(p) := Find(x)` giver en funktion af blokken. Differentialligninger: `Given`, `y'(t) == -y(t)`, `y(0) == 1`, `y := Odesolve(t, 10)` |
+| Strenge | `concat strlen substr num2str str2num error`; strenge kan stå i matricer, og `csort`/`rsort` sorterer rækker med tekst og enheder |
 | Alle rødder (også komplekse) | `solve(x^4 + 1, x) =`, `solve(a == b, x)`, `polyroots(v)`, `root(f, x, a, b)` |
 | Transformationer | `laplace(f, t, s) →`, `ilaplace(F, s, t) →` (også `invlaplace`), `fourier(f, t, ω) →`, `ifourier(F, ω, t) →`, `ztrans(f, n, z) →`, `iztrans(F, z, n) →`. Variablene kan udelades (standard t/s, t/ω, n/z) |
 | FFT (Mathcad-konvention) | `fft(v)`/`ifft(c)`: reelle data, faktor 1/√n, +i, halvt spektrum (n/2+1). `FFT`/`IFFT`: faktor 1/n, −i. `cfft`/`icfft`, `CFFT`/`ICFFT`: komplekse vektorer og matricer, fuldt spektrum. `npfft`/`npifft`: numpy-konvention |
@@ -95,7 +98,7 @@ Store numeriske matricer regnes med numpy (500×500: invers, lsolve og produkt p
 | Mathcad 15 `.xmcd` | ja | ja |
 | Mathcad Prime `.mcdx` | ja (matematik og tekst) | nej – gem som `.xmcd`, som Prime kan konvertere |
 
-Begrænsninger: Alle grafindstillinger gemmes i .sm- og .xmcd-filerne og genindlæses fuldt ud af PyMathPad. SMath viser X-Y- og 3D-grafer; Mathcad viser en tekstnote. Funktioner, der kun findes i PyMathPad (fx odesolve med betingelser som argumenter, pdesolve, filterdesign og flere statistikfunktioner), beregnes ikke af SMath/Mathcad selv. Mathcad-programmering, solve-blokke (Given/Find) og billeder importeres ikke.
+Begrænsninger: Alle grafindstillinger gemmes i .sm- og .xmcd-filerne og genindlæses fuldt ud af PyMathPad. SMath viser X-Y- og 3D-grafer; Mathcad viser en tekstnote. Funktioner, der kun findes i PyMathPad (fx odesolve med betingelser som argumenter, pdesolve, filterdesign og flere statistikfunktioner), beregnes ikke af SMath/Mathcad selv. Mathcad-programmer og SMath-programblokke (`line`, `while`, `for`, `if`) samt solve-blokke (Given/Find/Minerr/Maximize/Minimize/Odesolve) importeres og beregnes. Mathcad-grafer og billeder importeres ikke, og deaktiverede Mathcad-formler vises som tekst. SMath-ark får ORIGIN = 1 (SMath tæller fra 1). SMaths symbolske regning med udefinerede variable (fx `x[1]` uden at x er defineret, eller vektorer af polynomier i en udefineret variabel) og matricer, hvis elementer er matricer, understøttes ikke. I ark importeret fra Mathcad er γ Eulers konstant, når arket ikke selv definerer γ (som i Mathcad).
 
 ## Tests
 
