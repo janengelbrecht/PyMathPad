@@ -301,12 +301,56 @@ def sheet():
          ('hist', dict(ys=['rnorm(300, 0, 1)'], title='Histogram', width=215, height=210)))
 
     # ------------------------------------------------------------------ 21
-    S.h('21. Filformater og begrænsninger')
+    S.h('21. Programmer, solve-blokke og strenge')
+    G(S, 'program(...) er en programblok (Mathcads lodrette streg, SMath line). Sætningerne udføres i '
+         'rækkefølge; lokale tildelinger skrives med := og lækker ikke ud af en definition. Værdien er den '
+         'sidste sætnings. if(betingelse, værdi) uden else og otherwise(værdi) danner en if-kæde.',
+      'sg(x) := program(if(x < 0, -1), if(x > 0, 1), otherwise(0))', 'sg(-4) =', 'sg(0) =')
+    G(S, 'Løkker: for(i, område eller vektor, krop), while(betingelse, krop). break og continue styrer '
+         'løkken, return(x) afslutter programmet. Flere sætninger i en krop samles i program(...).',
+      'sk(n) := program(s := 0, for(k, 1 .. n, s := s + k), s)', 'sk(100) =',
+      'gcd2(a, b) := program(while(b != 0, program(t := b, b := mod(a, b), a := t)), a)', 'gcd2(84, 36) =')
+    G(S, 'break/continue og return. Vektorer kan bygges element for element i en løkke.',
+      'fb(n) := program(s := 0, for(k, 1 .. 100, program(if(k > n, break), s := s + k)), s)', 'fb(4) =',
+      'kv(n) := program(for(i, 0 .. n - 1, w[i] := i^2), w)', 'kv(4) =')
+    G(S, 'onerror(alternativ, udtryk) giver alternativet, hvis udtrykket fejler. Logik: and, or, xor, not '
+         'og kædede uligheder som 0 <= x <= 1.',
+      'fe(x) := onerror(-1, 1/x)', 'fe(0) =', 'ret(x) := program(if(x > 1, return(100)), 2*x)', 'ret(5) =')
+    S.r('and(1, 0) =', 'or(1, 0) =', 'xor(1, 1) =', 'not(0) =', '2 <= 3 <= 4 =')
+    G(S, 'Solve-blok: Given efterfulgt af ligninger (==) og uligheder; Find(x, y) løser med gættene som '
+         'startværdier. Minerr giver mindste kvadraters løsning, Maximize/Minimize(f, x) optimerer f.')
+    S.r('xs := 1', 'ys := 1')
+    S.m('Given')
+    S.r('xs^2 + ys^2 == 4', 'xs - ys == 0')
+    S.r('sol := Find(xs, ys)', 'sol =')
+    S.r('ws := 1', 'Given', 'ws >= 0')
+    S.r('fw(ws) := 5 - (ws - 2)^2', 'Maximize(fw, ws) =')
+    S.r('fq(w) := (w - 1)^2', 'wm := 5', 'Given', 'wm >= 3', 'Minimize(fq, wm) =')
+    S.r('xm := 1', 'Given', 'xm^2 == -1')
+    S.r('Minerr(xm) =')
+    G(S, 'Odesolve i en solve-blok (Mathcad-form): differentialligning og begyndelsesbetingelse efter Given. '
+         'Resultatet er en funktion.')
+    S.m('Given')
+    S.r("y'(t) == -2*y(t)", 'y(0) == 1')
+    S.r('y := Odesolve(t, 3)', 'y(0.5) =', 'exp(-1) =')
+    G(S, 'Strenge: concat, strlen, substr(s, start, antal), num2str, str2num, error(tekst) og testene '
+         'IsString, IsScalar, IsArray. Matricer kan indeholde strenge. eval(x) beregner x numerisk (SMath).',
+      'concat("Py", "Math") =', 'strlen("abc") =', 'substr("PyMathPad", 2, 4) =', 'num2str(42) =')
+    S.r('str2num("2.5") * 2 =', 'eval(2/3) =', 'IsString("a") =', 'IsScalar(5) =', 'IsArray([1; 2]) =')
+    S.r('fx(x) := if(x < 0, error("x skal være positiv"), sqrt(x))', 'fx(9) =')
+    G(S, 'Søjle og række af en matrix: col(M, j) og row(M, i). Sortering: csort(M, j) og rsort(M, i). '
+         'Flere variable på én gang: [a; b] := vektor.',
+      'Ms := [3, 1; 1, 2; 2, 0]', 'col(Ms, 0) =', 'row(Ms, 1) =', 'csort(Ms, 0) =', 'rsort(Ms, 0) =')
+    S.r('[pa; pb] := [5; 7]', 'pa + pb =')
+
+    # ------------------------------------------------------------------ 22
+    S.h('22. Filformater og begrænsninger')
     S.t('PyMathPad gemmer i sit eget format .mpad og kan læse og skrive SMath Studio (.sm) og Mathcad 15 '
         '(.xmcd). Mathcad Prime (.mcdx) kan læses. Grafer gemmes med alle indstillinger i .sm- og .xmcd-filerne '
         '(SMath viser dem som 2D/3D-grafer, Mathcad som en tekstnote). Funktioner, der kun findes i PyMathPad '
         '(fx odesolve med betingelser som argumenter, pdesolve og filterdesign), beregnes ikke af SMath eller '
-        'Mathcad selv. Mathcad-programmering og solve-blokke (Given/Find) importeres ikke.')
+        'Mathcad selv. Programmer og solve-blokke læses og skrives i begge formater. Grafer og billeder i '
+        'Mathcad-filer importeres ikke, og deaktiverede Mathcad-formler vises som tekst.')
     return S
 
 

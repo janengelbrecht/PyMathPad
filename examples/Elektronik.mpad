@@ -4,7 +4,8 @@
  "settings": {
   "decimals": 3,
   "exp_threshold": 3,
-  "origin": 0
+  "origin": 0,
+  "mathcad_constants": false
  },
  "regions": [
   {
@@ -14,7 +15,8 @@
    "text": "ELEKTRONIK – KREDSLØB, IMPEDANS, FILTRE OG SIGNALER\n═══════════════════════════════════════════════════════",
    "plot": null,
    "w": 778.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -23,7 +25,8 @@
    "text": "Eksemplet gennemgår typiske elektronikberegninger: Ohms lov med enheder, komplekse impedanser, RC-\nog RLC-kredsløb, Bode-, Nyquist- og Smith-diagrammer, analoge og digitale filtre, transientanalyse\nmed Laplace og odesolve samt FFT af signaler.",
    "plot": null,
    "w": 1380.0,
-   "h": 56.0
+   "h": 56.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -32,7 +35,8 @@
    "text": "1. Ohms lov, effekt og spændingsdeler (med enheder)\n─────────────────────────────────────────────────────",
    "plot": null,
    "w": 750.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -41,7 +45,8 @@
    "text": "U.0 := 12 V",
    "plot": null,
    "w": 125,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -50,7 +55,8 @@
    "text": "R.1 := 4.7 kΩ",
    "plot": null,
    "w": 140,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -59,7 +65,8 @@
    "text": "R.2 := 10 kΩ",
    "plot": null,
    "w": 135,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -68,7 +75,8 @@
    "text": "I.0 := U.0/(R.1 + R.2)",
    "plot": null,
    "w": 122,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -77,7 +85,8 @@
    "text": "I.0 = mA",
    "plot": null,
    "w": 150,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -86,7 +95,8 @@
    "text": "P.0 := U.0*I.0",
    "plot": null,
    "w": 128,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -95,7 +105,8 @@
    "text": "P.0 = mW",
    "plot": null,
    "w": 160,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -104,7 +115,8 @@
    "text": "U.ud := U.0*R.2/(R.1 + R.2)",
    "plot": null,
    "w": 137,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -113,7 +125,8 @@
    "text": "U.ud =",
    "plot": null,
    "w": 149,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -122,7 +135,8 @@
    "text": "R.p := recip(1/R.1 + 1/R.2)",
    "plot": null,
    "w": 124,
-   "h": 36
+   "h": 36,
+   "base": 0
   },
   {
    "kind": "math",
@@ -131,7 +145,8 @@
    "text": "R.p = kΩ",
    "plot": null,
    "w": 152,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "text",
@@ -140,7 +155,8 @@
    "text": "2. RC-lavpasfilter – kompleks overføringsfunktion\n───────────────────────────────────────────────────",
    "plot": null,
    "w": 722.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -149,7 +165,8 @@
    "text": "C.1 := 100 nF",
    "plot": null,
    "w": 143,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -158,7 +175,8 @@
    "text": "f.c := 1/(2*π*R.1*C.1)",
    "plot": null,
    "w": 147,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -167,7 +185,8 @@
    "text": "f.c = Hz",
    "plot": null,
    "w": 165,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -176,7 +195,8 @@
    "text": "H.RC(f) := 1/(1 + 1i*2*π*f*R.1*C.1)",
    "plot": null,
    "w": 235,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -185,7 +205,8 @@
    "text": "|H.RC(f.c)| =",
    "plot": null,
    "w": 169,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -194,7 +215,8 @@
    "text": "arg(H.RC(f.c)) = deg",
    "plot": null,
    "w": 227,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -203,7 +225,8 @@
    "text": "20*log10(|H.RC(10*f.c)|) =",
    "plot": null,
    "w": 317,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -212,7 +235,8 @@
    "text": "H.RC(f.c) =",
    "plot": null,
    "w": 190,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -221,7 +245,8 @@
    "text": "Re(H.RC(f.c)) =",
    "plot": null,
    "w": 172,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -230,7 +255,8 @@
    "text": "Im(H.RC(f.c)) =",
    "plot": null,
    "w": 186,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -239,7 +265,8 @@
    "text": "Den kompleks konjugerede (skrives med streg over – i palette/tekst: conj) og fortegnet af realdelen:",
    "plot": null,
    "w": 1408.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -248,7 +275,8 @@
    "text": "conj(H.RC(f.c)) =",
    "plot": null,
    "w": 190,
-   "h": 29
+   "h": 29,
+   "base": 0
   },
   {
    "kind": "math",
@@ -257,7 +285,8 @@
    "text": "csgn(H.RC(f.c)) =",
    "plot": null,
    "w": 174,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -298,7 +327,8 @@
     "bins": 10
    },
    "w": 360,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -339,7 +369,8 @@
     "bins": 10
    },
    "w": 330,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "text",
@@ -348,7 +379,8 @@
    "text": "3. Serie-RLC: resonans, godhed og impedans\n────────────────────────────────────────────",
    "plot": null,
    "w": 624.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -357,7 +389,8 @@
    "text": "R.3 := 20 Ω",
    "plot": null,
    "w": 125,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -366,7 +399,8 @@
    "text": "L.1 := 10 mH",
    "plot": null,
    "w": 139,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -375,7 +409,8 @@
    "text": "C.2 := 10 uF",
    "plot": null,
    "w": 132,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -384,7 +419,8 @@
    "text": "Z(f) := R.3 + 1i*2*π*f*L.1 + 1/(1i*2*π*f*C.2)",
    "plot": null,
    "w": 341,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -393,7 +429,8 @@
    "text": "f.0 := 1/(2*π*sqrt(L.1*C.2))",
    "plot": null,
    "w": 157,
-   "h": 36
+   "h": 36,
+   "base": 0
   },
   {
    "kind": "math",
@@ -402,7 +439,8 @@
    "text": "f.0 = Hz",
    "plot": null,
    "w": 166,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -411,7 +449,8 @@
    "text": "Q := 1/R.3*sqrt(L.1/C.2)",
    "plot": null,
    "w": 144,
-   "h": 39
+   "h": 39,
+   "base": 0
   },
   {
    "kind": "math",
@@ -420,7 +459,8 @@
    "text": "Q =",
    "plot": null,
    "w": 118,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -429,7 +469,8 @@
    "text": "|Z(f.0)| =",
    "plot": null,
    "w": 145,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -438,7 +479,8 @@
    "text": "|Z(2*f.0)| =",
    "plot": null,
    "w": 204,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -447,7 +489,8 @@
    "text": "arg(Z(2*f.0)) = deg",
    "plot": null,
    "w": 256,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -456,7 +499,8 @@
    "text": "Smith-kortet viser impedansen normeret til Z0 = 50 Ω, når frekvensen gennemløbes. Polargrafen viser\n|Z| som funktion af fasevinklen.",
    "plot": null,
    "w": 1394.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -497,7 +541,8 @@
     "bins": 10
    },
    "w": 320,
-   "h": 320
+   "h": 320,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -538,7 +583,8 @@
     "bins": 10
    },
    "w": 380,
-   "h": 320
+   "h": 320,
+   "base": 0
   },
   {
    "kind": "text",
@@ -547,7 +593,8 @@
    "text": "4. Transientrespons med Laplace-transformation\n────────────────────────────────────────────────",
    "plot": null,
    "w": 680.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -556,7 +603,8 @@
    "text": "Et 2. ordens system med ω0 = 2 rad/s og ζ = 0,25. Trinresponset findes ved invers Laplace-\ntransformation.",
    "plot": null,
    "w": 1268.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -565,7 +613,8 @@
    "text": "G(s) := 4/(s^2 + s + 4)",
    "plot": null,
    "w": 156,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -574,7 +623,8 @@
    "text": "ilaplace(G(s)/s, s, t) →",
    "plot": null,
    "w": 429,
-   "h": 39
+   "h": 39,
+   "base": 0
   },
   {
    "kind": "math",
@@ -583,7 +633,8 @@
    "text": "laplace(exp(-2*t)*cos(3*t), t, s) →",
    "plot": null,
    "w": 277,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -592,7 +643,8 @@
    "text": "invlaplace(1/(s*(s + 1)), s, t) →",
    "plot": null,
    "w": 217,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -601,7 +653,8 @@
    "text": "y.step(t) := 1 - exp(-t/2)*(cos(sqrt(15)*t/2) + sin(sqrt(15)*t/2)/sqrt(15))",
    "plot": null,
    "w": 374,
-   "h": 43
+   "h": 43,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -643,7 +696,8 @@
     "bins": 10
    },
    "w": 420,
-   "h": 240
+   "h": 240,
+   "base": 0
   },
   {
    "kind": "text",
@@ -652,7 +706,8 @@
    "text": "5. RLC-transient med odesolve (SI-værdier uden enheder)\n─────────────────────────────────────────────────────────",
    "plot": null,
    "w": 806.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -661,7 +716,8 @@
    "text": "Kondensatorladningen q(t) i en serie-RLC-kreds efter at 12 V tilsluttes: L·q'' + R·q' + q/C = U.",
    "plot": null,
    "w": 1352.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -670,7 +726,8 @@
    "text": "L.v := 0.01",
    "plot": null,
    "w": 120,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -679,7 +736,8 @@
    "text": "R.v := 20",
    "plot": null,
    "w": 106,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -688,7 +746,8 @@
    "text": "C.v := 10e-6",
    "plot": null,
    "w": 166,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -697,7 +756,8 @@
    "text": "U.v := 12",
    "plot": null,
    "w": 107,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -706,7 +766,8 @@
    "text": "q := odesolve(L.v*q''(t) + R.v*q'(t) + q(t)/C.v = U.v, q, t, 0, 0.01, q(0) = 0, q'(0) = 0)",
    "plot": null,
    "w": 654,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -715,7 +776,8 @@
    "text": "u.C(t) := q(t)/C.v",
    "plot": null,
    "w": 128,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -724,7 +786,8 @@
    "text": "u.C(0.002) =",
    "plot": null,
    "w": 195,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -733,7 +796,8 @@
    "text": "u.C(0.01) =",
    "plot": null,
    "w": 148,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -774,7 +838,8 @@
     "bins": 10
    },
    "w": 420,
-   "h": 240
+   "h": 240,
+   "base": 0
   },
   {
    "kind": "text",
@@ -783,7 +848,8 @@
    "text": "6. Analoge filtre: Butterworth og Chebyshev\n─────────────────────────────────────────────",
    "plot": null,
    "w": 638.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -792,7 +858,8 @@
    "text": "butterworth(fc, fs, Ac, As): fc = pasbåndskant [Hz] med dæmpning Ac [dB], fs = stopbåndskant [Hz]\nmed mindst As [dB]. Resultatet er en matrix med tæller- og nævnerkoefficienter [b, a]; række k er\nkoefficienten til s^k.",
    "plot": null,
    "w": 1366.0,
-   "h": 56.0
+   "h": 56.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -801,7 +868,8 @@
    "text": "B := butterworth(1 kHz, 3 kHz, 1, 40)",
    "plot": null,
    "w": 341,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -810,7 +878,8 @@
    "text": "B =",
    "plot": null,
    "w": 312,
-   "h": 151
+   "h": 151,
+   "base": 0
   },
   {
    "kind": "math",
@@ -819,7 +888,8 @@
    "text": "filterorder(\"butter\", 1 kHz, 3 kHz, 1, 40) =",
    "plot": null,
    "w": 393,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -828,7 +898,8 @@
    "text": "filterorder(\"cheby\", 1 kHz, 3 kHz, 1, 40) =",
    "plot": null,
    "w": 392,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -837,7 +908,8 @@
    "text": "Ch := chebyshev(1 kHz, 3 kHz, 1, 40)",
    "plot": null,
    "w": 343,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -846,7 +918,8 @@
    "text": "tf(Ch, s) →",
    "plot": null,
    "w": 538,
-   "h": 34
+   "h": 34,
+   "base": 0
   },
   {
    "kind": "math",
@@ -855,7 +928,8 @@
    "text": "20*log10(|freqs(B, 1 kHz)|) =",
    "plot": null,
    "w": 304,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -864,7 +938,8 @@
    "text": "20*log10(|freqs(B, 3 kHz)|) =",
    "plot": null,
    "w": 352,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -873,7 +948,8 @@
    "text": "Ch.sos := chebyshev(1 kHz, 3 kHz, 1, 40, \"sos\")",
    "plot": null,
    "w": 415,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -882,7 +958,8 @@
    "text": "Ch.sos =",
    "plot": null,
    "w": 515,
-   "h": 50
+   "h": 50,
+   "base": 0
   },
   {
    "kind": "math",
@@ -891,7 +968,8 @@
    "text": "HP := butterworth(3 kHz, 1 kHz, 1, 40)",
    "plot": null,
    "w": 352,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -900,7 +978,8 @@
    "text": "20*log10(|freqs(HP, 3 kHz)|) =",
    "plot": null,
    "w": 315,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -909,7 +988,8 @@
    "text": "20*log10(|freqs(HP, 1 kHz)|) =",
    "plot": null,
    "w": 363,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -952,7 +1032,8 @@
     "bins": 10
    },
    "w": 400,
-   "h": 320
+   "h": 320,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -994,7 +1075,8 @@
     "bins": 10
    },
    "w": 300,
-   "h": 320
+   "h": 320,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1003,7 +1085,8 @@
    "text": "7. Digitalt filter via bilineær transformation\n────────────────────────────────────────────────",
    "plot": null,
    "w": 680.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1012,7 +1095,8 @@
    "text": "F.s := 48000",
    "plot": null,
    "w": 136,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1021,7 +1105,8 @@
    "text": "D.z := bilinear(B, F.s)",
    "plot": null,
    "w": 197,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1030,7 +1115,8 @@
    "text": "D.z =",
    "plot": null,
    "w": 280,
-   "h": 154
+   "h": 154,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1039,7 +1125,8 @@
    "text": "20*log10(|freqz(D.z, 1000, F.s)|) =",
    "plot": null,
    "w": 369,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1048,7 +1135,8 @@
    "text": "20*log10(|freqz(D.z, 3000, F.s)|) =",
    "plot": null,
    "w": 380,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1090,7 +1178,8 @@
     "bins": 10
    },
    "w": 480,
-   "h": 240
+   "h": 240,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1099,7 +1188,8 @@
    "text": "8. Stabilitet: Nyquist-diagram for en sløjfeforstærkning\n──────────────────────────────────────────────────────────",
    "plot": null,
    "w": 820.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1108,7 +1198,8 @@
    "text": "L.loop(ω) := 2.5/((1i*ω + 1)*(1i*ω/2 + 1)*(1i*ω/4 + 1))",
    "plot": null,
    "w": 314,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1117,7 +1208,8 @@
    "text": "ω.180 := root(Im(L.loop(ω)), ω, 1, 10)",
    "plot": null,
    "w": 317,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1126,7 +1218,8 @@
    "text": "ω.180 =",
    "plot": null,
    "w": 141,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1135,7 +1228,8 @@
    "text": "|L.loop(ω.180)| =",
    "plot": null,
    "w": 201,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1144,7 +1238,8 @@
    "text": "Kurven omkranser ikke punktet −1, så den lukkede sløjfe er stabil (forstærkningsmargin > 1).",
    "plot": null,
    "w": 1296.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1185,7 +1280,8 @@
     "bins": 10
    },
    "w": 380,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1194,7 +1290,8 @@
    "text": "9. FFT af et firkantsignal\n────────────────────────────",
    "plot": null,
    "w": 400.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1203,7 +1300,8 @@
    "text": "N := 64",
    "plot": null,
    "w": 100,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1212,7 +1310,8 @@
    "text": "k := 0 .. N - 1",
    "plot": null,
    "w": 152,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1221,7 +1320,8 @@
    "text": "x[k] := if(k < N/2, 1, -1)",
    "plot": null,
    "w": 209,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1230,7 +1330,8 @@
    "text": "c := fft(x)",
    "plot": null,
    "w": 117,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1239,7 +1340,8 @@
    "text": "length(c) =",
    "plot": null,
    "w": 154,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1248,7 +1350,8 @@
    "text": "IFFT(FFT(x))[5] =",
    "plot": null,
    "w": 175,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1257,7 +1360,8 @@
    "text": "ifft(c)[40] =",
    "plot": null,
    "w": 142,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1266,7 +1370,8 @@
    "text": "C.f := cfft(x)",
    "plot": null,
    "w": 133,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1275,7 +1380,8 @@
    "text": "length(C.f) =",
    "plot": null,
    "w": 161,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1284,7 +1390,8 @@
    "text": "Re(icfft(C.f)[3]) =",
    "plot": null,
    "w": 171,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1293,7 +1400,8 @@
    "text": "Re(ICFFT(CFFT(x))[3]) =",
    "plot": null,
    "w": 232,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1302,7 +1410,8 @@
    "text": "|npfft(x)[1]| =",
    "plot": null,
    "w": 186,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1311,7 +1420,8 @@
    "text": "Re(npifft(npfft(x))[2]) =",
    "plot": null,
    "w": 229,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1320,7 +1430,8 @@
    "text": "j := 0 .. N/2",
    "plot": null,
    "w": 114,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1329,7 +1440,8 @@
    "text": "A[j] := |c[j]|",
    "plot": null,
    "w": 104,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1370,7 +1482,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 220
+   "h": 220,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1411,7 +1524,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 220
+   "h": 220,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1420,7 +1534,8 @@
    "text": "10. Diode i serie med modstand – arbejdspunkt med root\n────────────────────────────────────────────────────────",
    "plot": null,
    "w": 792.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1429,7 +1544,8 @@
    "text": "I.s := 1e-12",
    "plot": null,
    "w": 155,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1438,7 +1554,8 @@
    "text": "U.T := 0.02585",
    "plot": null,
    "w": 154,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1447,7 +1564,8 @@
    "text": "R.d := 1000",
    "plot": null,
    "w": 128,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1456,7 +1574,8 @@
    "text": "U.f := 5",
    "plot": null,
    "w": 93,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1465,7 +1584,8 @@
    "text": "u.D := root(I.s*(exp(u/U.T) - 1) - (U.f - u)/R.d, u, 0, 1)",
    "plot": null,
    "w": 339,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1474,7 +1594,8 @@
    "text": "u.D =",
    "plot": null,
    "w": 125,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1483,7 +1604,8 @@
    "text": "i.D := (U.f - u.D)/R.d",
    "plot": null,
    "w": 123,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1492,7 +1614,8 @@
    "text": "i.D =",
    "plot": null,
    "w": 119,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1501,7 +1624,8 @@
    "text": "11. FM-spektrum med Bessel-funktioner\n───────────────────────────────────────",
    "plot": null,
    "w": 554.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1510,7 +1634,8 @@
    "text": "Ved frekvensmodulation med modulationsindeks β er sidebåndenes amplituder Jn(n, β).",
    "plot": null,
    "w": 1170.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1519,7 +1644,8 @@
    "text": "β := 2.4",
    "plot": null,
    "w": 103,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1528,7 +1654,8 @@
    "text": "n := 0 .. 8",
    "plot": null,
    "w": 120,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1537,7 +1664,8 @@
    "text": "J0(β) =",
    "plot": null,
    "w": 144,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1546,7 +1674,8 @@
    "text": "J1(β) =",
    "plot": null,
    "w": 134,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1587,7 +1716,8 @@
     "bins": 10
    },
    "w": 420,
-   "h": 220
+   "h": 220,
+   "base": 0
   }
  ]
 }

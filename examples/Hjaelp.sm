@@ -3,7 +3,7 @@
 <worksheet xmlns="http://smath.info/schemas/worksheet/1.0">
   <settings ppi="96">
     <identity>
-      <id>d272a50c-b7f4-412f-a760-7d51ba964a28</id>
+      <id>97792258-a03e-4d4a-9de0-a2e73409d489</id>
       <revision>1</revision>
     </identity>
     <calculation>
@@ -13,6 +13,7 @@
       <significantDigitsMode>false</significantDigitsMode>
       <roundingMode>0</roundingMode>
       <fractions>decimal</fractions>
+      <!--pymathpad-origin:0-->
     </calculation>
     <pageModel active="false" viewMode="2" printGrid="false" printAreas="true" simpleEqualsOnly="false" printBackgroundImages="true">
       <paper id="9" orientation="Portrait" width="827" height="1169" />
@@ -2287,7 +2288,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="400" top="5112" width="147" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="5112" width="127" height="54" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "product(k, k, 1, 5) =", "h": "bd5f29c35bbfda32"}-->
       <math>
         <input>
@@ -2298,7 +2299,7 @@
           <e type="function" args="4">product</e>
         </input>
         <result action="numeric">
-          <e type="operand">0</e>
+          <e type="operand">120.0</e>
         </result>
       </math>
     </region>
@@ -2319,12 +2320,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="5232" width="1030" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5192" width="1030" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Grænseværdier: limit(f, x, a) og ensidede limit(f, x, a, "right"/"left").</p>
       </text>
     </region>
-    <region left="40" top="5272" width="130" height="37" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5224" width="130" height="37" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "limit(sin(t)/t, t, 0) \u2192", "h": "5386fadc56eebca9"}-->
       <math>
         <input>
@@ -2339,7 +2340,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="400" top="5272" width="111" height="37" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="5224" width="111" height="37" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "limit(1/t, t, 0, \"right\") \u2192", "h": "f4dade5085ad42ec"}-->
       <math>
         <input>
@@ -2354,20 +2355,20 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5328" width="372" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5288" width="372" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>11. Komplekse integraler</p>
         <p>──────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="5384" width="1408" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5344" width="1408" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>int med komplekse grænser integrerer langs en ret linje. cint(f, z, z0, r) integrerer mod uret langs</p>
         <p>cirklen |z − z0| = r (symbolsk via residuer). pathint(f, z, v) integrerer langs polygonen gennem</p>
         <p>punkterne i v. residue(f, z, z0) giver residuet.</p>
       </text>
     </region>
-    <region left="40" top="5448" width="288" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5408" width="288" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "int(w^2, w, 0, 1 + 1i) =", "h": "f7581f113e528c5f"}-->
       <math>
         <input>
@@ -2388,7 +2389,7 @@
         </result>
       </math>
     </region>
-    <region left="352" top="5448" width="217" height="35" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="352" top="5408" width="217" height="35" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "cint(1/w, w, 0, 1) \u2192", "h": "1258f200fe6dafaa"}-->
       <math>
         <input>
@@ -2403,7 +2404,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5496" width="303" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5456" width="303" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pathint(w, w, [0; 1; 1i]) =", "h": "9d3d16c24799c118"}-->
       <math>
         <input>
@@ -2425,7 +2426,7 @@
         </result>
       </math>
     </region>
-    <region left="576" top="5496" width="199" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="576" top="5456" width="199" height="32" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "residue(1/(w^2 + 1), w, 1i) \u2192", "h": "0c9a2db518bf3e63"}-->
       <math>
         <input>
@@ -2445,18 +2446,18 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5592" width="316" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5552" width="316" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>12. Transformationer</p>
         <p>──────────────────────</p>
       </text>
     </region>
-    <region left="40" top="5648" width="1296" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5600" width="1296" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Laplace: laplace(f, t, s) og ilaplace/invlaplace(F, s, t). Variablene kan udelades (t og s).</p>
       </text>
     </region>
-    <region left="40" top="5680" width="178" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5640" width="178" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "laplace(t*exp(-t)) \u2192", "h": "6ee80b94f200c824"}-->
       <math>
         <input>
@@ -2470,7 +2471,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="280" top="5680" width="186" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="5640" width="186" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ilaplace(1/(s^2 + 1)) \u2192", "h": "46612a689d39afc3"}-->
       <math>
         <input>
@@ -2486,7 +2487,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="520" top="5680" width="177" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="5640" width="177" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "invlaplace(1/(s + 2), s, t) \u2192", "h": "e6dd891ce9ef6443"}-->
       <math>
         <input>
@@ -2502,12 +2503,12 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5720" width="1408" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5680" width="1408" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Fourier (Mathcad-konvention F(ω) = ∫f(t)e^(−iωt)dt): fourier(f, t, ω), ifourier/invfourier(F, ω, t).</p>
       </text>
     </region>
-    <region left="40" top="5760" width="187" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5712" width="187" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "fourier(exp(-t^2), t, \u03c9) \u2192", "h": "3099a9e01bbbb487"}-->
       <math>
         <input>
@@ -2523,7 +2524,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="280" top="5760" width="203" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="5712" width="203" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ifourier(sqrt(\u03c0)*exp(-\u03c9^2/4), \u03c9, t) \u2192", "h": "2b12e7e22672b5ad"}-->
       <math>
         <input>
@@ -2544,7 +2545,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="520" top="5760" width="169" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="5712" width="169" height="33" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "invfourier(2/(\u03c9^2 + 1), \u03c9, t) \u2192", "h": "92d48122b811cdd9"}-->
       <math>
         <input>
@@ -2562,12 +2563,12 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5800" width="876" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5760" width="876" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>z-transformation: ztrans(f, n, z), iztrans/invztrans(F, z, n).</p>
       </text>
     </region>
-    <region left="40" top="5832" width="139" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5792" width="139" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ztrans(2^n, n, z) \u2192", "h": "b938c82dfc3c8c09"}-->
       <math>
         <input>
@@ -2581,7 +2582,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="280" top="5832" width="153" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="5792" width="153" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "iztrans(z/(z - 3), z, n) \u2192", "h": "a82a4c4463f9f527"}-->
       <math>
         <input>
@@ -2597,7 +2598,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="520" top="5832" width="163" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="5792" width="163" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "invztrans(z/(z - 1)^2, z, n) \u2192", "h": "a11047d4d758d0d4"}-->
       <math>
         <input>
@@ -2615,12 +2616,12 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5880" width="1394" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5832" width="1394" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Trin- og impulsfunktioner: Heaviside(x) (= Φ(x), Mathcads trinfunktion), Dirac(x), Kronecker(m, n).</p>
       </text>
     </region>
-    <region left="40" top="5912" width="104" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5872" width="104" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Heaviside(2) =", "h": "fdf9ec6f2e55201f"}-->
       <math>
         <input>
@@ -2632,7 +2633,7 @@
         </result>
       </math>
     </region>
-    <region left="224" top="5912" width="118" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="224" top="5872" width="118" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "\u03a6(-1) =", "h": "8f75211a41a4aaff"}-->
       <math>
         <input>
@@ -2645,7 +2646,7 @@
         </result>
       </math>
     </region>
-    <region left="400" top="5912" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="5872" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Kronecker(1, 1) =", "h": "5b8c61bd7ac619e1"}-->
       <math>
         <input>
@@ -2658,7 +2659,7 @@
         </result>
       </math>
     </region>
-    <region left="624" top="5912" width="164" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="624" top="5872" width="164" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "laplace(Dirac(t), t, s) \u2192", "h": "cc09032236b39bd9"}-->
       <math>
         <input>
@@ -2671,20 +2672,20 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="5960" width="414" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5920" width="414" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>13. FFT og signalbehandling</p>
         <p>─────────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="6016" width="1366" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="5968" width="1366" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Mathcad-konventioner: fft/ifft (reelle data, faktor 1/√n, halvt spektrum), FFT/IFFT (faktor 1/n),</p>
         <p>cfft/icfft og CFFT/ICFFT (komplekse vektorer/matricer, fuldt spektrum), npfft/npifft (numpy-</p>
         <p>konvention).</p>
       </text>
     </region>
-    <region left="40" top="6080" width="126" height="182" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6032" width="126" height="182" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "u.f := [1; 0; -1; 0; 1; 0; -1; 0]", "h": "b27638acdaccddd1"}-->
       <math>
         <input>
@@ -2706,7 +2707,7 @@
         </input>
       </math>
     </region>
-    <region left="192" top="6080" width="171" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="192" top="6032" width="171" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "fft(u.f) =", "h": "20f6bfbaeec54e54"}-->
       <math>
         <input>
@@ -2718,7 +2719,7 @@
         </result>
       </math>
     </region>
-    <region left="392" top="6080" width="172" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="392" top="6032" width="172" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ifft(fft(u.f))[2] =", "h": "cc304897225dd904"}-->
       <math>
         <input>
@@ -2734,7 +2735,7 @@
         </result>
       </math>
     </region>
-    <region left="592" top="6080" width="149" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="592" top="6032" width="149" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "FFT(u.f)[2] =", "h": "107334d8f4e6301a"}-->
       <math>
         <input>
@@ -2748,7 +2749,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6272" width="180" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6224" width="180" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "IFFT(FFT(u.f))[0] =", "h": "0be39ae9cdf10ad1"}-->
       <math>
         <input>
@@ -2763,7 +2764,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6304" width="168" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6264" width="168" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "cfft(u.f)[2] =", "h": "f197595823077475"}-->
       <math>
         <input>
@@ -2777,7 +2778,7 @@
         </result>
       </math>
     </region>
-    <region left="240" top="6304" width="224" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="240" top="6264" width="224" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Re(icfft(cfft(u.f))[2]) =", "h": "987cf176190fc2be"}-->
       <math>
         <input>
@@ -2794,7 +2795,7 @@
         </result>
       </math>
     </region>
-    <region left="488" top="6304" width="161" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="488" top="6264" width="161" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "CFFT(u.f)[2] =", "h": "2d78aabd7c51cb19"}-->
       <math>
         <input>
@@ -2808,7 +2809,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6336" width="237" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6296" width="237" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Re(ICFFT(CFFT(u.f))[0]) =", "h": "09674d7eb8fdab24"}-->
       <math>
         <input>
@@ -2824,7 +2825,7 @@
         </result>
       </math>
     </region>
-    <region left="520" top="6336" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="6296" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "npfft(u.f)[2] =", "h": "80782fb169071edd"}-->
       <math>
         <input>
@@ -2838,7 +2839,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6376" width="234" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6336" width="234" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Re(npifft(npfft(u.f))[0]) =", "h": "a0410bac162814d6"}-->
       <math>
         <input>
@@ -2854,13 +2855,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6424" width="456" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6384" width="456" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>14. Analoge og digitale filtre</p>
         <p>────────────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="6480" width="1380" height="72" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6432" width="1380" height="72" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>butterworth(fc, fs, Ac, As) og chebyshev(fc, fs, Ac, As): fc = pasbåndskant [Hz] med dæmpning Ac</p>
         <p>[dB], fs = stopbåndskant [Hz] med mindst As [dB]. fs &gt; fc giver lavpas, fs &lt; fc højpas. Resultatet</p>
@@ -2868,7 +2869,7 @@
         <p>række [b0 b1 b2 a0 a1 a2] pr. 2. ordens sektion. filterorder giver ordenen.</p>
       </text>
     </region>
-    <region left="40" top="6560" width="337" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6512" width="337" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "B.f := butterworth(1000, 2000, 3, 30)", "h": "ac4d18f4af0f22ec"}-->
       <math>
         <input>
@@ -2882,7 +2883,7 @@
         </input>
       </math>
     </region>
-    <region left="408" top="6560" width="384" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="408" top="6512" width="384" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "filterorder(\"butter\", 1000, 2000, 3, 30) =", "h": "c48e693804714838"}-->
       <math>
         <input>
@@ -2898,7 +2899,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6592" width="328" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6552" width="328" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "C.f := chebyshev(1000, 2000, 3, 30)", "h": "29a7c2d5fd560617"}-->
       <math>
         <input>
@@ -2912,7 +2913,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="6624" width="317" height="151" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6584" width="317" height="151" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "B.f =", "h": "71264f7c012d6730"}-->
       <math>
         <input>
@@ -2923,7 +2924,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6792" width="772" height="50" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6744" width="772" height="50" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "chebyshev(1000, 2000, 3, 30, \"sos\") =", "h": "1819e33546b6d58d"}-->
       <math>
         <input>
@@ -2939,13 +2940,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="6848" width="1394" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6808" width="1394" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>tf(M, s) → viser H(s); freqs(M, f) giver H(j2πf); bilinear(M, Fs) giver et digitalt filter (række k</p>
         <p>= koefficient til z^−k); freqz(D, f, Fs) giver dets respons.</p>
       </text>
     </region>
-    <region left="40" top="6896" width="532" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6856" width="532" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "tf(C.f, s) \u2192", "h": "83ed46ba2aaa4cff"}-->
       <math>
         <input>
@@ -2956,7 +2957,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="6944" width="238" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6904" width="238" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "|freqs(B.f, 1000)| =", "h": "04fd11a93602f335"}-->
       <math>
         <input>
@@ -2970,7 +2971,7 @@
         </result>
       </math>
     </region>
-    <region left="400" top="6944" width="236" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="6904" width="236" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "D.f := bilinear(B.f, 44100)", "h": "481c5c3e6925a1d0"}-->
       <math>
         <input>
@@ -2982,7 +2983,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="6976" width="301" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6936" width="301" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "|freqz(D.f, 1000, 44100)| =", "h": "078752aea717e678"}-->
       <math>
         <input>
@@ -2997,13 +2998,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7032" width="386" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="6984" width="386" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>15. Differentialligninger</p>
         <p>───────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="7080" width="1394" height="88" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7040" width="1394" height="88" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>odesolve(ligning(er), y, t, t1, t2, betingelser..., [metode]) løser begyndelsesværdiproblemer (alle</p>
         <p>betingelser i samme punkt) og randværdiproblemer (betingelser i t1 og t2). Afledte skrives y'(t),</p>
@@ -3012,7 +3013,7 @@
         <p>er et synonym.</p>
       </text>
     </region>
-    <region left="40" top="7176" width="522" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7136" width="522" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "y.o := odesolve(y''(t) + y(t) = 0, y, t, 0, 10, y(0) = 0, y'(0) = 1)", "h": "c702830050e550a5"}-->
       <math>
         <input>
@@ -3041,7 +3042,7 @@
         </input>
       </math>
     </region>
-    <region left="592" top="7176" width="108" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="592" top="7136" width="108" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "y.o(\u03c0/2) =", "h": "c6464f35f3ebd4f2"}-->
       <math>
         <input>
@@ -3055,7 +3056,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7216" width="580" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7176" width="580" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "y.r := Odesolve(y'(t) = -50*(y(t) - sin(t)), y, t, 0, 2, y(0) = 0, \"bdf\")", "h": "988c88c26500eac4"}-->
       <math>
         <input>
@@ -3085,7 +3086,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="7248" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7208" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "y.r(2) =", "h": "455fabaa828dc9bd"}-->
       <math>
         <input>
@@ -3097,7 +3098,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7288" width="485" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7248" width="485" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "y.b := odesolve(y''(x) = 6*x, y, x, 0, 1, y(0) = 0, y(1) = 1)", "h": "ed9aa1519d47c3d5"}-->
       <math>
         <input>
@@ -3125,7 +3126,7 @@
         </input>
       </math>
     </region>
-    <region left="552" top="7288" width="162" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="552" top="7248" width="162" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "y.b(0.5) =", "h": "258ea8b883f9fd65"}-->
       <math>
         <input>
@@ -3137,12 +3138,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7320" width="1282" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7280" width="1282" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Systemer: ligninger og funktioner som vektorer. Resultatet S(t) er vektoren af løsningerne.</p>
       </text>
     </region>
-    <region left="40" top="7360" width="669" height="50" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7312" width="669" height="50" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "S.o := odesolve([p'(t) = q(t); q'(t) = -p(t)], [p; q], t, 0, 5, p(0) = 1, q(0) = 0)", "h": "3e032a962e6967d6"}-->
       <math>
         <input>
@@ -3182,7 +3183,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="7416" width="233" height="47" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7376" width="233" height="47" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "S.o(\u03c0) =", "h": "42aebe4663b71181"}-->
       <math>
         <input>
@@ -3194,12 +3195,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7472" width="862" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7432" width="862" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Symbolsk løsning med dsolve(ligning, y, t, betingelser...) →.</p>
       </text>
     </region>
-    <region left="40" top="7504" width="487" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7464" width="487" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dsolve(y''(t) - y(t) = 0, y, t, y(0) = 1, y'(0) = 0) \u2192", "h": "e32a4d6b6d5384b8"}-->
       <math>
         <input>
@@ -3225,7 +3226,7 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="7544" width="311" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7504" width="311" height="31" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dsolve(y'(t) = t*y(t), y, t) \u2192", "h": "3a2da3f4d2e1de7a"}-->
       <math>
         <input>
@@ -3243,14 +3244,14 @@
         <result action="symbolic" />
       </math>
     </region>
-    <region left="40" top="7584" width="1380" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7544" width="1380" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Mathcad-løsere med 1. ordens system D(x, Y) og signaturen (y0, x1, x2, punkter, D): rkfixed (RK4,</p>
         <p>fast skridt), Rkadapt (adaptiv), Bulstoer (høj præcision), Radau, Stiffb og Stiffr (stive, Jacobi-</p>
         <p>argumentet beregnes automatisk), AdamsBDF og BDF. Resultatet er matricen [x, y0, y1, ...].</p>
       </text>
     </region>
-    <region left="40" top="7648" width="181" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7608" width="181" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "D.o(x, Y) := [Y[1]; -Y[0]]", "h": "c629f31d3650338a"}-->
       <math>
         <input>
@@ -3271,7 +3272,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="7704" width="545" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7664" width="545" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "rkfixed([0; 1], 0, \u03c0, 2, D.o) =", "h": "114f71f3938392c5"}-->
       <math>
         <input>
@@ -3291,7 +3292,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7784" width="510" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7736" width="510" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Rkadapt([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "88cc828f13dcda21"}-->
       <math>
         <input>
@@ -3315,7 +3316,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7840" width="496" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7800" width="496" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Bulstoer([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "dc0a3c5ce8acbc91"}-->
       <math>
         <input>
@@ -3338,7 +3339,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7896" width="480" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7856" width="480" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Radau([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "dc04e2441db6e8dc"}-->
       <math>
         <input>
@@ -3361,7 +3362,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="7952" width="471" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7912" width="471" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Stiffb([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "a8acc179e1f80e54"}-->
       <math>
         <input>
@@ -3384,7 +3385,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8016" width="467" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="7968" width="467" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Stiffr([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "4a495c752d350d12"}-->
       <math>
         <input>
@@ -3407,7 +3408,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8072" width="517" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8032" width="517" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "AdamsBDF([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "57dd25bb801a39bb"}-->
       <math>
         <input>
@@ -3430,7 +3431,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8128" width="467" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8088" width="467" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "BDF([0; 1], 0, \u03c0, 2, D.o)[2, 1] =", "h": "21604cbb8d33b050"}-->
       <math>
         <input>
@@ -3454,14 +3455,14 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8184" width="1366" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8144" width="1366" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Partielle differentialligninger i én rumvariabel med pdesolve (linjemetoden), 1. eller 2. orden i</p>
         <p>tid: pdesolve(ligning, u, x, t, x1, x2, t1, t2, u(x, t1) = ..., [diff(u(x, t1), t) = ...],</p>
         <p>randbetingelser u(x1, t) = ... eller diff(u(x1, t), x) = ...). Resultatet er funktionen u(x, t).</p>
       </text>
     </region>
-    <region left="40" top="8256" width="806" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8208" width="806" height="34" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "u.p := pdesolve(diff(u(x, t), t) = diff(u(x, t), x, 2), u, x, t, 0, 1, 0, 0.1, u(x, 0) = sin(\u03c0*x), u(0, t) = 0, u(1, t) = 0)", "h": "fd38888a87cd41ec"}-->
       <math>
         <input>
@@ -3508,7 +3509,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="8296" width="198" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8256" width="198" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "u.p(0.5, 0.1) =", "h": "2ee514e3beb165c1"}-->
       <math>
         <input>
@@ -3521,7 +3522,7 @@
         </result>
       </math>
     </region>
-    <region left="400" top="8296" width="165" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="8256" width="165" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "exp(-\u03c0^2*0.1) =", "h": "d3c10f5cf774e363"}-->
       <math>
         <input>
@@ -3538,13 +3539,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8336" width="1408" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8296" width="1408" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Poissons ligning på et gitter (Mathcad): multigrid(M, ncycle) løser ∇²u = M på enhedskvadratet med u</p>
         <p>= 0 på randen; relax(a, b, c, d, e, f, u, rjac) løser den generelle 5-punkts differensligning.</p>
       </text>
     </region>
-    <region left="40" top="8384" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8344" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "k.m(i, j) := -1", "h": "5bdbd74bf757f72f"}-->
       <math>
         <input>
@@ -3557,7 +3558,7 @@
         </input>
       </math>
     </region>
-    <region left="208" top="8384" width="391" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="208" top="8344" width="391" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "max(multigrid(matrix(9, 9, k.m), 2)) =", "h": "504c090452a8d91e"}-->
       <math>
         <input>
@@ -3574,7 +3575,7 @@
         </result>
       </math>
     </region>
-    <region left="632" top="8384" width="129" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="632" top="8344" width="129" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "o.m(i, j) := 1", "h": "8c96a305e95b3eba"}-->
       <math>
         <input>
@@ -3586,7 +3587,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="8424" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8384" width="143" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "e.m(i, j) := -4", "h": "7019e51cf8afba18"}-->
       <math>
         <input>
@@ -3599,7 +3600,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="8456" width="217" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8416" width="217" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "u.m(i, j) := if(j = 4, 1, 0)", "h": "7e3ef9e76e62a8dd"}-->
       <math>
         <input>
@@ -3616,7 +3617,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="8496" width="1111" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8448" width="1111" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "relax(matrix(5, 5, o.m), matrix(5, 5, o.m), matrix(5, 5, o.m), matrix(5, 5, o.m), matrix(5, 5, e.m), zeros(5, 5), matrix(5, 5, u.m), 0.9)[2, 2] =", "h": "b200d55237e691d7"}-->
       <math>
         <input>
@@ -3658,19 +3659,19 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8544" width="218" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8504" width="218" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>16. Statistik</p>
         <p>───────────────</p>
       </text>
     </region>
-    <region left="40" top="8592" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8552" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Beskrivende statistik: mean, median, mode, gmean, hmean, var og stdev (population), Var og Stdev</p>
         <p>(stikprøve), skew, kurt, percentile/quantile, range, cumsum, corr, cvar.</p>
       </text>
     </region>
-    <region left="40" top="8640" width="116" height="182" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8600" width="116" height="182" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "D.s := [2; 4; 4; 4; 5; 5; 7; 9]", "h": "095d84efde04aa8e"}-->
       <math>
         <input>
@@ -3690,7 +3691,7 @@
         </input>
       </math>
     </region>
-    <region left="184" top="8640" width="147" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="184" top="8600" width="147" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "mean(D.s) =", "h": "cc2e86e434f6f85a"}-->
       <math>
         <input>
@@ -3702,7 +3703,7 @@
         </result>
       </math>
     </region>
-    <region left="360" top="8640" width="178" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="360" top="8600" width="178" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "median(D.s) =", "h": "0b134ece22fda335"}-->
       <math>
         <input>
@@ -3714,7 +3715,7 @@
         </result>
       </math>
     </region>
-    <region left="568" top="8640" width="147" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="568" top="8600" width="147" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "mode(D.s) =", "h": "aa5e0fe5d1e54633"}-->
       <math>
         <input>
@@ -3726,7 +3727,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8832" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8792" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "gmean(D.s) =", "h": "6647b1ddb4c25b5c"}-->
       <math>
         <input>
@@ -3738,7 +3739,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8872" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8832" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "hmean(D.s) =", "h": "dbb4d3291da82ea4"}-->
       <math>
         <input>
@@ -3750,7 +3751,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8904" width="127" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8864" width="127" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "var(D.s) =", "h": "d75546b6229ad9f4"}-->
       <math>
         <input>
@@ -3762,7 +3763,7 @@
         </result>
       </math>
     </region>
-    <region left="192" top="8904" width="164" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="192" top="8864" width="164" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Var(D.s) =", "h": "b47891755d4d4cd6"}-->
       <math>
         <input>
@@ -3774,7 +3775,7 @@
         </result>
       </math>
     </region>
-    <region left="384" top="8904" width="146" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="384" top="8864" width="146" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "stdev(D.s) =", "h": "bdfe5fe49a97c421"}-->
       <math>
         <input>
@@ -3786,7 +3787,7 @@
         </result>
       </math>
     </region>
-    <region left="560" top="8904" width="185" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="560" top="8864" width="185" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Stdev(D.s) =", "h": "3998d9a26819abc3"}-->
       <math>
         <input>
@@ -3798,7 +3799,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8944" width="179" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8896" width="179" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "skew(D.s) =", "h": "2873d1723661dadc"}-->
       <math>
         <input>
@@ -3810,7 +3811,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="8976" width="170" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8936" width="170" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "kurt(D.s) =", "h": "ed2ac909c6291e80"}-->
       <math>
         <input>
@@ -3822,7 +3823,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9008" width="229" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="8968" width="229" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "percentile(D.s, 0.25) =", "h": "5f42b8fefdc33bee"}-->
       <math>
         <input>
@@ -3835,7 +3836,7 @@
         </result>
       </math>
     </region>
-    <region left="296" top="9008" width="230" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="296" top="8968" width="230" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "quantile(D.s, 0.75) =", "h": "40041de23abab17c"}-->
       <math>
         <input>
@@ -3848,7 +3849,7 @@
         </result>
       </math>
     </region>
-    <region left="552" top="9008" width="148" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="552" top="8968" width="148" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "range(D.s) =", "h": "42986a119fbfb2eb"}-->
       <math>
         <input>
@@ -3860,7 +3861,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9048" width="214" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9000" width="214" height="71" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "cumsum([1; 2; 3]) =", "h": "9d5bb612b06b85f3"}-->
       <math>
         <input>
@@ -3877,7 +3878,7 @@
         </result>
       </math>
     </region>
-    <region left="520" top="9048" width="242" height="186" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="9000" width="242" height="186" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "corr(D.s, [1; 3; 2; 5; 4; 6; 8; 9]) =", "h": "35f1b9c41a6034a1"}-->
       <math>
         <input>
@@ -3900,7 +3901,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9240" width="164" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9200" width="164" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "cvar(D.s, D.s) =", "h": "c5472ad905997dc1"}-->
       <math>
         <input>
@@ -3913,13 +3914,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9280" width="1310" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9232" width="1310" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Histogrammer: hist(n eller grænser, data) giver antal; histogram(n, data) giver [midtpunkter,</p>
         <p>antal].</p>
       </text>
     </region>
-    <region left="40" top="9328" width="169" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9280" width="169" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "hist(3, D.s) =", "h": "ebeed41924452b6c"}-->
       <math>
         <input>
@@ -3932,7 +3933,7 @@
         </result>
       </math>
     </region>
-    <region left="400" top="9328" width="286" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="9280" width="286" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "histogram(3, D.s) =", "h": "265cca9fbf988eed"}-->
       <math>
         <input>
@@ -3945,12 +3946,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9400" width="946" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9360" width="946" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Kombinatorik: combin(n, k) (binomialkoefficient), permut(n, k), n!.</p>
       </text>
     </region>
-    <region left="40" top="9440" width="104" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9392" width="104" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "combin(6, 2) =", "h": "490e7a8085e4923f"}-->
       <math>
         <input>
@@ -3963,7 +3964,7 @@
         </result>
       </math>
     </region>
-    <region left="280" top="9440" width="182" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="9392" width="182" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "permut(6, 2) =", "h": "9f4cdd95bdd39d04"}-->
       <math>
         <input>
@@ -3976,7 +3977,7 @@
         </result>
       </math>
     </region>
-    <region left="520" top="9440" width="99" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="9392" width="99" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "4! =", "h": "516810ba3378702c"}-->
       <math>
         <input>
@@ -3988,13 +3989,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9480" width="1296" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9432" width="1296" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Konfidensinterval og test: tconf(v, α) giver [nedre; øvre] for middelværdien; ttest1(v, μ0),</p>
         <p>ttest2(v1, v2) (Welch) og chisqtest(observeret, forventet) giver p-værdier.</p>
       </text>
     </region>
-    <region left="40" top="9528" width="245" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9488" width="245" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "tconf(D.s, 0.05) =", "h": "346076ab524648f1"}-->
       <math>
         <input>
@@ -4007,7 +4008,7 @@
         </result>
       </math>
     </region>
-    <region left="312" top="9528" width="205" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="312" top="9488" width="205" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ttest1(D.s, 4) =", "h": "cf795aef520d037c"}-->
       <math>
         <input>
@@ -4020,7 +4021,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9584" width="258" height="94" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9536" width="258" height="94" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ttest2(D.s, [6; 7; 8; 7]) =", "h": "ef4f0ec37fe947a3"}-->
       <math>
         <input>
@@ -4039,7 +4040,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9688" width="317" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9640" width="317" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "chisqtest([10; 20], [15; 15]) =", "h": "6d32e9a19f333c6c"}-->
       <math>
         <input>
@@ -4060,13 +4061,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9760" width="442" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9720" width="442" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>17. Sandsynlighedsfordelinger</p>
         <p>───────────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="9808" width="1394" height="72" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9768" width="1394" height="72" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>For hver fordeling findes fire funktioner: d… = tæthed (sandsynlighed for diskrete), p… =</p>
         <p>fordelingsfunktion P(X ≤ x), q… = fraktil (invers af p…) og r…(m, …) = m tilfældige tal. seed(n)</p>
@@ -4074,7 +4075,7 @@
         <p>tal mellem 0 og 1.</p>
       </text>
     </region>
-    <region left="40" top="9888" width="72" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9848" width="72" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "seed(1)", "h": "4cf403df481cb2fa"}-->
       <math>
         <input>
@@ -4083,7 +4084,7 @@
         </input>
       </math>
     </region>
-    <region left="280" top="9888" width="150" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="9848" width="150" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "rnd(1) < 1 =", "h": "db68d1689148cf7e"}-->
       <math>
         <input>
@@ -4097,7 +4098,7 @@
         </result>
       </math>
     </region>
-    <region left="520" top="9888" width="201" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="9848" width="201" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "rows(rand(2, 3)) =", "h": "19c4c669fe655200"}-->
       <math>
         <input>
@@ -4111,12 +4112,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9928" width="176" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9888" width="176" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>normal(μ, σ)</p>
       </text>
     </region>
-    <region left="40" top="9960" width="221" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9920" width="221" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dnorm(0, 0, 1) =", "h": "82a50746b17ea551"}-->
       <math>
         <input>
@@ -4130,7 +4131,7 @@
         </result>
       </math>
     </region>
-    <region left="288" top="9960" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="288" top="9920" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pnorm(0, 0, 1) =", "h": "b3de19b200074365"}-->
       <math>
         <input>
@@ -4144,7 +4145,7 @@
         </result>
       </math>
     </region>
-    <region left="520" top="9960" width="248" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="9920" width="248" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qnorm(0.975, 0, 1) =", "h": "7a3654f09d4a0606"}-->
       <math>
         <input>
@@ -4158,7 +4159,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="9992" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9952" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rnorm(5, 0, 1)) =", "h": "0b8cda4258c17ad6"}-->
       <math>
         <input>
@@ -4173,12 +4174,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10032" width="218" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="9984" width="218" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>lognormal(μ, σ)</p>
       </text>
     </region>
-    <region left="40" top="10064" width="226" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10024" width="226" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dlnorm(1, 0, 1) =", "h": "8c5483e004633edc"}-->
       <math>
         <input>
@@ -4192,7 +4193,7 @@
         </result>
       </math>
     </region>
-    <region left="296" top="10064" width="205" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="296" top="10024" width="205" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "plnorm(1, 0, 1) =", "h": "f392fa3cb749cf57"}-->
       <math>
         <input>
@@ -4206,7 +4207,7 @@
         </result>
       </math>
     </region>
-    <region left="528" top="10064" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="528" top="10024" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qlnorm(0.5, 0, 1) =", "h": "fbf92b07a78eb753"}-->
       <math>
         <input>
@@ -4220,7 +4221,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10096" width="251" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10056" width="251" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rlnorm(5, 0, 1)) =", "h": "f5038baf28140bbb"}-->
       <math>
         <input>
@@ -4235,12 +4236,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10136" width="274" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10096" width="274" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>ligefordeling(a, b)</p>
       </text>
     </region>
-    <region left="40" top="10168" width="188" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10128" width="188" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dunif(0.5, 0, 1) =", "h": "a97a6b3d63c6eda4"}-->
       <math>
         <input>
@@ -4254,7 +4255,7 @@
         </result>
       </math>
     </region>
-    <region left="256" top="10168" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="256" top="10128" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "punif(0.5, 0, 1) =", "h": "28dcb61841f3b549"}-->
       <math>
         <input>
@@ -4268,7 +4269,7 @@
         </result>
       </math>
     </region>
-    <region left="488" top="10168" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="488" top="10128" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qunif(0.5, 0, 1) =", "h": "4128d016939c6f80"}-->
       <math>
         <input>
@@ -4282,7 +4283,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10200" width="234" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10160" width="234" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(runif(5, 0, 1)) =", "h": "68b5ad586d07d255"}-->
       <math>
         <input>
@@ -4297,12 +4298,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10240" width="218" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10192" width="218" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>eksponential(r)</p>
       </text>
     </region>
-    <region left="40" top="10272" width="189" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10232" width="189" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dexp(1, 1) =", "h": "717457a797594aba"}-->
       <math>
         <input>
@@ -4315,7 +4316,7 @@
         </result>
       </math>
     </region>
-    <region left="256" top="10272" width="189" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="256" top="10232" width="189" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pexp(1, 1) =", "h": "7259ce4995c81327"}-->
       <math>
         <input>
@@ -4328,7 +4329,7 @@
         </result>
       </math>
     </region>
-    <region left="472" top="10272" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="472" top="10232" width="204" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qexp(0.5, 1) =", "h": "ca8f12578dce0734"}-->
       <math>
         <input>
@@ -4341,7 +4342,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10304" width="214" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10264" width="214" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rexp(5, 1)) =", "h": "5d17d44a89de39b7"}-->
       <math>
         <input>
@@ -4355,12 +4356,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10344" width="64" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10304" width="64" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>t(d)</p>
       </text>
     </region>
-    <region left="40" top="10376" width="175" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10336" width="175" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dt(0, 10) =", "h": "4dcdfe9499854be5"}-->
       <math>
         <input>
@@ -4373,7 +4374,7 @@
         </result>
       </math>
     </region>
-    <region left="240" top="10376" width="154" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="240" top="10336" width="154" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pt(0, 10) =", "h": "c73d3e5e13befa9c"}-->
       <math>
         <input>
@@ -4386,7 +4387,7 @@
         </result>
       </math>
     </region>
-    <region left="424" top="10376" width="212" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="424" top="10336" width="212" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qt(0.975, 10) =", "h": "26e0149a2cf3f52f"}-->
       <math>
         <input>
@@ -4399,7 +4400,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10408" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10368" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rt(5, 10)) =", "h": "9bb3bd3630a49b19"}-->
       <math>
         <input>
@@ -4413,12 +4414,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10448" width="78" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10400" width="78" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>χ²(d)</p>
       </text>
     </region>
-    <region left="40" top="10480" width="201" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10440" width="201" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dchisq(1, 2) =", "h": "11c552124ba1eeb6"}-->
       <math>
         <input>
@@ -4431,7 +4432,7 @@
         </result>
       </math>
     </region>
-    <region left="272" top="10480" width="201" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="272" top="10440" width="201" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pchisq(1, 2) =", "h": "f4add0be3121efc9"}-->
       <math>
         <input>
@@ -4444,7 +4445,7 @@
         </result>
       </math>
     </region>
-    <region left="496" top="10480" width="228" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="496" top="10440" width="228" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qchisq(0.95, 2) =", "h": "7b4b4ede7d14ce4b"}-->
       <math>
         <input>
@@ -4457,7 +4458,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10512" width="227" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10472" width="227" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rchisq(5, 2)) =", "h": "170b4a97c3096574"}-->
       <math>
         <input>
@@ -4471,12 +4472,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10552" width="134" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10512" width="134" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>F(d1, d2)</p>
       </text>
     </region>
-    <region left="40" top="10584" width="187" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10544" width="187" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dF(1, 5, 5) =", "h": "0487028ac86f8bb7"}-->
       <math>
         <input>
@@ -4490,7 +4491,7 @@
         </result>
       </math>
     </region>
-    <region left="256" top="10584" width="166" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="256" top="10544" width="166" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pF(1, 5, 5) =", "h": "c4afca735f853086"}-->
       <math>
         <input>
@@ -4504,7 +4505,7 @@
         </result>
       </math>
     </region>
-    <region left="448" top="10584" width="203" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="448" top="10544" width="203" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qF(0.95, 5, 5) =", "h": "71a0a922ec1ddc00"}-->
       <math>
         <input>
@@ -4518,7 +4519,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10616" width="212" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10576" width="212" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rF(5, 5, 5)) =", "h": "aa4a60a73a9c76c1"}-->
       <math>
         <input>
@@ -4533,12 +4534,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10656" width="120" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10608" width="120" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>gamma(s)</p>
       </text>
     </region>
-    <region left="40" top="10688" width="221" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10648" width="221" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dgamma(1, 2) =", "h": "29411cc0c7c64a0f"}-->
       <math>
         <input>
@@ -4551,7 +4552,7 @@
         </result>
       </math>
     </region>
-    <region left="288" top="10688" width="221" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="288" top="10648" width="221" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pgamma(1, 2) =", "h": "2a7d4b9870951e55"}-->
       <math>
         <input>
@@ -4564,7 +4565,7 @@
         </result>
       </math>
     </region>
-    <region left="536" top="10688" width="237" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="536" top="10648" width="237" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qgamma(0.5, 2) =", "h": "ca2d79c8d4e060a3"}-->
       <math>
         <input>
@@ -4577,7 +4578,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10720" width="247" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10680" width="247" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rgamma(5, 2)) =", "h": "6962ad68337b1fef"}-->
       <math>
         <input>
@@ -4591,12 +4592,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10760" width="176" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10720" width="176" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>beta(s1, s2)</p>
       </text>
     </region>
-    <region left="40" top="10792" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10752" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dbeta(0.5, 2, 2) =", "h": "9bc677994072cfa2"}-->
       <math>
         <input>
@@ -4610,7 +4611,7 @@
         </result>
       </math>
     </region>
-    <region left="280" top="10792" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="10752" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pbeta(0.5, 2, 2) =", "h": "fa4f088d992f7225"}-->
       <math>
         <input>
@@ -4624,7 +4625,7 @@
         </result>
       </math>
     </region>
-    <region left="512" top="10792" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="512" top="10752" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qbeta(0.5, 2, 2) =", "h": "62af28001268e067"}-->
       <math>
         <input>
@@ -4638,7 +4639,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10824" width="240" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10784" width="240" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rbeta(5, 2, 2)) =", "h": "1327720b92ec4689"}-->
       <math>
         <input>
@@ -4653,12 +4654,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10864" width="148" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10816" width="148" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Weibull(s)</p>
       </text>
     </region>
-    <region left="40" top="10896" width="233" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10856" width="233" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dweibull(1, 1.5) =", "h": "f143019d25989af4"}-->
       <math>
         <input>
@@ -4671,7 +4672,7 @@
         </result>
       </math>
     </region>
-    <region left="304" top="10896" width="233" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="304" top="10856" width="233" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pweibull(1, 1.5) =", "h": "59d1f00fdecc1dcb"}-->
       <math>
         <input>
@@ -4684,7 +4685,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10928" width="249" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10888" width="249" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qweibull(0.5, 1.5) =", "h": "cb3b3ae2d08f2011"}-->
       <math>
         <input>
@@ -4697,7 +4698,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="10968" width="258" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10928" width="258" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rweibull(5, 1.5)) =", "h": "08669176c56961ea"}-->
       <math>
         <input>
@@ -4711,12 +4712,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11000" width="218" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10960" width="218" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>logistisk(l, s)</p>
       </text>
     </region>
-    <region left="40" top="11032" width="206" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="10992" width="206" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dlogis(0, 0, 1) =", "h": "2b2a910312bed0a7"}-->
       <math>
         <input>
@@ -4730,7 +4731,7 @@
         </result>
       </math>
     </region>
-    <region left="272" top="11032" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="272" top="10992" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "plogis(0, 0, 1) =", "h": "d69dc919958832f2"}-->
       <math>
         <input>
@@ -4744,7 +4745,7 @@
         </result>
       </math>
     </region>
-    <region left="496" top="11032" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="496" top="10992" width="195" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qlogis(0.5, 0, 1) =", "h": "c8bf5b6791d37ead"}-->
       <math>
         <input>
@@ -4758,7 +4759,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11072" width="241" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11024" width="241" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rlogis(5, 0, 1)) =", "h": "66b31d005aa7952a"}-->
       <math>
         <input>
@@ -4773,12 +4774,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11104" width="176" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11064" width="176" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Cauchy(l, s)</p>
       </text>
     </region>
-    <region left="40" top="11136" width="237" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11096" width="237" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dcauchy(0, 0, 1) =", "h": "8682cbdfc3a80ced"}-->
       <math>
         <input>
@@ -4792,7 +4793,7 @@
         </result>
       </math>
     </region>
-    <region left="304" top="11136" width="216" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="304" top="11096" width="216" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pcauchy(0, 0, 1) =", "h": "cd685d7cc5c18f03"}-->
       <math>
         <input>
@@ -4806,7 +4807,7 @@
         </result>
       </math>
     </region>
-    <region left="552" top="11136" width="215" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="552" top="11096" width="215" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qcauchy(0.5, 0, 1) =", "h": "72f096e039e34977"}-->
       <math>
         <input>
@@ -4820,7 +4821,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11176" width="262" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11136" width="262" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rcauchy(5, 0, 1)) =", "h": "c0c0523f912bf57d"}-->
       <math>
         <input>
@@ -4835,12 +4836,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11208" width="204" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11168" width="204" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>binomial(n, p)</p>
       </text>
     </region>
-    <region left="40" top="11240" width="245" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11200" width="245" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dbinom(2, 4, 0.5) =", "h": "5654702b8f9762dc"}-->
       <math>
         <input>
@@ -4854,7 +4855,7 @@
         </result>
       </math>
     </region>
-    <region left="312" top="11240" width="245" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="312" top="11200" width="245" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pbinom(2, 4, 0.5) =", "h": "ac2dbac8c1e87d9e"}-->
       <math>
         <input>
@@ -4868,7 +4869,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11280" width="224" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11232" width="224" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qbinom(0.5, 4, 0.5) =", "h": "1d4d558a29dfc8c0"}-->
       <math>
         <input>
@@ -4882,7 +4883,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11312" width="271" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11272" width="271" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rbinom(5, 4, 0.5)) =", "h": "8414b8e9c735941f"}-->
       <math>
         <input>
@@ -4897,12 +4898,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11344" width="148" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11304" width="148" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Poisson(λ)</p>
       </text>
     </region>
-    <region left="40" top="11384" width="192" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11344" width="192" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dpois(1, 2) =", "h": "035f75efbbf169b7"}-->
       <math>
         <input>
@@ -4915,7 +4916,7 @@
         </result>
       </math>
     </region>
-    <region left="256" top="11384" width="192" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="256" top="11344" width="192" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ppois(1, 2) =", "h": "a310a7a9d919f301"}-->
       <math>
         <input>
@@ -4928,7 +4929,7 @@
         </result>
       </math>
     </region>
-    <region left="480" top="11384" width="171" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="480" top="11344" width="171" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qpois(0.5, 2) =", "h": "d19b21d8734c76f2"}-->
       <math>
         <input>
@@ -4941,7 +4942,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11416" width="217" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11376" width="217" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rpois(5, 2)) =", "h": "06cc6c8ded28bed7"}-->
       <math>
         <input>
@@ -4955,12 +4956,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11456" width="190" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11408" width="190" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>geometrisk(p)</p>
       </text>
     </region>
-    <region left="40" top="11488" width="211" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11440" width="211" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dgeom(1, 0.5) =", "h": "85ce75df7d659bb9"}-->
       <math>
         <input>
@@ -4973,7 +4974,7 @@
         </result>
       </math>
     </region>
-    <region left="280" top="11488" width="211" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="11440" width="211" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pgeom(1, 0.5) =", "h": "b200b128bcfa39cb"}-->
       <math>
         <input>
@@ -4986,7 +4987,7 @@
         </result>
       </math>
     </region>
-    <region left="520" top="11488" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="520" top="11440" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qgeom(0.5, 0.5) =", "h": "68331d53f72c1050"}-->
       <math>
         <input>
@@ -4999,7 +5000,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11520" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11480" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rgeom(5, 0.5)) =", "h": "8369ebe3021eefc9"}-->
       <math>
         <input>
@@ -5013,12 +5014,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11552" width="316" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11512" width="316" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>negativ binomial(n, p)</p>
       </text>
     </region>
-    <region left="40" top="11592" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11552" width="246" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dnbinom(1, 2, 0.5) =", "h": "fc896f735779df33"}-->
       <math>
         <input>
@@ -5032,7 +5033,7 @@
         </result>
       </math>
     </region>
-    <region left="312" top="11592" width="235" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="312" top="11552" width="235" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pnbinom(1, 2, 0.5) =", "h": "5ee314cad91ce043"}-->
       <math>
         <input>
@@ -5046,7 +5047,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11624" width="235" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11584" width="235" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qnbinom(0.5, 2, 0.5) =", "h": "f6c32a8c647f303c"}-->
       <math>
         <input>
@@ -5060,7 +5061,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11664" width="281" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11616" width="281" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rnbinom(5, 2, 0.5)) =", "h": "7d91cf30b13b18e1"}-->
       <math>
         <input>
@@ -5075,12 +5076,12 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11696" width="344" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11656" width="344" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>hypergeometrisk(a, b, n)</p>
       </text>
     </region>
-    <region left="40" top="11728" width="292" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11688" width="292" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "dhypergeom(1, 3, 5, 2) =", "h": "435a784f6583c89e"}-->
       <math>
         <input>
@@ -5095,7 +5096,7 @@
         </result>
       </math>
     </region>
-    <region left="360" top="11728" width="292" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="360" top="11688" width="292" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "phypergeom(1, 3, 5, 2) =", "h": "2b16fafe28b0b2e8"}-->
       <math>
         <input>
@@ -5110,7 +5111,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11760" width="270" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11720" width="270" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "qhypergeom(0.5, 3, 5, 2) =", "h": "c2f4a11151233715"}-->
       <math>
         <input>
@@ -5125,7 +5126,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11800" width="317" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11760" width="317" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "length(rhypergeom(5, 3, 5, 2)) =", "h": "6b610671ffa453b4"}-->
       <math>
         <input>
@@ -5141,13 +5142,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="11848" width="708" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11808" width="708" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>18. Regression, kurvetilpasning og interpolation</p>
         <p>──────────────────────────────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="11904" width="113" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11856" width="113" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "X.r := [1; 2; 3; 4; 5]", "h": "6d866183a10187d3"}-->
       <math>
         <input>
@@ -5164,7 +5165,7 @@
         </input>
       </math>
     </region>
-    <region left="400" top="11904" width="128" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="11856" width="128" height="113" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Y.r := [1.9; 4.2; 5.8; 8.1; 9.9]", "h": "ed37e7f43f395e8a"}-->
       <math>
         <input>
@@ -5181,12 +5182,12 @@
         </input>
       </math>
     </region>
-    <region left="40" top="12024" width="1226" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="11984" width="1226" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Lineær regression: slope, intercept, line ([skæring; hældning]), stderr, rsquared (R²).</p>
       </text>
     </region>
-    <region left="40" top="12056" width="193" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12016" width="193" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "slope(X.r, Y.r) =", "h": "fd7fe69ff6c8d8d7"}-->
       <math>
         <input>
@@ -5199,7 +5200,7 @@
         </result>
       </math>
     </region>
-    <region left="264" top="12056" width="224" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="264" top="12016" width="224" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "intercept(X.r, Y.r) =", "h": "33f1017b86e27e10"}-->
       <math>
         <input>
@@ -5212,7 +5213,7 @@
         </result>
       </math>
     </region>
-    <region left="512" top="12056" width="198" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="512" top="12016" width="198" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "line(X.r, Y.r) =", "h": "519a5af0af34e9cb"}-->
       <math>
         <input>
@@ -5225,7 +5226,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12112" width="208" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12072" width="208" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "stderr(X.r, Y.r) =", "h": "335124588d9b8189"}-->
       <math>
         <input>
@@ -5238,7 +5239,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12144" width="233" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12104" width="233" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "rsquared(X.r, Y.r) =", "h": "2829cdcf362e72f3"}-->
       <math>
         <input>
@@ -5251,13 +5252,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12184" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12136" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Polynomier: regress/polyfit(vx, vy, k) giver koefficienterne (laveste grad først), polyval(c, x)</p>
         <p>evaluerer. linfit(vx, vy, F) tilpasser en linearkombination af funktionerne i vektoren F(x).</p>
       </text>
     </region>
-    <region left="40" top="12232" width="216" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12192" width="216" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "c.r := regress(X.r, Y.r, 2)", "h": "ecfe85566480e380"}-->
       <math>
         <input>
@@ -5270,7 +5271,7 @@
         </input>
       </math>
     </region>
-    <region left="288" top="12232" width="240" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="288" top="12192" width="240" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "polyfit(X.r, Y.r, 1) =", "h": "7738d376d1d04865"}-->
       <math>
         <input>
@@ -5284,7 +5285,7 @@
         </result>
       </math>
     </region>
-    <region left="552" top="12232" width="227" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="552" top="12192" width="227" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "polyval(c.r, 2.5) =", "h": "689154e5ad0ff37a"}-->
       <math>
         <input>
@@ -5297,7 +5298,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12288" width="133" height="43" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12240" width="133" height="43" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "F.l(x) := [1; x]", "h": "babbf95693ced60d"}-->
       <math>
         <input>
@@ -5312,7 +5313,7 @@
         </input>
       </math>
     </region>
-    <region left="40" top="12336" width="227" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12296" width="227" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "linfit(X.r, Y.r, F.l) =", "h": "ab46f1c3724f7cae"}-->
       <math>
         <input>
@@ -5326,13 +5327,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12392" width="1380" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12352" width="1380" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Ikke-lineære modeller (valgfri gætvektor): expfit a·e^(bx)+c, lnfit a·ln(x)+b, logfit a·ln(x+b)+c,</p>
         <p>pwrfit a·x^b+c, sinfit a·sin(x+b)+c, lgsfit a/(1+b·e^(−cx)); genfit(vx, vy, gæt, F) med F(x, p).</p>
       </text>
     </region>
-    <region left="40" top="12440" width="308" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12400" width="308" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "expfit(X.r, [2.7; 7.4; 20; 55; 148]) =", "h": "a2dbdb1eb3d86e32"}-->
       <math>
         <input>
@@ -5352,7 +5353,7 @@
         </result>
       </math>
     </region>
-    <region left="376" top="12440" width="274" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="376" top="12400" width="274" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "lnfit(X.r, [0; 0.7; 1.1; 1.4; 1.6]) =", "h": "14a5b9a1ed35ec1a"}-->
       <math>
         <input>
@@ -5372,7 +5373,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12568" width="358" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12528" width="358" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "logfit(X.r, [0.7; 1.1; 1.4; 1.6; 1.8], [1; 1; 0]) =", "h": "54a95a75da8b3d9a"}-->
       <math>
         <input>
@@ -5398,7 +5399,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12696" width="308" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12656" width="308" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "pwrfit(X.r, [1; 4; 9; 16; 25], [1; 2; 0]) =", "h": "649a2fc3d9386249"}-->
       <math>
         <input>
@@ -5424,7 +5425,7 @@
         </result>
       </math>
     </region>
-    <region left="376" top="12696" width="370" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="376" top="12656" width="370" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "sinfit(X.r, [0.8; 0.9; 0.1; -0.8; -1], [1; 0; 0]) =", "h": "745abad947c1cf8f"}-->
       <math>
         <input>
@@ -5452,7 +5453,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12824" width="348" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12784" width="348" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "lgsfit(X.r, [1; 3; 6; 8; 9], [10; 20; 1]) =", "h": "40c9704a653e81dd"}-->
       <math>
         <input>
@@ -5478,7 +5479,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="12952" width="185" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="12912" width="185" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "M.g(x, p) := p[0]*x^p[1]", "h": "d0f2268e65528a3b"}-->
       <math>
         <input>
@@ -5498,7 +5499,7 @@
         </input>
       </math>
     </region>
-    <region left="400" top="12952" width="360" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="400" top="12912" width="360" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "genfit(X.r, [2; 8; 18; 32; 50], [1; 1], M.g) =", "h": "fe714ee1ecdc4ce1"}-->
       <math>
         <input>
@@ -5524,14 +5525,14 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13080" width="1394" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13032" width="1394" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Interpolation: linterp(vx, vy, x) lineært; lspline/pspline/cspline(vx, vy) giver andenafledte til</p>
         <p>kubiske splines (lineære/parabolske/kubiske endebetingelser), som bruges med interp(vs, vx, vy, x).</p>
         <p>interp accepterer også koefficienter fra regress.</p>
       </text>
     </region>
-    <region left="40" top="13144" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13104" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "linterp(X.r, Y.r, 2.5) =", "h": "a913f5784226813c"}-->
       <math>
         <input>
@@ -5545,7 +5546,7 @@
         </result>
       </math>
     </region>
-    <region left="280" top="13144" width="363" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="280" top="13104" width="363" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "interp(cspline(X.r, Y.r), X.r, Y.r, 2.5) =", "h": "00af7fe62cd84839"}-->
       <math>
         <input>
@@ -5562,7 +5563,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13176" width="359" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13136" width="359" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "interp(lspline(X.r, Y.r), X.r, Y.r, 2.5) =", "h": "412d2493019a30b1"}-->
       <math>
         <input>
@@ -5579,7 +5580,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13216" width="365" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13168" width="365" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "interp(pspline(X.r, Y.r), X.r, Y.r, 2.5) =", "h": "53ab4bf54a5c6422"}-->
       <math>
         <input>
@@ -5596,7 +5597,7 @@
         </result>
       </math>
     </region>
-    <region left="432" top="13216" width="266" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="432" top="13168" width="266" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "interp(c.r, X.r, Y.r, 2.5) =", "h": "20bab9ac107a806b"}-->
       <math>
         <input>
@@ -5611,13 +5612,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13248" width="1338" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13208" width="1338" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Udglatning og prediktion: ksmooth(vx, vy, b) (Gauss-kerne), medsmooth(vy, n) (median, ulige n),</p>
         <p>predict(v, m, n) (n nye værdier ud fra en lineær model af de m seneste).</p>
       </text>
     </region>
-    <region left="40" top="13296" width="257" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13256" width="257" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "ksmooth(X.r, Y.r, 2)[2] =", "h": "b7de8c1962cd09c9"}-->
       <math>
         <input>
@@ -5633,7 +5634,7 @@
         </result>
       </math>
     </region>
-    <region left="328" top="13296" width="282" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="328" top="13256" width="282" height="117" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "medsmooth([1; 9; 2; 3; 8], 3) =", "h": "0cab50f8fdc7d37a"}-->
       <math>
         <input>
@@ -5653,7 +5654,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13424" width="313" height="140" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13384" width="313" height="140" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "predict([1; 2; 4; 8; 16; 32], 2, 2) =", "h": "c390f659ad45e366"}-->
       <math>
         <input>
@@ -5675,18 +5676,18 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13592" width="330" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13552" width="330" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>19. Specialfunktioner</p>
         <p>───────────────────────</p>
       </text>
     </region>
-    <region left="40" top="13640" width="974" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13600" width="974" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Gamma(x) = Γ(x) = gamma(x), Beta(a, b), fejlfunktionerne erf og erfc.</p>
       </text>
     </region>
-    <region left="40" top="13672" width="111" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13632" width="111" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Gamma(5) =", "h": "03722a0ee8896340"}-->
       <math>
         <input>
@@ -5698,7 +5699,7 @@
         </result>
       </math>
     </region>
-    <region left="176" top="13672" width="153" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="176" top="13632" width="153" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "\u0393(0.5) =", "h": "b05481bf09c9f35d"}-->
       <math>
         <input>
@@ -5710,7 +5711,7 @@
         </result>
       </math>
     </region>
-    <region left="360" top="13672" width="101" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="360" top="13632" width="101" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "gamma(3) =", "h": "82e5d930221b3475"}-->
       <math>
         <input>
@@ -5722,7 +5723,7 @@
         </result>
       </math>
     </region>
-    <region left="488" top="13672" width="186" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="488" top="13632" width="186" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Beta(2, 2) =", "h": "88bd153342c28715"}-->
       <math>
         <input>
@@ -5735,7 +5736,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13712" width="157" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13664" width="157" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "erf(0.5) =", "h": "f106caa2ce31796d"}-->
       <math>
         <input>
@@ -5747,7 +5748,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13744" width="166" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13704" width="166" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "erfc(0.5) =", "h": "8a1dac4abba321cb"}-->
       <math>
         <input>
@@ -5759,13 +5760,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13776" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13736" width="1352" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Bessel-funktioner (Mathcad-navne): J0, J1, Jn(m, x), Y0, Y1, Yn(m, x) og de modificerede I0, I1,</p>
         <p>In(m, x), K0, K1, Kn(m, x).</p>
       </text>
     </region>
-    <region left="40" top="13832" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13792" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "J0(2) =", "h": "8c17b20fef355a70"}-->
       <math>
         <input>
@@ -5777,7 +5778,7 @@
         </result>
       </math>
     </region>
-    <region left="208" top="13832" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="208" top="13792" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "J1(2) =", "h": "ea806be728898cf8"}-->
       <math>
         <input>
@@ -5789,7 +5790,7 @@
         </result>
       </math>
     </region>
-    <region left="384" top="13832" width="163" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="384" top="13792" width="163" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Jn(3, 2) =", "h": "28884823895123cf"}-->
       <math>
         <input>
@@ -5802,7 +5803,7 @@
         </result>
       </math>
     </region>
-    <region left="576" top="13832" width="139" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="576" top="13792" width="139" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Y0(2) =", "h": "53fa43eefaf7cc2e"}-->
       <math>
         <input>
@@ -5814,7 +5815,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13864" width="163" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13824" width="163" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Y1(2) =", "h": "0389e116bdf7ab26"}-->
       <math>
         <input>
@@ -5827,7 +5828,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13904" width="182" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13856" width="182" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Yn(3, 2) =", "h": "bac7e90a61c31083"}-->
       <math>
         <input>
@@ -5841,7 +5842,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13936" width="134" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13896" width="134" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "I0(2) =", "h": "af53f1ea0d4f308a"}-->
       <math>
         <input>
@@ -5853,7 +5854,7 @@
         </result>
       </math>
     </region>
-    <region left="200" top="13936" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="200" top="13896" width="144" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "I1(2) =", "h": "47af58e29234e52a"}-->
       <math>
         <input>
@@ -5865,7 +5866,7 @@
         </result>
       </math>
     </region>
-    <region left="376" top="13936" width="163" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="376" top="13896" width="163" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "In(3, 2) =", "h": "cf662884520c44b2"}-->
       <math>
         <input>
@@ -5878,7 +5879,7 @@
         </result>
       </math>
     </region>
-    <region left="568" top="13936" width="150" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="568" top="13896" width="150" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "K0(2) =", "h": "d717ef7d9cfb568e"}-->
       <math>
         <input>
@@ -5890,7 +5891,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="13968" width="140" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13928" width="140" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "K1(2) =", "h": "2706d513522ed6fa"}-->
       <math>
         <input>
@@ -5902,7 +5903,7 @@
         </result>
       </math>
     </region>
-    <region left="40" top="14008" width="169" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="13960" width="169" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-text:{"t": "Kn(3, 2) =", "h": "f20f21f75383da45"}-->
       <math>
         <input>
@@ -5915,13 +5916,13 @@
         </result>
       </math>
     </region>
-    <region left="40" top="14056" width="176" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="14016" width="176" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>20. Grafer</p>
         <p>────────────</p>
       </text>
     </region>
-    <region left="40" top="14104" width="1394" height="72" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="14064" width="1394" height="72" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>Indsæt grafer fra menuen Indsæt → Graf, paletten Grafer eller Ctrl+2. Dobbeltklik på en graf for at</p>
         <p>ændre type, udtryk, variabel, interval, stil (linje, punkter, trappe, stolper, søjler, flade),</p>
@@ -5929,7 +5930,7 @@
         <p>bruges dens værdier. Et X-udtryk giver parametriske kurver eller vektor mod vektor.</p>
       </text>
     </region>
-    <region left="40" top="14192" width="225" height="190" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="14144" width="225" height="190" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "xy", "ys": ["sin(x)", "cos(x)"], "xs": [], "zs": [], "x": "x", "xmin": "-10", "xmax": "10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "X-Y-graf", "xlabel": "", "ylabel": "", "width": 225, "height": 190, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -5944,7 +5945,7 @@
         </input>
       </plot>
     </region>
-    <region left="296" top="14192" width="215" height="190" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="296" top="14144" width="215" height="190" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "polar", "ys": ["sin(2*\u03b8)"], "xs": [], "zs": [], "x": "\u03b8", "xmin": "0", "xmax": "2*\u03c0", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Polargraf", "xlabel": "", "ylabel": "", "width": 215, "height": 190, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -5956,7 +5957,7 @@
         </input>
       </plot>
     </region>
-    <region left="536" top="14192" width="215" height="190" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="536" top="14144" width="215" height="190" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "complex", "ys": ["exp(1i*t)*(1 + t/10)"], "xs": [], "zs": [], "x": "t", "xmin": "0", "xmax": "6*\u03c0", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Kompleks plan", "xlabel": "", "ylabel": "", "width": 215, "height": 190, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -5976,7 +5977,7 @@
         </input>
       </plot>
     </region>
-    <region left="40" top="14384" width="225" height="200" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="14344" width="225" height="200" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "nyquist", "ys": ["1/((1i*\u03c9)^3 + 2*(1i*\u03c9)^2 + 2*1i*\u03c9 + 1)"], "xs": [], "zs": [], "x": "\u03c9", "xmin": "0.01", "xmax": "100", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Nyquist-diagram", "xlabel": "", "ylabel": "", "width": 225, "height": 200, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6013,7 +6014,7 @@
         </input>
       </plot>
     </region>
-    <region left="296" top="14384" width="225" height="200" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="296" top="14344" width="225" height="200" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "bode", "ys": ["1/(1 + 1i*f/1000)"], "xs": [], "zs": [], "x": "f", "xmin": "10", "xmax": "1e6", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Bode-diagram", "xlabel": "", "ylabel": "", "width": 225, "height": 200, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6032,7 +6033,7 @@
         </input>
       </plot>
     </region>
-    <region left="544" top="14384" width="215" height="200" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="544" top="14344" width="215" height="200" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "smith", "ys": ["50 + 1i*2*\u03c0*f*1e-8 + 1/(1i*2*\u03c0*f*1e-11)"], "xs": [], "zs": [], "x": "f", "xmin": "1e8", "xmax": "1e10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": true, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Smith-kort (impedans Z)", "xlabel": "", "ylabel": "", "width": 215, "height": 200, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6067,7 +6068,7 @@
         </input>
       </plot>
     </region>
-    <region left="40" top="14600" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="14560" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "surface", "ys": ["sin(x)*cos(y)"], "xs": [], "zs": [], "x": "x", "xmin": "-3", "xmax": "3", "y": "y", "ymin": "-3", "ymax": "3", "npts": 40, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "3D-overflade", "xlabel": "", "ylabel": "", "width": 225, "height": 210, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="3d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6080,7 +6081,7 @@
         </input>
       </plot>
     </region>
-    <region left="296" top="14600" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="296" top="14560" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "contour", "ys": ["x^2 - y^2"], "xs": [], "zs": [], "x": "x", "xmin": "-2", "xmax": "2", "y": "y", "ymin": "-2", "ymax": "2", "npts": 60, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Konturplot", "xlabel": "", "ylabel": "", "width": 225, "height": 210, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="3d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6095,7 +6096,7 @@
         </input>
       </plot>
     </region>
-    <region left="544" top="14600" width="215" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="544" top="14560" width="215" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "curve3d", "ys": ["sin(t)"], "xs": ["cos(t)"], "zs": ["t/10"], "x": "t", "xmin": "0", "xmax": "6*\u03c0", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "3D-kurve", "xlabel": "", "ylabel": "", "width": 215, "height": 210, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="3d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6105,7 +6106,7 @@
         </input>
       </plot>
     </region>
-    <region left="40" top="14816" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="14776" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "vector", "ys": ["-y", "x"], "xs": [], "zs": [], "x": "x", "xmin": "-2", "xmax": "2", "y": "y", "ymin": "-2", "ymax": "2", "npts": 15, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": true, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Vektorfelt", "xlabel": "", "ylabel": "", "width": 225, "height": 210, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6119,7 +6120,7 @@
         </input>
       </plot>
     </region>
-    <region left="296" top="14816" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="296" top="14776" width="225" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "bar", "ys": ["[3; 5; 2; 7]"], "xs": [], "zs": [], "x": "x", "xmin": "-10", "xmax": "10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "bar", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "S\u00f8jlediagram", "xlabel": "", "ylabel": "", "width": 225, "height": 210, "smith": "z", "z0": "50", "bins": 10}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6134,7 +6135,7 @@
         </input>
       </plot>
     </region>
-    <region left="544" top="14816" width="215" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="544" top="14776" width="215" height="210" color="#000000" bgColor="#ffffff" fontSize="10">
       <!--pymathpad-plot:{"type": "hist", "ys": ["rnorm(300, 0, 1)"], "xs": [], "zs": [], "x": "x", "xmin": "-10", "xmax": "10", "y": "y", "ymin": "-5", "ymax": "5", "npts": 400, "style": "line", "xlog": false, "ylog": false, "grid": true, "legend": true, "equal": false, "axmin": "", "axmax": "", "aymin": "", "aymax": "", "title": "Histogram", "xlabel": "", "ylabel": "", "width": 215, "height": 210, "smith": "z", "z0": "50", "bins": 20}-->
       <plot type="2d" render="lines" grid="true" axesStyle="crossed">
         <title />
@@ -6146,19 +6147,984 @@
         </input>
       </plot>
     </region>
-    <region left="40" top="15056" width="484" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="15008" width="582" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
-        <p>21. Filformater og begrænsninger</p>
+        <p>21. Programmer, solve-blokke og strenge</p>
+        <p>─────────────────────────────────────────</p>
+      </text>
+    </region>
+    <region left="40" top="15064" width="1352" height="56" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>program(...) er en programblok (Mathcads lodrette streg, SMath line). Sætningerne udføres i</p>
+        <p>rækkefølge; lokale tildelinger skrives med := og lækker ikke ud af en definition. Værdien er den</p>
+        <p>sidste sætnings. if(betingelse, værdi) uden else og otherwise(værdi) danner en if-kæde.</p>
+      </text>
+    </region>
+    <region left="40" top="15128" width="239" height="85" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sg(x) := program(if(x < 0, -1), if(x > 0, 1), otherwise(0))", "h": "0eaf7383db579485"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">sg</e>
+          <e type="operand">x</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">&lt;</e>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="function" args="2">if</e>
+          <e type="operand">x</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">&gt;</e>
+          <e type="operand">1</e>
+          <e type="function" args="2">if</e>
+          <e type="operand">0</e>
+          <e type="function" args="1">otherwise</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">line</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="304" top="15128" width="138" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sg(-4) =", "h": "523510f3557493bd"}-->
+      <math>
+        <input>
+          <e type="operand">4</e>
+          <e type="operator" args="1">-</e>
+          <e type="function" args="1">sg</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="520" top="15128" width="110" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sg(0) =", "h": "61ca18c7fcf3f2e6"}-->
+      <math>
+        <input>
+          <e type="operand">0</e>
+          <e type="function" args="1">sg</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="15224" width="1408" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Løkker: for(i, område eller vektor, krop), while(betingelse, krop). break og continue styrer løkken,</p>
+        <p>return(x) afslutter programmet. Flere sætninger i en krop samles i program(...).</p>
+      </text>
+    </region>
+    <region left="40" top="15272" width="263" height="116" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sk(n) := program(s := 0, for(k, 1 .. n, s := s + k), s)", "h": "de60e3e2cd54954f"}-->
+      <math>
+        <input>
+          <e type="operand">n</e>
+          <e type="function" args="1">sk</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">:</e>
+          <e type="operand">k</e>
+          <e type="operand">1</e>
+          <e type="operand">n</e>
+          <e type="function" args="2">range</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">k</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">:</e>
+          <e type="function" args="3">for</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">line</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="328" top="15272" width="207" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sk(100) =", "h": "35dd418512248196"}-->
+      <math>
+        <input>
+          <e type="operand">100</e>
+          <e type="function" args="1">sk</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">5050.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="15400" width="301" height="147" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "gcd2(a, b) := program(while(b != 0, program(t := b, b := mod(a, b), a := t)), a)", "h": "1c93ea233e700aa0"}-->
+      <math>
+        <input>
+          <e type="operand">a</e>
+          <e type="operand">b</e>
+          <e type="function" args="2">gcd2</e>
+          <e type="operand">b</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≠</e>
+          <e type="operand">t</e>
+          <e type="operand">b</e>
+          <e type="operator" args="2">:</e>
+          <e type="operand">b</e>
+          <e type="operand">a</e>
+          <e type="operand">b</e>
+          <e type="function" args="2">mod</e>
+          <e type="operator" args="2">:</e>
+          <e type="operand">a</e>
+          <e type="operand">t</e>
+          <e type="operator" args="2">:</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">line</e>
+          <e type="function" args="2">while</e>
+          <e type="operand">a</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">line</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="576" top="15400" width="183" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "gcd2(84, 36) =", "h": "2fceafef48df98e2"}-->
+      <math>
+        <input>
+          <e type="operand">84</e>
+          <e type="operand">36</e>
+          <e type="function" args="2">gcd2</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">12.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="15552" width="1086" height="24" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>break/continue og return. Vektorer kan bygges element for element i en løkke.</p>
+      </text>
+    </region>
+    <region left="40" top="15592" width="283" height="148" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fb(n) := program(s := 0, for(k, 1 .. 100, program(if(k > n, break), s := s + k)), s)", "h": "02f8e1c7c2eaeb28"}-->
+      <math>
+        <input>
+          <e type="operand">n</e>
+          <e type="function" args="1">fb</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">:</e>
+          <e type="operand">k</e>
+          <e type="operand">1</e>
+          <e type="operand">100</e>
+          <e type="function" args="2">range</e>
+          <e type="operand">k</e>
+          <e type="operand">n</e>
+          <e type="operator" args="2">&gt;</e>
+          <e type="operand">break</e>
+          <e type="function" args="2">if</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">k</e>
+          <e type="operator" args="2">+</e>
+          <e type="operator" args="2">:</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">line</e>
+          <e type="function" args="3">for</e>
+          <e type="operand" style="unit">s</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="function" args="5">line</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="352" top="15592" width="119" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fb(4) =", "h": "82fb2dfba31ee2da"}-->
+      <math>
+        <input>
+          <e type="operand">4</e>
+          <e type="function" args="1">fb</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">10.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="496" top="15592" width="291" height="91" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "kv(n) := program(for(i, 0 .. n - 1, w[i] := i^2), w)", "h": "b38aa40913f84bc5"}-->
+      <math>
+        <input>
+          <e type="operand">n</e>
+          <e type="function" args="1">kv</e>
+          <e type="operand">i</e>
+          <e type="operand">0</e>
+          <e type="operand">n</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">-</e>
+          <e type="function" args="2">range</e>
+          <e type="operand">w</e>
+          <e type="operand">i</e>
+          <e type="operator" args="2">el</e>
+          <e type="operand">i</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">:</e>
+          <e type="function" args="3">for</e>
+          <e type="operand">w</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">line</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="15744" width="131" height="90" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "kv(4) =", "h": "ee704d9d30a3d226"}-->
+      <math>
+        <input>
+          <e type="operand">4</e>
+          <e type="function" args="1">kv</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="15848" width="1380" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>onerror(alternativ, udtryk) giver alternativet, hvis udtrykket fejler. Logik: and, or, xor, not og</p>
+        <p>kædede uligheder som 0 &lt;= x &lt;= 1.</p>
+      </text>
+    </region>
+    <region left="40" top="15896" width="243" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fe(x) := onerror(-1, 1/x)", "h": "a333dda528b7db8c"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">fe</e>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">1</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="2">onerror</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="312" top="15896" width="121" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fe(0) =", "h": "f38f6f7fd60ea423"}-->
+      <math>
+        <input>
+          <e type="operand">0</e>
+          <e type="function" args="1">fe</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+          <e type="operator" args="1">-</e>
+        </result>
+      </math>
+    </region>
+    <region left="464" top="15896" width="312" height="57" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ret(x) := program(if(x > 1, return(100)), 2*x)", "h": "d62e7e2c1507a1e5"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">ret</e>
+          <e type="operand">x</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">&gt;</e>
+          <e type="operand">100</e>
+          <e type="function" args="1">return</e>
+          <e type="function" args="2">if</e>
+          <e type="operand">2</e>
+          <e type="operand">x</e>
+          <e type="operator" args="2">*</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">line</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="15968" width="136" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ret(5) =", "h": "0b83bc49355ed9b7"}-->
+      <math>
+        <input>
+          <e type="operand">5</e>
+          <e type="function" args="1">ret</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">100.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16000" width="142" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "and(1, 0) =", "h": "4d59938d0d046ca5"}-->
+      <math>
+        <input>
+          <e type="operand">1</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">&amp;</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="208" top="16000" width="127" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "or(1, 0) =", "h": "d6c57ec00f6866f1"}-->
+      <math>
+        <input>
+          <e type="operand">1</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">|</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="368" top="16000" width="137" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "xor(1, 1) =", "h": "6e03609492adf829"}-->
+      <math>
+        <input>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">⊕</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="528" top="16000" width="118" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "not(0) =", "h": "59a3ba0d238676da"}-->
+      <math>
+        <input>
+          <e type="operand">0</e>
+          <e type="operator" args="1">¬</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16032" width="140" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "2 <= 3 <= 4 =", "h": "9ab194b5931e59c1"}-->
+      <math>
+        <input>
+          <e type="operand">2</e>
+          <e type="operand">3</e>
+          <e type="operator" args="2">≤</e>
+          <e type="operand">4</e>
+          <e type="operator" args="2">≤</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16072" width="1310" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Solve-blok: Given efterfulgt af ligninger (==) og uligheder; Find(x, y) løser med gættene som</p>
+        <p>startværdier. Minerr giver mindste kvadraters løsning, Maximize/Minimize(f, x) optimerer f.</p>
+      </text>
+    </region>
+    <region left="40" top="16120" width="95" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "xs := 1", "h": "02e15f58a53d970b"}-->
+      <math>
+        <input>
+          <e type="operand">xs</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="16120" width="95" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ys := 1", "h": "40ad4b43988709fd"}-->
+      <math>
+        <input>
+          <e type="operand">ys</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16152" width="57" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Given", "h": "532230f14bdf6c31"}-->
+      <math>
+        <input>
+          <e type="operand">Given</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16192" width="113" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "xs^2 + ys^2 == 4", "h": "82067cadfc5f7fa6"}-->
+      <math>
+        <input>
+          <e type="operand">xs</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand">ys</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">+</e>
+          <e type="operand">4</e>
+          <e type="operator" args="2">≡</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="16192" width="97" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "xs - ys == 0", "h": "61defc467484136e"}-->
+      <math>
+        <input>
+          <e type="operand">xs</e>
+          <e type="operand">ys</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≡</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16224" width="183" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sol := Find(xs, ys)", "h": "1abf9b06d287de78"}-->
+      <math>
+        <input>
+          <e type="operand">sol</e>
+          <e type="operand">xs</e>
+          <e type="operand">ys</e>
+          <e type="function" args="2">Find</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="16224" width="148" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "sol =", "h": "cc6f4c25efd5c7b9"}-->
+      <math>
+        <input>
+          <e type="operand">sol</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16280" width="99" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ws := 1", "h": "2b1cbcf593e1090c"}-->
+      <math>
+        <input>
+          <e type="operand">ws</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="16280" width="57" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Given", "h": "532230f14bdf6c31"}-->
+      <math>
+        <input>
+          <e type="operand">Given</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="16280" width="62" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "ws >= 0", "h": "be30e1514730919d"}-->
+      <math>
+        <input>
+          <e type="operand">ws</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">≥</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16320" width="226" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fw(ws) := 5 - (ws - 2)^2", "h": "9e8025c27a3888b2"}-->
+      <math>
+        <input>
+          <e type="operand">ws</e>
+          <e type="function" args="1">fw</e>
+          <e type="operand">5</e>
+          <e type="operand">ws</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">-</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="16320" width="210" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Maximize(fw, ws) =", "h": "53735f4e9bdacfd3"}-->
+      <math>
+        <input>
+          <e type="operand">fw</e>
+          <e type="operand">ws</e>
+          <e type="function" args="2">Maximize</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">2.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16352" width="175" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fq(w) := (w - 1)^2", "h": "d58580586a879f65"}-->
+      <math>
+        <input>
+          <e type="operand">w</e>
+          <e type="function" args="1">fq</e>
+          <e type="operand">w</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">-</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="240" top="16352" width="106" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "wm := 5", "h": "b5aa1593d2ac63d4"}-->
+      <math>
+        <input>
+          <e type="operand">wm</e>
+          <e type="operand">5</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="376" top="16352" width="57" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Given", "h": "532230f14bdf6c31"}-->
+      <math>
+        <input>
+          <e type="operand">Given</e>
+        </input>
+      </math>
+    </region>
+    <region left="472" top="16352" width="69" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "wm >= 3", "h": "49ffe9b1f519af97"}-->
+      <math>
+        <input>
+          <e type="operand">wm</e>
+          <e type="operand">3</e>
+          <e type="operator" args="2">≥</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16392" width="209" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Minimize(fq, wm) =", "h": "490b0b88212201b4"}-->
+      <math>
+        <input>
+          <e type="operand">fq</e>
+          <e type="operand">wm</e>
+          <e type="function" args="2">Minimize</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">2.9999999910593</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16432" width="103" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "xm := 1", "h": "90bb7ae834708db7"}-->
+      <math>
+        <input>
+          <e type="operand">xm</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="16432" width="57" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Given", "h": "532230f14bdf6c31"}-->
+      <math>
+        <input>
+          <e type="operand">Given</e>
+        </input>
+      </math>
+    </region>
+    <region left="520" top="16432" width="88" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "xm^2 == -1", "h": "03ed5fae14242581"}-->
+      <math>
+        <input>
+          <e type="operand">xm</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">^</e>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="operator" args="2">≡</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16464" width="160" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Minerr(xm) =", "h": "68c307a7557c4312"}-->
+      <math>
+        <input>
+          <e type="operand">xm</e>
+          <e type="function" args="1">Minerr</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16504" width="1380" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Odesolve i en solve-blok (Mathcad-form): differentialligning og begyndelsesbetingelse efter Given.</p>
+        <p>Resultatet er en funktion.</p>
+      </text>
+    </region>
+    <region left="40" top="16552" width="57" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Given", "h": "532230f14bdf6c31"}-->
+      <math>
+        <input>
+          <e type="operand">Given</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16584" width="129" height="26" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "y'(t) == -2*y(t)", "h": "563ad89486d24d65"}-->
+      <math>
+        <input>
+          <e type="operand">t</e>
+          <e type="function" args="1">y'</e>
+          <e type="operand">2</e>
+          <e type="operator" args="1">-</e>
+          <e type="operand">t</e>
+          <e type="function" args="1">y</e>
+          <e type="operator" args="2">*</e>
+          <e type="operator" args="2">≡</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="16584" width="73" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "y(0) == 1", "h": "1ddfb3f0a1acd1ec"}-->
+      <math>
+        <input>
+          <e type="operand">0</e>
+          <e type="function" args="1">y</e>
+          <e type="operand">1</e>
+          <e type="operator" args="2">≡</e>
+        </input>
+      </math>
+    </region>
+    <region left="40" top="16624" width="192" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "y := Odesolve(t, 3)", "h": "0afa1d6455ff7c6d"}-->
+      <math>
+        <input>
+          <e type="operand">y</e>
+          <e type="operand">t</e>
+          <e type="operand">3</e>
+          <e type="function" args="2">Odesolve</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="280" top="16624" width="154" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "y(0.5) =", "h": "1b585abbc3745827"}-->
+      <math>
+        <input>
+          <e type="operand">0.5</e>
+          <e type="function" args="1">y</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.36787944122003</e>
+        </result>
+      </math>
+    </region>
+    <region left="520" top="16624" width="133" height="28" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "exp(-1) =", "h": "f874d96ffa973760"}-->
+      <math>
+        <input>
+          <e type="operand">1</e>
+          <e type="operator" args="1">-</e>
+          <e type="function" args="1">exp</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.367879441171442</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16656" width="1366" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Strenge: concat, strlen, substr(s, start, antal), num2str, str2num, error(tekst) og testene</p>
+        <p>IsString, IsScalar, IsArray. Matricer kan indeholde strenge. eval(x) beregner x numerisk (SMath).</p>
+      </text>
+    </region>
+    <region left="40" top="16712" width="309" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "concat(\"Py\", \"Math\") =", "h": "06fab015b61b8766"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">Py</e>
+          <e type="operand" style="string">Math</e>
+          <e type="function" args="2">concat</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="376" top="16712" width="175" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "strlen(\"abc\") =", "h": "70798d03ced8308d"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">abc</e>
+          <e type="function" args="1">strlen</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">3.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16744" width="327" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "substr(\"PyMathPad\", 2, 4) =", "h": "57144011cdaa06f7"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">PyMathPad</e>
+          <e type="operand">2</e>
+          <e type="operand">4</e>
+          <e type="function" args="3">substr</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="576" top="16744" width="200" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "num2str(42) =", "h": "2f26d57a104e59b6"}-->
+      <math>
+        <input>
+          <e type="operand">42</e>
+          <e type="function" args="1">num2str</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16784" width="217" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "str2num(\"2.5\") * 2 =", "h": "3b08e694eed1f361"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">2.5</e>
+          <e type="function" args="1">str2num</e>
+          <e type="operand">2</e>
+          <e type="operator" args="2">*</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">5.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="288" top="16784" width="165" height="30" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "eval(2/3) =", "h": "301671d94550b670"}-->
+      <math>
+        <input>
+          <e type="operand">2</e>
+          <e type="operand">3</e>
+          <e type="operator" args="2">/</e>
+          <e type="function" args="1">eval</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0.666666666666667</e>
+        </result>
+      </math>
+    </region>
+    <region left="480" top="16784" width="171" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "IsString(\"a\") =", "h": "3845e56d11ca4675"}-->
+      <math>
+        <input>
+          <e type="operand" style="string">a</e>
+          <e type="function" args="1">IsString</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16816" width="156" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "IsScalar(5) =", "h": "f8d987e6896936b2"}-->
+      <math>
+        <input>
+          <e type="operand">5</e>
+          <e type="function" args="1">IsScalar</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16856" width="181" height="48" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "IsArray([1; 2]) =", "h": "52896f7bc6347020"}-->
+      <math>
+        <input>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">mat</e>
+          <e type="function" args="1">IsArray</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">1.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16912" width="440" height="27" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fx(x) := if(x < 0, error(\"x skal v\u00e6re positiv\"), sqrt(x))", "h": "66a3e37b304d695f"}-->
+      <math>
+        <input>
+          <e type="operand">x</e>
+          <e type="function" args="1">fx</e>
+          <e type="operand">x</e>
+          <e type="operand">0</e>
+          <e type="operator" args="2">&lt;</e>
+          <e type="operand" style="string">x skal være positiv</e>
+          <e type="function" args="1">error</e>
+          <e type="operand">x</e>
+          <e type="function" args="1">sqrt</e>
+          <e type="function" args="3">if</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="512" top="16912" width="107" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "fx(9) =", "h": "6c52e993f7bc4b15"}-->
+      <math>
+        <input>
+          <e type="operand">9</e>
+          <e type="function" args="1">fx</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">3.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="16952" width="1366" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>Søjle og række af en matrix: col(M, j) og row(M, i). Sortering: csort(M, j) og rsort(M, i). Flere</p>
+        <p>variable på én gang: [a; b] := vektor.</p>
+      </text>
+    </region>
+    <region left="40" top="17000" width="145" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "Ms := [3, 1; 1, 2; 2, 0]", "h": "2b804258a81fbdef"}-->
+      <math>
+        <input>
+          <e type="operand">Ms</e>
+          <e type="operand">3</e>
+          <e type="operand">1</e>
+          <e type="operand">1</e>
+          <e type="operand">2</e>
+          <e type="operand">2</e>
+          <e type="operand">0</e>
+          <e type="operand">3</e>
+          <e type="operand">2</e>
+          <e type="function" args="8">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="216" top="17000" width="167" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "col(Ms, 0) =", "h": "86d2ea1daa580f04"}-->
+      <math>
+        <input>
+          <e type="operand">Ms</e>
+          <e type="operand">0</e>
+          <e type="function" args="2">col</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="408" top="17000" width="198" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "row(Ms, 1) =", "h": "c4b7ed39786522ce"}-->
+      <math>
+        <input>
+          <e type="operand">Ms</e>
+          <e type="operand">1</e>
+          <e type="function" args="2">row</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="17080" width="209" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "csort(Ms, 0) =", "h": "c33d7c1cab6cc0cf"}-->
+      <math>
+        <input>
+          <e type="operand">Ms</e>
+          <e type="operand">0</e>
+          <e type="function" args="2">csort</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="17152" width="207" height="67" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "rsort(Ms, 0) =", "h": "644e899568677f5f"}-->
+      <math>
+        <input>
+          <e type="operand">Ms</e>
+          <e type="operand">0</e>
+          <e type="function" args="2">rsort</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="17232" width="138" height="44" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "[pa; pb] := [5; 7]", "h": "9c2c68566abdc47d"}-->
+      <math>
+        <input>
+          <e type="operand">pa</e>
+          <e type="operand">pb</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">mat</e>
+          <e type="operand">5</e>
+          <e type="operand">7</e>
+          <e type="operand">2</e>
+          <e type="operand">1</e>
+          <e type="function" args="4">mat</e>
+          <e type="operator" args="2">:</e>
+        </input>
+      </math>
+    </region>
+    <region left="400" top="17232" width="141" height="25" color="#000000" bgColor="#ffffff" fontSize="10">
+      <!--pymathpad-text:{"t": "pa + pb =", "h": "0b75dd9b57c563e1"}-->
+      <math>
+        <input>
+          <e type="operand">pa</e>
+          <e type="operand">pb</e>
+          <e type="operator" args="2">+</e>
+        </input>
+        <result action="numeric">
+          <e type="operand">12.0</e>
+        </result>
+      </math>
+    </region>
+    <region left="40" top="17304" width="484" height="40" color="#000000" bgColor="#ffffff" fontSize="10">
+      <text lang="eng">
+        <p>22. Filformater og begrænsninger</p>
         <p>──────────────────────────────────</p>
       </text>
     </region>
-    <region left="40" top="15104" width="1380" height="88" color="#000000" bgColor="#ffffff" fontSize="10">
+    <region left="40" top="17352" width="1380" height="104" color="#000000" bgColor="#ffffff" fontSize="10">
       <text lang="eng">
         <p>PyMathPad gemmer i sit eget format .mpad og kan læse og skrive SMath Studio (.sm) og Mathcad 15</p>
         <p>(.xmcd). Mathcad Prime (.mcdx) kan læses. Grafer gemmes med alle indstillinger i .sm- og .xmcd-</p>
         <p>filerne (SMath viser dem som 2D/3D-grafer, Mathcad som en tekstnote). Funktioner, der kun findes i</p>
         <p>PyMathPad (fx odesolve med betingelser som argumenter, pdesolve og filterdesign), beregnes ikke af</p>
-        <p>SMath eller Mathcad selv. Mathcad-programmering og solve-blokke (Given/Find) importeres ikke.</p>
+        <p>SMath eller Mathcad selv. Programmer og solve-blokke læses og skrives i begge formater. Grafer og</p>
+        <p>billeder i Mathcad-filer importeres ikke, og deaktiverede Mathcad-formler vises som tekst.</p>
       </text>
     </region>
   </regions>

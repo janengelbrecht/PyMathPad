@@ -1,0 +1,908 @@
+{
+ "format": "PyMathPad",
+ "version": 1,
+ "settings": {
+  "decimals": 3,
+  "exp_threshold": 3,
+  "origin": 0,
+  "mathcad_constants": false
+ },
+ "regions": [
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 16.0,
+   "text": "LINEÆR STRØMFORSYNING – TRANSFORMER, ENSRETTER OG REGULATOR\n════════════════════════════════════════════════════════════",
+   "plot": null,
+   "w": 848.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 72.0,
+   "text": "Dimensionering af en klassisk lineær forsyning: transformer → broensretter → glattekondensator →\nlineær regulator (fx LM317). Arket finder kondensator, transformerspænding, regulatorens effekttab\nog modstandene til udgangsspændingen.",
+   "plot": null,
+   "w": 1380.0,
+   "h": 56.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 152.0,
+   "text": "1. Krav\n─────────",
+   "plot": null,
+   "w": 134.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 200.0,
+   "text": "V.ud := 12 V",
+   "plot": null,
+   "w": 131,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 200.0,
+   "text": "I.ud := 1 A",
+   "plot": null,
+   "w": 114,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 200.0,
+   "text": "f.net := 50 Hz",
+   "plot": null,
+   "w": 139,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 576.0,
+   "y": 200.0,
+   "text": "V.net := 230 V",
+   "plot": null,
+   "w": 146,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 240.0,
+   "text": "V.do := 2.5 V",
+   "plot": null,
+   "w": 136,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 240.0,
+   "text": "V.D := 0.9 V",
+   "plot": null,
+   "w": 130,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 240.0,
+   "text": "ΔV.r := 2 V",
+   "plot": null,
+   "w": 122,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 576.0,
+   "y": 240.0,
+   "text": "k.net := 0.9",
+   "plot": null,
+   "w": 122,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 272.0,
+   "text": "V.do = regulatorens dropout, V.D = diodespænding pr. diode, ΔV.r = tilladt rippel (p-p) på\nglattekondensatoren, k.net = laveste netspænding relativt til nominel (−10 %).",
+   "plot": null,
+   "w": 1268.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 336.0,
+   "text": "2. Glattekondensator\n──────────────────────",
+   "plot": null,
+   "w": 316.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 384.0,
+   "text": "Ved helbølgeensretning lades kondensatoren op med 2·f.net. Med konstant belastningsstrøm er ripplen\nΔV ≈ I/(2·f·C). Mere præcist aflades C i tiden t.d = (1/(2f))·(1 − θ/π), hvor θ er ledevinklen – den\nsimple formel er på den sikre side.",
+   "plot": null,
+   "w": 1408.0,
+   "h": 56.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 456.0,
+   "text": "C.min := I.ud/(2*f.net*ΔV.r)",
+   "plot": null,
+   "w": 164,
+   "h": 34,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 456.0,
+   "text": "C.min = uF",
+   "plot": null,
+   "w": 177,
+   "h": 28,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 496.0,
+   "text": "E6 := [1.0; 1.5; 2.2; 3.3; 4.7; 6.8]",
+   "plot": null,
+   "w": 134,
+   "h": 136,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 640.0,
+   "text": "Eop(x, E) := program(d := floor(log10(x)), m := x/10^d, b := 10, for(k, rows(E) - 1 .. 0, b := if(E[k] >= m*(1 - 1e-9), E[k], b)), b*10^d)",
+   "plot": null,
+   "w": 465,
+   "h": 184,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 840.0,
+   "text": "C.g := Eop(C.min/F, E6)*F",
+   "plot": null,
+   "w": 204,
+   "h": 31,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 272.0,
+   "y": 840.0,
+   "text": "C.g = uF",
+   "plot": null,
+   "w": 178,
+   "h": 28,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 480.0,
+   "y": 840.0,
+   "text": "ΔV.akt := I.ud/(2*f.net*C.g)",
+   "plot": null,
+   "w": 165,
+   "h": 35,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 880.0,
+   "text": "ΔV.akt =",
+   "plot": null,
+   "w": 163,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 920.0,
+   "text": "Rippelstrømmen i kondensatoren er typisk 2–3 gange belastningsstrømmen (rms) – vælg en type, der\ntåler det.",
+   "plot": null,
+   "w": 1352.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 968.0,
+   "text": "I.rip := 2.5*I.ud",
+   "plot": null,
+   "w": 145,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 968.0,
+   "text": "I.rip =",
+   "plot": null,
+   "w": 121,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1024.0,
+   "text": "3. Transformerspænding\n────────────────────────",
+   "plot": null,
+   "w": 344.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1072.0,
+   "text": "Mindste spænding på kondensatoren (dalen) skal være V.ud + V.do ved lav netspænding. Topværdien er\nV.sek·√2 − 2·V.D (to dioder leder i broen).",
+   "plot": null,
+   "w": 1380.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1120.0,
+   "text": "V.min := V.ud + V.do",
+   "plot": null,
+   "w": 173,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 240.0,
+   "y": 1120.0,
+   "text": "V.top := V.min + ΔV.akt",
+   "plot": null,
+   "w": 193,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 464.0,
+   "y": 1120.0,
+   "text": "V.sek := (V.top + 2*V.D)/(sqrt(2)*k.net)",
+   "plot": null,
+   "w": 166,
+   "h": 39,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1168.0,
+   "text": "V.sek =",
+   "plot": null,
+   "w": 164,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1200.0,
+   "text": "V.top.nom := sqrt(2)*V.sek - 2*V.D",
+   "plot": null,
+   "w": 261,
+   "h": 31,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 328.0,
+   "y": 1200.0,
+   "text": "V.top.nom =",
+   "plot": null,
+   "w": 195,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1248.0,
+   "text": "V.top.max := sqrt(2)*1.1*V.sek - 2*V.D",
+   "plot": null,
+   "w": 299,
+   "h": 31,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 576.0,
+   "y": 1248.0,
+   "text": "V.top.max =",
+   "plot": null,
+   "w": 184,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1288.0,
+   "text": "Transformerens VA-mærkning: ved kondensatorindgang er sekundærstrømmen (rms) ca. 1,8·I.ud.",
+   "plot": null,
+   "w": 1268.0,
+   "h": 24.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1320.0,
+   "text": "S.tr := V.sek*1.8*I.ud",
+   "plot": null,
+   "w": 189,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 256.0,
+   "y": 1320.0,
+   "text": "S.tr = W",
+   "plot": null,
+   "w": 158,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 440.0,
+   "y": 1320.0,
+   "text": "n.tr := V.net/V.sek",
+   "plot": null,
+   "w": 111,
+   "h": 33,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 584.0,
+   "y": 1320.0,
+   "text": "n.tr =",
+   "plot": null,
+   "w": 136,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1360.0,
+   "text": "Dioderne skal tåle spærrespændingen V.top.max og en middelstrøm på I.ud/2 hver (gennem to dioder ad\ngangen), samt indkoblingsstrømmen til C.",
+   "plot": null,
+   "w": 1394.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1416.0,
+   "text": "V.RRM := 1.5*V.top.max",
+   "plot": null,
+   "w": 205,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 272.0,
+   "y": 1416.0,
+   "text": "V.RRM =",
+   "plot": null,
+   "w": 171,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 472.0,
+   "y": 1416.0,
+   "text": "I.F.avg := I.ud/2",
+   "plot": null,
+   "w": 122,
+   "h": 32,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 624.0,
+   "y": 1416.0,
+   "text": "I.F.avg =",
+   "plot": null,
+   "w": 140,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1472.0,
+   "text": "4. Spændingskurve på glattekondensatoren\n──────────────────────────────────────────",
+   "plot": null,
+   "w": 596.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1520.0,
+   "text": "Idealiseret: kondensatoren følger den ensrettede sinus op til toppen og aflades derefter lineært med\nI/C, indtil sinussen igen er højere.",
+   "plot": null,
+   "w": 1408.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1568.0,
+   "text": "V.tp := V.top.nom/V",
+   "plot": null,
+   "w": 136,
+   "h": 32,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 1568.0,
+   "text": "dV.dt := I.ud/C.g/(V/s)",
+   "plot": null,
+   "w": 114,
+   "h": 43,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 1568.0,
+   "text": "T.h := 1/(2*f.net/Hz)",
+   "plot": null,
+   "w": 112,
+   "h": 37,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1624.0,
+   "text": "v.rect(t) := V.tp*|sin(2*π*f.net/Hz*t)|",
+   "plot": null,
+   "w": 280,
+   "h": 31,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 1664.0,
+   "text": "v.C(t) := max(v.rect(t), V.tp - dV.dt*mod(t - T.h/2, T.h))",
+   "plot": null,
+   "w": 437,
+   "h": 31,
+   "base": 0
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 1704.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "v.rect(t)",
+     "v.C(t)",
+     "V.min/V"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "t",
+    "xmin": "0",
+    "xmax": "0.04",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 800,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "Ensrettet spænding (rød), kondensatorspænding (blå), mindste tilladte (grøn) [V]",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 560,
+    "height": 260,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 560,
+   "h": 260,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 1992.0,
+   "text": "5. LM317 – modstande til udgangsspændingen\n────────────────────────────────────────────",
+   "plot": null,
+   "w": 624.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 2040.0,
+   "text": "V.ud = V.ref·(1 + R2/R1) + I.adj·R2 med V.ref = 1,25 V og I.adj ≈ 50 µA. R1 = 240 Ω sikrer mindste\nbelastningsstrøm. R2 vælges fra E24 og den faktiske spænding beregnes.",
+   "plot": null,
+   "w": 1380.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2096.0,
+   "text": "V.ref := 1.25 V",
+   "plot": null,
+   "w": 147,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 280.0,
+   "y": 2096.0,
+   "text": "I.adj := 50 uA",
+   "plot": null,
+   "w": 138,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 520.0,
+   "y": 2096.0,
+   "text": "R.1 := 240 Ω",
+   "plot": null,
+   "w": 135,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2128.0,
+   "text": "R.2.id := (V.ud - V.ref)/(V.ref/R.1 + I.adj)",
+   "plot": null,
+   "w": 157,
+   "h": 40,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 2128.0,
+   "text": "R.2.id = Ω",
+   "plot": null,
+   "w": 209,
+   "h": 28,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2176.0,
+   "text": "E24 := [1.0; 1.1; 1.2; 1.3; 1.5; 1.6; 1.8; 2.0; 2.2; 2.4; 2.7; 3.0; 3.3; 3.6; 3.9; 4.3; 4.7; 5.1; 5.6; 6.2; 6.8; 7.5; 8.2; 9.1]",
+   "plot": null,
+   "w": 144,
+   "h": 550,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2736.0,
+   "text": "Enorm(x, E) := program(d := floor(log10(x)), m := x/10^d, b := 10, for(k, 0 .. rows(E) - 1, b := if(abs(ln(m/E[k])) < abs(ln(m/b)), E[k], b)), b*10^d)",
+   "plot": null,
+   "w": 449,
+   "h": 185,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2936.0,
+   "text": "R.2 := Enorm(R.2.id/Ω, E24)*Ω",
+   "plot": null,
+   "w": 243,
+   "h": 32,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 312.0,
+   "y": 2936.0,
+   "text": "R.2 = Ω",
+   "plot": null,
+   "w": 155,
+   "h": 28,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 496.0,
+   "y": 2936.0,
+   "text": "V.ud.akt := V.ref*(1 + R.2/R.1) + I.adj*R.2",
+   "plot": null,
+   "w": 294,
+   "h": 32,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 2976.0,
+   "text": "V.ud.akt =",
+   "plot": null,
+   "w": 184,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "plot",
+   "x": 40.0,
+   "y": 3008.0,
+   "text": "",
+   "plot": {
+    "type": "xy",
+    "ys": [
+     "1.25*(1 + r/240) + 50e-6*r"
+    ],
+    "xs": [],
+    "zs": [],
+    "x": "r",
+    "xmin": "0",
+    "xmax": "5000",
+    "y": "y",
+    "ymin": "-5",
+    "ymax": "5",
+    "npts": 400,
+    "style": "line",
+    "xlog": false,
+    "ylog": false,
+    "grid": true,
+    "legend": true,
+    "equal": false,
+    "axmin": "",
+    "axmax": "",
+    "aymin": "",
+    "aymax": "",
+    "title": "LM317: udgangsspænding [V] som funktion af R2 [Ω] (R1 = 240 Ω)",
+    "xlabel": "",
+    "ylabel": "",
+    "width": 440,
+    "height": 230,
+    "smith": "z",
+    "z0": "50",
+    "bins": 10
+   },
+   "w": 440,
+   "h": 230,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3264.0,
+   "text": "6. Effekttab og køling af regulatoren\n───────────────────────────────────────",
+   "plot": null,
+   "w": 554.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3312.0,
+   "text": "Værst tænkelige tab er ved høj netspænding: middelspændingen på kondensatoren minus udgangen gange\nstrømmen.",
+   "plot": null,
+   "w": 1380.0,
+   "h": 40.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3368.0,
+   "text": "V.in.avg := V.top.max - ΔV.akt/2",
+   "plot": null,
+   "w": 230,
+   "h": 32,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 296.0,
+   "y": 3368.0,
+   "text": "P.reg := (V.in.avg - V.ud)*I.ud",
+   "plot": null,
+   "w": 238,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 560.0,
+   "y": 3368.0,
+   "text": "P.reg = W",
+   "plot": null,
+   "w": 156,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3408.0,
+   "text": "T.j.max := 125",
+   "plot": null,
+   "w": 143,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 224.0,
+   "y": 3408.0,
+   "text": "T.a := 40",
+   "plot": null,
+   "w": 105,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 3408.0,
+   "text": "R.th.jc := 5",
+   "plot": null,
+   "w": 116,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 576.0,
+   "y": 3408.0,
+   "text": "R.th.cs := 0.5",
+   "plot": null,
+   "w": 135,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3440.0,
+   "text": "R.th.tot := (T.j.max - T.a)/(P.reg/W)",
+   "plot": null,
+   "w": 173,
+   "h": 40,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 240.0,
+   "y": 3440.0,
+   "text": "R.th.tot =",
+   "plot": null,
+   "w": 162,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 432.0,
+   "y": 3440.0,
+   "text": "R.th.sa := R.th.tot - R.th.jc - R.th.cs",
+   "plot": null,
+   "w": 279,
+   "h": 26,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3496.0,
+   "text": "R.th.sa =",
+   "plot": null,
+   "w": 148,
+   "h": 25,
+   "base": 0
+  },
+  {
+   "kind": "text",
+   "x": 40.0,
+   "y": 3528.0,
+   "text": "R.th i K/W. Køleprofilen skal have en termisk modstand på højst R.th.sa.",
+   "plot": null,
+   "w": 1016.0,
+   "h": 24.0,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 40.0,
+   "y": 3560.0,
+   "text": "η := V.ud*I.ud/(V.in.avg*I.ud)",
+   "plot": null,
+   "w": 136,
+   "h": 35,
+   "base": 0
+  },
+  {
+   "kind": "math",
+   "x": 400.0,
+   "y": 3560.0,
+   "text": "η =",
+   "plot": null,
+   "w": 115,
+   "h": 25,
+   "base": 0
+  }
+ ]
+}

@@ -4,7 +4,8 @@
  "settings": {
   "decimals": 3,
   "exp_threshold": 3,
-  "origin": 0
+  "origin": 0,
+  "mathcad_constants": false
  },
  "regions": [
   {
@@ -14,7 +15,8 @@
    "text": "STATIK – BJÆLKER, TVÆRSNIT, GITTERKONSTRUKTIONER OG SØJLER\n════════════════════════════════════════════════════════════",
    "plot": null,
    "w": 848.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -23,7 +25,8 @@
    "text": "Simpelt understøttet bjælke med jævnt fordelt last (snitkræfter, spændinger og nedbøjning som\nrandværdiproblem), tværsnitskonstanter ved integration, gitterkonstruktion og fjedersystem med\nmatrixregning, Eulers søjleformel, Mohrs cirkel og torsion med multigrid.",
    "plot": null,
    "w": 1324.0,
-   "h": 56.0
+   "h": 56.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -32,7 +35,8 @@
    "text": "1. Simpelt understøttet bjælke – snitkræfter (med enheder)\n────────────────────────────────────────────────────────────",
    "plot": null,
    "w": 848.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -41,7 +45,8 @@
    "text": "q := 12 kN/m",
    "plot": null,
    "w": 113,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -50,7 +55,8 @@
    "text": "L.b := 6 m",
    "plot": null,
    "w": 116,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -59,7 +65,8 @@
    "text": "R.A := q*L.b/2",
    "plot": null,
    "w": 116,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -68,7 +75,8 @@
    "text": "R.A = kN",
    "plot": null,
    "w": 126,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -77,7 +85,8 @@
    "text": "M(x) := R.A*x - q*x^2/2",
    "plot": null,
    "w": 196,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -86,7 +95,8 @@
    "text": "V(x) := R.A - q*x",
    "plot": null,
    "w": 173,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -95,7 +105,8 @@
    "text": "M.max := M(L.b/2)",
    "plot": null,
    "w": 152,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -104,7 +115,8 @@
    "text": "M.max = kN*m",
    "plot": null,
    "w": 168,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -113,7 +125,8 @@
    "text": "V(0 m) = kN",
    "plot": null,
    "w": 162,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -154,7 +167,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 210
+   "h": 210,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -195,7 +209,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 210
+   "h": 210,
+   "base": 0
   },
   {
    "kind": "text",
@@ -204,7 +219,8 @@
    "text": "2. Tværsnit: rektangel 120 × 300 mm\n─────────────────────────────────────",
    "plot": null,
    "w": 526.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -213,7 +229,8 @@
    "text": "b := 120 mm",
    "plot": null,
    "w": 146,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -222,7 +239,8 @@
    "text": "h.t := 300 mm",
    "plot": null,
    "w": 151,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -231,7 +249,8 @@
    "text": "A.t := b*h.t",
    "plot": null,
    "w": 120,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -240,7 +259,8 @@
    "text": "A.t = cm^2",
    "plot": null,
    "w": 144,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -249,7 +269,8 @@
    "text": "I.y := int(b*z^2, z, -h.t/2, h.t/2)",
    "plot": null,
    "w": 168,
-   "h": 48
+   "h": 48,
+   "base": 0
   },
   {
    "kind": "math",
@@ -258,7 +279,8 @@
    "text": "I.y = mm^4",
    "plot": null,
    "w": 192,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -267,7 +289,8 @@
    "text": "W.y := I.y/(h.t/2)",
    "plot": null,
    "w": 101,
-   "h": 40
+   "h": 40,
+   "base": 0
   },
   {
    "kind": "math",
@@ -276,7 +299,8 @@
    "text": "W.y = cm^3",
    "plot": null,
    "w": 196,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -285,7 +309,8 @@
    "text": "σ.max := M.max/W.y",
    "plot": null,
    "w": 133,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -294,7 +319,8 @@
    "text": "σ.max = MPa",
    "plot": null,
    "w": 154,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -303,7 +329,8 @@
    "text": "τ.max := 3/2*R.A/A.t",
    "plot": null,
    "w": 133,
-   "h": 37
+   "h": 37,
+   "base": 0
   },
   {
    "kind": "math",
@@ -312,7 +339,8 @@
    "text": "τ.max = MPa",
    "plot": null,
    "w": 158,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -321,7 +349,8 @@
    "text": "3. Nedbøjning som randværdiproblem: E·I·w'''' = q\n───────────────────────────────────────────────────",
    "plot": null,
    "w": 722.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -330,7 +359,8 @@
    "text": "Simpel understøtning: w = 0 og w'' = 0 i begge ender. odesolve løser randværdiproblemet numerisk\n(SI-værdier uden enheder); resultatet sammenlignes med 5qL⁴/(384EI).",
    "plot": null,
    "w": 1352.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -339,7 +369,8 @@
    "text": "E.v := 11e9",
    "plot": null,
    "w": 154,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -348,7 +379,8 @@
    "text": "I.v := 2.7e-4",
    "plot": null,
    "w": 165,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -357,7 +389,8 @@
    "text": "q.v := 12000",
    "plot": null,
    "w": 137,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -366,7 +399,8 @@
    "text": "L.v := 6",
    "plot": null,
    "w": 93,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -375,7 +409,8 @@
    "text": "w := odesolve(E.v*I.v*w''''(x) = -q.v, w, x, 0, L.v, w(0) = 0, w''(0) = 0, w(L.v) = 0, w''(L.v) = 0)",
    "plot": null,
    "w": 743,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -384,7 +419,8 @@
    "text": "w(L.v/2) =",
    "plot": null,
    "w": 163,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -393,7 +429,8 @@
    "text": "-5*q.v*L.v^4/(384*E.v*I.v) =",
    "plot": null,
    "w": 184,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -402,7 +439,8 @@
    "text": "L.v/(w(L.v/2)) =",
    "plot": null,
    "w": 125,
-   "h": 37
+   "h": 37,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -443,7 +481,8 @@
     "bins": 10
    },
    "w": 440,
-   "h": 200
+   "h": 200,
+   "base": 0
   },
   {
    "kind": "text",
@@ -452,7 +491,8 @@
    "text": "Symbolsk løsning af den samme differentialligning med dsolve:",
    "plot": null,
    "w": 862.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -461,7 +501,8 @@
    "text": "dsolve(w''''(x) = -q.0/(E*I), w, x, w(0) = 0, w''(0) = 0, w(l) = 0, w''(l) = 0) →",
    "plot": null,
    "w": 731,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "text",
@@ -470,7 +511,8 @@
    "text": "4. Gitterkonstruktion: knudeligevægt løst med lsolve\n──────────────────────────────────────────────────────",
    "plot": null,
    "w": 764.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -479,7 +521,8 @@
    "text": "Trekantgitter med last P i toppen. Ukendte: stangkræfterne N1, N2 og N3 (træk positiv). Ligevægt i\nknuderne giver tre ligninger.",
    "plot": null,
    "w": 1380.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -488,7 +531,8 @@
    "text": "P := 50 kN",
    "plot": null,
    "w": 125,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -497,7 +541,8 @@
    "text": "α := 35 deg",
    "plot": null,
    "w": 135,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -506,7 +551,8 @@
    "text": "A.g := [cos(α), -cos(α), 0; sin(α), sin(α), 0; cos(α), 0, 1]",
    "plot": null,
    "w": 268,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -515,7 +561,8 @@
    "text": "N := lsolve(A.g, [0 kN; -P; 0 kN])",
    "plot": null,
    "w": 259,
-   "h": 71
+   "h": 71,
+   "base": 0
   },
   {
    "kind": "math",
@@ -524,7 +571,8 @@
    "text": "N = kN",
    "plot": null,
    "w": 200,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "text",
@@ -533,7 +581,8 @@
    "text": "5. Fjedersystem: stivhedsmatrix, egenfrekvenser og egensvingninger\n────────────────────────────────────────────────────────────────────",
    "plot": null,
    "w": 960.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -542,7 +591,8 @@
    "text": "k.1 := 2000",
    "plot": null,
    "w": 126,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -551,7 +601,8 @@
    "text": "k.2 := 1500",
    "plot": null,
    "w": 126,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -560,7 +611,8 @@
    "text": "k.3 := 1000",
    "plot": null,
    "w": 126,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -569,7 +621,8 @@
    "text": "m.1 := 10",
    "plot": null,
    "w": 112,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -578,7 +631,8 @@
    "text": "m.2 := 8",
    "plot": null,
    "w": 101,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -587,7 +641,8 @@
    "text": "K.s := [k.1 + k.2, -k.2; -k.2, k.2 + k.3]",
    "plot": null,
    "w": 229,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -596,7 +651,8 @@
    "text": "M.s := [m.1, 0; 0, m.2]",
    "plot": null,
    "w": 170,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -605,7 +661,8 @@
    "text": "u.s := lsolve(K.s, [100; 50])",
    "plot": null,
    "w": 255,
-   "h": 48
+   "h": 48,
+   "base": 0
   },
   {
    "kind": "math",
@@ -614,7 +671,8 @@
    "text": "u.s =",
    "plot": null,
    "w": 132,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -623,7 +681,8 @@
    "text": "det(K.s) =",
    "plot": null,
    "w": 194,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -632,7 +691,8 @@
    "text": "K.s^-1 =",
    "plot": null,
    "w": 342,
-   "h": 50
+   "h": 50,
+   "base": 0
   },
   {
    "kind": "math",
@@ -641,7 +701,8 @@
    "text": "λ.e := eigenvals(M.s^-1*K.s)",
    "plot": null,
    "w": 245,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -650,7 +711,8 @@
    "text": "λ.e =",
    "plot": null,
    "w": 142,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -659,7 +721,8 @@
    "text": "f.e := [sqrt(λ.e[0]); sqrt(λ.e[1])]/(2*π)",
    "plot": null,
    "w": 147,
-   "h": 86
+   "h": 86,
+   "base": 0
   },
   {
    "kind": "math",
@@ -668,7 +731,8 @@
    "text": "f.e =",
    "plot": null,
    "w": 138,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -677,7 +741,8 @@
    "text": "eigenvecs(M.s^-1*K.s) =",
    "plot": null,
    "w": 367,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -686,7 +751,8 @@
    "text": "tr(K.s) =",
    "plot": null,
    "w": 161,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -695,7 +761,8 @@
    "text": "rank(K.s) =",
    "plot": null,
    "w": 135,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -704,7 +771,8 @@
    "text": "6. Eulers søjleformel (knæklast)\n──────────────────────────────────",
    "plot": null,
    "w": 484.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -713,7 +781,8 @@
    "text": "E.s := 210 GPa",
    "plot": null,
    "w": 153,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -722,7 +791,8 @@
    "text": "I.s := 8.36e6 mm^4",
    "plot": null,
    "w": 217,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -731,7 +801,8 @@
    "text": "L.k := 3.5 m",
    "plot": null,
    "w": 131,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -740,7 +811,8 @@
    "text": "P.cr := π^2*E.s*I.s/L.k^2",
    "plot": null,
    "w": 139,
-   "h": 38
+   "h": 38,
+   "base": 0
   },
   {
    "kind": "math",
@@ -749,7 +821,8 @@
    "text": "P.cr = kN",
    "plot": null,
    "w": 203,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -790,7 +863,8 @@
     "bins": 10
    },
    "w": 440,
-   "h": 220
+   "h": 220,
+   "base": 0
   },
   {
    "kind": "text",
@@ -799,7 +873,8 @@
    "text": "7. Plan spændingstilstand – hovedspændinger og Mohrs cirkel\n─────────────────────────────────────────────────────────────",
    "plot": null,
    "w": 862.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -808,7 +883,8 @@
    "text": "σ.x := 80",
    "plot": null,
    "w": 105,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -817,7 +893,8 @@
    "text": "σ.y := -20",
    "plot": null,
    "w": 119,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -826,7 +903,8 @@
    "text": "τ.xy := 30",
    "plot": null,
    "w": 112,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -835,7 +913,8 @@
    "text": "σ.m := (σ.x + σ.y)/2",
    "plot": null,
    "w": 130,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -844,7 +923,8 @@
    "text": "R.m := sqrt(((σ.x - σ.y)/2)^2 + τ.xy^2)",
    "plot": null,
    "w": 230,
-   "h": 41
+   "h": 41,
+   "base": 0
   },
   {
    "kind": "math",
@@ -853,7 +933,8 @@
    "text": "σ.1 := σ.m + R.m",
    "plot": null,
    "w": 151,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -862,7 +943,8 @@
    "text": "σ.1 =",
    "plot": null,
    "w": 123,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -871,7 +953,8 @@
    "text": "σ.2 := σ.m - R.m",
    "plot": null,
    "w": 151,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -880,7 +963,8 @@
    "text": "σ.2 =",
    "plot": null,
    "w": 137,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -889,7 +973,8 @@
    "text": "θ.p := atan2(σ.x - σ.y, 2*τ.xy)/2",
    "plot": null,
    "w": 208,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -898,7 +983,8 @@
    "text": "θ.p = deg",
    "plot": null,
    "w": 171,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -943,7 +1029,8 @@
     "bins": 10
    },
    "w": 360,
-   "h": 280
+   "h": 280,
+   "base": 0
   },
   {
    "kind": "text",
@@ -952,7 +1039,8 @@
    "text": "8. Torsion af kvadratisk tværsnit – Prandtls spændingsfunktion med multigrid\n──────────────────────────────────────────────────────────────────────",
    "plot": null,
    "w": 1072.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -961,7 +1049,8 @@
    "text": "∇²φ = −2 på enhedskvadratet med φ = 0 på randen. multigrid(M, ncycle) løser Poissons ligning på et\n(2ⁿ+1)×(2ⁿ+1)-gitter (Mathcad-funktion).",
    "plot": null,
    "w": 1380.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -970,7 +1059,8 @@
    "text": "n.m := 33",
    "plot": null,
    "w": 110,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -979,7 +1069,8 @@
    "text": "src(i, j) := -2",
    "plot": null,
    "w": 146,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -988,7 +1079,8 @@
    "text": "M.src := matrix(n.m, n.m, src)",
    "plot": null,
    "w": 252,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -997,7 +1089,8 @@
    "text": "φ.t := multigrid(M.src, 2)",
    "plot": null,
    "w": 222,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1006,7 +1099,8 @@
    "text": "max(φ.t) =",
    "plot": null,
    "w": 173,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1015,7 +1109,8 @@
    "text": "Torsionsstivhed J = 2∫∫φ dA (enhedskvadrat, eksakt 0,1406):",
    "plot": null,
    "w": 834.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1024,7 +1119,8 @@
    "text": "J.t := 2*sum(sum(φ.t[i, j], j, 0, n.m - 1), i, 0, n.m - 1)/(n.m - 1)^2",
    "plot": null,
    "w": 166,
-   "h": 60
+   "h": 60,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1033,7 +1129,8 @@
    "text": "J.t =",
    "plot": null,
    "w": 104,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1074,7 +1171,8 @@
     "bins": 10
    },
    "w": 330,
-   "h": 280
+   "h": 280,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1115,7 +1213,8 @@
     "bins": 10
    },
    "w": 330,
-   "h": 280
+   "h": 280,
+   "base": 0
   }
  ]
 }

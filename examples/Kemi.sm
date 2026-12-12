@@ -3,7 +3,7 @@
 <worksheet xmlns="http://smath.info/schemas/worksheet/1.0">
   <settings ppi="96">
     <identity>
-      <id>7f895029-0b05-4311-a677-34b8bfe4852c</id>
+      <id>3bc72ca5-b2fb-46c2-b7d8-c0efbc7662d1</id>
       <revision>1</revision>
     </identity>
     <calculation>
@@ -13,6 +13,7 @@
       <significantDigitsMode>false</significantDigitsMode>
       <roundingMode>0</roundingMode>
       <fractions>decimal</fractions>
+      <!--pymathpad-origin:0-->
     </calculation>
     <pageModel active="false" viewMode="2" printGrid="false" printAreas="true" simpleEqualsOnly="false" printBackgroundImages="true">
       <paper id="9" orientation="Portrait" width="827" height="1169" />

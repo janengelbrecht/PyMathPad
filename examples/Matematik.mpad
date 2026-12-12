@@ -4,7 +4,8 @@
  "settings": {
   "decimals": 3,
   "exp_threshold": 3,
-  "origin": 0
+  "origin": 0,
+  "mathcad_constants": false
  },
  "regions": [
   {
@@ -14,7 +15,8 @@
    "text": "MATEMATIK – ALGEBRA, ANALYSE, KOMPLEKSE TAL, TRANSFORMATIONER OG MATRICER\n════════════════════════════════════════════════════════════",
    "plot": null,
    "w": 1030.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -23,7 +25,8 @@
    "text": "Ligningsløsning, grænseværdier, differential- og integralregning, komplekse funktioner og\nkurveintegraler, Laplace-, Fourier- og z-transformationer, lineær algebra og specialfunktioner.",
    "plot": null,
    "w": 1338.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -32,7 +35,8 @@
    "text": "1. Elementære funktioner\n──────────────────────────",
    "plot": null,
    "w": 372.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -41,7 +45,8 @@
    "text": "sin(π/6) =",
    "plot": null,
    "w": 134,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -50,7 +55,8 @@
    "text": "cos(π/3) =",
    "plot": null,
    "w": 138,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -59,7 +65,8 @@
    "text": "tan(π/4) =",
    "plot": null,
    "w": 121,
-   "h": 27
+   "h": 27,
+   "base": 0
   },
   {
    "kind": "math",
@@ -68,7 +75,8 @@
    "text": "cot(π/4) =",
    "plot": null,
    "w": 119,
-   "h": 27
+   "h": 27,
+   "base": 0
   },
   {
    "kind": "math",
@@ -77,7 +85,8 @@
    "text": "sec(0) =",
    "plot": null,
    "w": 122,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -86,7 +95,8 @@
    "text": "csc(π/2) =",
    "plot": null,
    "w": 121,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -95,7 +105,8 @@
    "text": "asin(0.5) = deg",
    "plot": null,
    "w": 189,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -104,7 +115,8 @@
    "text": "acos(0.5) = deg",
    "plot": null,
    "w": 193,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -113,7 +125,8 @@
    "text": "atan(1) = deg",
    "plot": null,
    "w": 177,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -122,7 +135,8 @@
    "text": "acot(1) = deg",
    "plot": null,
    "w": 175,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -131,7 +145,8 @@
    "text": "atan2(-1, 1) = deg",
    "plot": null,
    "w": 230,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -140,7 +155,8 @@
    "text": "sinh(1) =",
    "plot": null,
    "w": 165,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -149,7 +165,8 @@
    "text": "cosh(1) =",
    "plot": null,
    "w": 169,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -158,7 +175,8 @@
    "text": "tanh(1) =",
    "plot": null,
    "w": 169,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -167,7 +185,8 @@
    "text": "asinh(1) =",
    "plot": null,
    "w": 173,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -176,7 +195,8 @@
    "text": "acosh(2) =",
    "plot": null,
    "w": 177,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -185,7 +205,8 @@
    "text": "atanh(0.5) =",
    "plot": null,
    "w": 192,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -194,7 +215,8 @@
    "text": "exp(1) =",
    "plot": null,
    "w": 123,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -203,7 +225,8 @@
    "text": "ln(10) =",
    "plot": null,
    "w": 157,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -212,7 +235,8 @@
    "text": "log10(1000) =",
    "plot": null,
    "w": 167,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -221,7 +245,8 @@
    "text": "log(8, 2) =",
    "plot": null,
    "w": 127,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -230,7 +255,8 @@
    "text": "e^2 =",
    "plot": null,
    "w": 123,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -239,7 +265,8 @@
    "text": "sqrt(2) =",
    "plot": null,
    "w": 129,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -248,7 +275,8 @@
    "text": "cbrt(-27) =",
    "plot": null,
    "w": 131,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -257,7 +285,8 @@
    "text": "nthroot(4, 81) =",
    "plot": null,
    "w": 103,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -266,7 +295,8 @@
    "text": "recip(8) =",
    "plot": null,
    "w": 114,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -275,7 +305,8 @@
    "text": "|-3.5| =",
    "plot": null,
    "w": 139,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -284,7 +315,8 @@
    "text": "abs(-2) =",
    "plot": null,
    "w": 107,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -293,7 +325,8 @@
    "text": "floor(2.7) =",
    "plot": null,
    "w": 107,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -302,7 +335,8 @@
    "text": "ceil(2.2) =",
    "plot": null,
    "w": 107,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -311,7 +345,8 @@
    "text": "round(2.567, 2) =",
    "plot": null,
    "w": 223,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -320,7 +355,8 @@
    "text": "trunc(-2.7) =",
    "plot": null,
    "w": 179,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -329,7 +365,8 @@
    "text": "mod(17, 5) =",
    "plot": null,
    "w": 147,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -338,7 +375,8 @@
    "text": "sign(-4) =",
    "plot": null,
    "w": 154,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -347,7 +385,8 @@
    "text": "max(3, 7, 1) =",
    "plot": null,
    "w": 168,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -356,7 +395,8 @@
    "text": "min([4; 2; 8]) =",
    "plot": null,
    "w": 157,
-   "h": 71
+   "h": 71,
+   "base": 0
   },
   {
    "kind": "math",
@@ -365,7 +405,8 @@
    "text": "if(2 > 1, 10, 20) =",
    "plot": null,
    "w": 203,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -374,7 +415,8 @@
    "text": "5! =",
    "plot": null,
    "w": 109,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -383,7 +425,8 @@
    "text": "2. Ligninger og polynomier\n────────────────────────────",
    "plot": null,
    "w": 400.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -392,7 +435,8 @@
    "text": "solve(x^3 - 6*x^2 + 11*x - 6, x) =",
    "plot": null,
    "w": 337,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -401,7 +445,8 @@
    "text": "solve(x^4 + 1, x) =",
    "plot": null,
    "w": 336,
-   "h": 90
+   "h": 90,
+   "base": 0
   },
   {
    "kind": "math",
@@ -410,7 +455,8 @@
    "text": "solve(a*x^2 + b*x + c, x) →",
    "plot": null,
    "w": 396,
-   "h": 68
+   "h": 68,
+   "base": 0
   },
   {
    "kind": "math",
@@ -419,7 +465,8 @@
    "text": "solve(exp(x) == 3*x, x) =",
    "plot": null,
    "w": 270,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -428,7 +475,8 @@
    "text": "root(cos(x) - x, x, 0, 1) =",
    "plot": null,
    "w": 292,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -437,7 +485,8 @@
    "text": "x := 2",
    "plot": null,
    "w": 86,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -446,7 +495,8 @@
    "text": "root(x^3 - 2*x - 5, x) =",
    "plot": null,
    "w": 272,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -455,7 +505,8 @@
    "text": "polyroots([-6; 11; -6; 1]) =",
    "plot": null,
    "w": 234,
-   "h": 94
+   "h": 94,
+   "base": 0
   },
   {
    "kind": "math",
@@ -464,7 +515,8 @@
    "text": "polydiv(x^3 - 1, x - 1, x) →",
    "plot": null,
    "w": 348,
-   "h": 47
+   "h": 47,
+   "base": 0
   },
   {
    "kind": "math",
@@ -473,7 +525,8 @@
    "text": "polydiv([-1; 0; 0; 1], [-1; 1]) =",
    "plot": null,
    "w": 291,
-   "h": 94
+   "h": 94,
+   "base": 0
   },
   {
    "kind": "text",
@@ -482,7 +535,8 @@
    "text": "3. Grænseværdier, differentiation og integration\n──────────────────────────────────────────────────",
    "plot": null,
    "w": 708.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -491,7 +545,8 @@
    "text": "limit(sin(t)/t, t, 0) →",
    "plot": null,
    "w": 130,
-   "h": 37
+   "h": 37,
+   "base": 0
   },
   {
    "kind": "math",
@@ -500,7 +555,8 @@
    "text": "limit((1 + 1/n)^n, n, ∞) →",
    "plot": null,
    "w": 160,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -509,7 +565,8 @@
    "text": "limit(1/t, t, 0, \"left\") →",
    "plot": null,
    "w": 125,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -518,7 +575,8 @@
    "text": "diff(sin(t)^2, t) →",
    "plot": null,
    "w": 207,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -527,7 +585,8 @@
    "text": "diff(t^5, t, 3) →",
    "plot": null,
    "w": 154,
-   "h": 34
+   "h": 34,
+   "base": 0
   },
   {
    "kind": "math",
@@ -536,7 +595,8 @@
    "text": "pdiff(u^2*v^3, v) →",
    "plot": null,
    "w": 206,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -545,7 +605,8 @@
    "text": "f(t) := t^3 - 2*t",
    "plot": null,
    "w": 156,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -554,7 +615,8 @@
    "text": "diff(f(t), t) →",
    "plot": null,
    "w": 165,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -563,7 +625,8 @@
    "text": "int(t^2*exp(-t), t, 0, ∞) →",
    "plot": null,
    "w": 164,
-   "h": 37
+   "h": 37,
+   "base": 0
   },
   {
    "kind": "math",
@@ -572,7 +635,8 @@
    "text": "int(exp(-t^2), t, -∞, ∞) →",
    "plot": null,
    "w": 164,
-   "h": 37
+   "h": 37,
+   "base": 0
   },
   {
    "kind": "math",
@@ -581,7 +645,8 @@
    "text": "int(1/(1 + t^2), t, 0, 1) =",
    "plot": null,
    "w": 181,
-   "h": 43
+   "h": 43,
+   "base": 0
   },
   {
    "kind": "math",
@@ -590,7 +655,8 @@
    "text": "sum(1/k^2, k, 1, ∞) →",
    "plot": null,
    "w": 116,
-   "h": 51
+   "h": 51,
+   "base": 0
   },
   {
    "kind": "math",
@@ -599,7 +665,8 @@
    "text": "sum(k, k, 1, 100) =",
    "plot": null,
    "w": 182,
-   "h": 54
+   "h": 54,
+   "base": 0
   },
   {
    "kind": "math",
@@ -608,7 +675,8 @@
    "text": "product(k, k, 1, 6) =",
    "plot": null,
    "w": 127,
-   "h": 54
+   "h": 54,
+   "base": 0
   },
   {
    "kind": "math",
@@ -617,7 +685,8 @@
    "text": "product(1 + 1/k^2, k, 1, 50) =",
    "plot": null,
    "w": 194,
-   "h": 54
+   "h": 54,
+   "base": 0
   },
   {
    "kind": "text",
@@ -626,7 +695,8 @@
    "text": "4. Komplekse tal\n──────────────────",
    "plot": null,
    "w": 260.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -635,7 +705,8 @@
    "text": "z := 3 + 4i",
    "plot": null,
    "w": 121,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -644,7 +715,8 @@
    "text": "Re(z) =",
    "plot": null,
    "w": 110,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -653,7 +725,8 @@
    "text": "Im(z) =",
    "plot": null,
    "w": 110,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -662,7 +735,8 @@
    "text": "|z| =",
    "plot": null,
    "w": 82,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -671,7 +745,8 @@
    "text": "arg(z) = deg",
    "plot": null,
    "w": 194,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -680,7 +755,8 @@
    "text": "conj(z) =",
    "plot": null,
    "w": 112,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -689,7 +765,8 @@
    "text": "z^2 =",
    "plot": null,
    "w": 145,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -698,7 +775,8 @@
    "text": "sqrt(z) =",
    "plot": null,
    "w": 127,
-   "h": 27
+   "h": 27,
+   "base": 0
   },
   {
    "kind": "math",
@@ -707,7 +785,8 @@
    "text": "exp(1i*π) =",
    "plot": null,
    "w": 118,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -716,7 +795,8 @@
    "text": "ln(-1) =",
    "plot": null,
    "w": 165,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -725,7 +805,8 @@
    "text": "csgn(-2 + 1i) =",
    "plot": null,
    "w": 194,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -734,7 +815,8 @@
    "text": "Komplekse rødder af enheden vist i den komplekse plan:",
    "plot": null,
    "w": 764.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -743,7 +825,8 @@
    "text": "ρ := solve(w^7 - 1, w)",
    "plot": null,
    "w": 209,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -785,7 +868,8 @@
     "bins": 10
    },
    "w": 300,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -827,7 +911,8 @@
     "bins": 10
    },
    "w": 360,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "text",
@@ -836,7 +921,8 @@
    "text": "5. Komplekse kurveintegraler og residuer\n──────────────────────────────────────────",
    "plot": null,
    "w": 596.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -845,7 +931,8 @@
    "text": "int med komplekse grænser integrerer langs den rette linje; cint integrerer mod uret rundt om en\ncirkel; pathint følger en polygon gennem punkterne i en vektor.",
    "plot": null,
    "w": 1352.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -854,7 +941,8 @@
    "text": "int(1/w, w, 1, 1i) =",
    "plot": null,
    "w": 173,
-   "h": 40
+   "h": 40,
+   "base": 0
   },
   {
    "kind": "math",
@@ -863,7 +951,8 @@
    "text": "int(1/w, w, 1, 1i) →",
    "plot": null,
    "w": 141,
-   "h": 40
+   "h": 40,
+   "base": 0
   },
   {
    "kind": "math",
@@ -872,7 +961,8 @@
    "text": "cint(1/w, w, 0, 1) →",
    "plot": null,
    "w": 217,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -881,7 +971,8 @@
    "text": "cint(exp(w)/(w^2 + 1), w, 0, 2) →",
    "plot": null,
    "w": 307,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -890,7 +981,8 @@
    "text": "cint(exp(w)/(w^2 + 1), w, 0, 2) =",
    "plot": null,
    "w": 249,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -899,7 +991,8 @@
    "text": "cint(w^2, w, 0, 1) =",
    "plot": null,
    "w": 308,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "math",
@@ -908,7 +1001,8 @@
    "text": "pathint(conj(w), w, [0; 1; 1 + 1i; 1i; 0]) =",
    "plot": null,
    "w": 309,
-   "h": 117
+   "h": 117,
+   "base": 0
   },
   {
    "kind": "math",
@@ -917,7 +1011,8 @@
    "text": "residue(exp(w)/w^3, w, 0) →",
    "plot": null,
    "w": 161,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -926,7 +1021,8 @@
    "text": "residue(1/(w^2 + 4), w, 2i) →",
    "plot": null,
    "w": 199,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "text",
@@ -935,7 +1031,8 @@
    "text": "6. Integraltransformationer\n─────────────────────────────",
    "plot": null,
    "w": 414.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -944,7 +1041,8 @@
    "text": "laplace(t^2*exp(-a*t), t, s) →",
    "plot": null,
    "w": 202,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -953,7 +1051,8 @@
    "text": "ilaplace((s + 3)/((s + 1)*(s + 2)), s, t) →",
    "plot": null,
    "w": 323,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -962,7 +1061,8 @@
    "text": "invlaplace(1/(s^2 + 2*s + 5), s, t) →",
    "plot": null,
    "w": 248,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -971,7 +1071,8 @@
    "text": "laplace(sin(ω.0*t)) →",
    "plot": null,
    "w": 227,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -980,7 +1081,8 @@
    "text": "fourier(exp(-|t|), t, ω) →",
    "plot": null,
    "w": 159,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -989,7 +1091,8 @@
    "text": "ifourier(2/(ω^2 + 1), ω, t) →",
    "plot": null,
    "w": 169,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -998,7 +1101,8 @@
    "text": "invfourier(sqrt(π)*exp(-ω^2/4), ω, t) →",
    "plot": null,
    "w": 203,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1007,7 +1111,8 @@
    "text": "fourier(exp(-t^2)) →",
    "plot": null,
    "w": 187,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1016,7 +1121,8 @@
    "text": "ztrans(n, n, z) →",
    "plot": null,
    "w": 146,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1025,7 +1131,8 @@
    "text": "ztrans(0.5^n) →",
    "plot": null,
    "w": 171,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1034,7 +1141,8 @@
    "text": "iztrans(z/(z - 0.5), z, n) →",
    "plot": null,
    "w": 174,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1043,7 +1151,8 @@
    "text": "invztrans(z^2/((z - 1)*(z - 2)), z, n) →",
    "plot": null,
    "w": 262,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1052,7 +1161,8 @@
    "text": "Heaviside(0) =",
    "plot": null,
    "w": 104,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1061,7 +1171,8 @@
    "text": "Φ(-1) =",
    "plot": null,
    "w": 118,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1070,7 +1181,8 @@
    "text": "Kronecker(2, 2) =",
    "plot": null,
    "w": 195,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1079,7 +1191,8 @@
    "text": "laplace(Dirac(t - 2), t, s) →",
    "plot": null,
    "w": 228,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1088,7 +1201,8 @@
    "text": "7. Matricer og lineær algebra\n───────────────────────────────",
    "plot": null,
    "w": 442.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1097,7 +1211,8 @@
    "text": "A := [4, -2, 1; -2, 4, -2; 1, -2, 4]",
    "plot": null,
    "w": 200,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1106,7 +1221,8 @@
    "text": "v := [11; -16; 17]",
    "plot": null,
    "w": 131,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1115,7 +1231,8 @@
    "text": "A^T =",
    "plot": null,
    "w": 200,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1124,7 +1241,8 @@
    "text": "transpose(v) =",
    "plot": null,
    "w": 203,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1133,7 +1251,8 @@
    "text": "A^-1 =",
    "plot": null,
    "w": 279,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1142,7 +1261,8 @@
    "text": "inverse(A)*A =",
    "plot": null,
    "w": 191,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1151,7 +1271,8 @@
    "text": "det(A) =",
    "plot": null,
    "w": 133,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1160,7 +1281,8 @@
    "text": "|A| =",
    "plot": null,
    "w": 98,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1169,7 +1291,8 @@
    "text": "tr(A) =",
    "plot": null,
    "w": 116,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1178,7 +1301,8 @@
    "text": "rank(A) =",
    "plot": null,
    "w": 129,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1187,7 +1311,8 @@
    "text": "rows(A) =",
    "plot": null,
    "w": 131,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1196,7 +1321,8 @@
    "text": "cols(A) =",
    "plot": null,
    "w": 125,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1205,7 +1331,8 @@
    "text": "lsolve(A, v) =",
    "plot": null,
    "w": 193,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1214,7 +1341,8 @@
    "text": "eigenvals(A) =",
    "plot": null,
    "w": 229,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1223,7 +1351,8 @@
    "text": "eigenvecs(A) =",
    "plot": null,
    "w": 438,
-   "h": 70
+   "h": 70,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1232,7 +1361,8 @@
    "text": "identity(3) =",
    "plot": null,
    "w": 225,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1241,7 +1371,8 @@
    "text": "zeros(2, 3) =",
    "plot": null,
    "w": 225,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1250,7 +1381,8 @@
    "text": "g(i, j) := i + j",
    "plot": null,
    "w": 137,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1259,7 +1391,8 @@
    "text": "matrix(3, 3, g) =",
    "plot": null,
    "w": 254,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1268,7 +1401,8 @@
    "text": "augment(A, v) =",
    "plot": null,
    "w": 347,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1277,7 +1411,8 @@
    "text": "stack(A, [1, 1, 1]) =",
    "plot": null,
    "w": 370,
-   "h": 90
+   "h": 90,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1286,7 +1421,8 @@
    "text": "submatrix(A, 0, 1, 1, 2) =",
    "plot": null,
    "w": 326,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1295,7 +1431,8 @@
    "text": "a := [1; 2; 3]",
    "plot": null,
    "w": 107,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1304,7 +1441,8 @@
    "text": "b := [4; 5; 6]",
    "plot": null,
    "w": 107,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1313,7 +1451,8 @@
    "text": "cross(a, b) =",
    "plot": null,
    "w": 187,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1322,7 +1461,8 @@
    "text": "dot(a, b) =",
    "plot": null,
    "w": 148,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1331,7 +1471,8 @@
    "text": "a*b =",
    "plot": null,
    "w": 111,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1340,7 +1481,8 @@
    "text": "norme(a) =",
    "plot": null,
    "w": 124,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1349,7 +1491,8 @@
    "text": "length(a) =",
    "plot": null,
    "w": 144,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1358,7 +1501,8 @@
    "text": "last(a) =",
    "plot": null,
    "w": 121,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1367,7 +1511,8 @@
    "text": "sort([3; 1; 2]) =",
    "plot": null,
    "w": 175,
-   "h": 71
+   "h": 71,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1376,7 +1521,8 @@
    "text": "reverse(a) =",
    "plot": null,
    "w": 174,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1385,7 +1531,8 @@
    "text": "A^3 =",
    "plot": null,
    "w": 263,
-   "h": 67
+   "h": 67,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1394,7 +1541,8 @@
    "text": "inverse(A)[0, 0] =",
    "plot": null,
    "w": 156,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1403,7 +1551,8 @@
    "text": "8. Specialfunktioner\n──────────────────────",
    "plot": null,
    "w": 316.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1412,7 +1561,8 @@
    "text": "Gamma(0.5)^2 =",
    "plot": null,
    "w": 161,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1421,7 +1571,8 @@
    "text": "Γ(4) =",
    "plot": null,
    "w": 100,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1430,7 +1581,8 @@
    "text": "gamma(5) =",
    "plot": null,
    "w": 112,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1439,7 +1591,8 @@
    "text": "Beta(2, 3) =",
    "plot": null,
    "w": 186,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1448,7 +1601,8 @@
    "text": "erf(1) =",
    "plot": null,
    "w": 151,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1457,7 +1611,8 @@
    "text": "erfc(1) =",
    "plot": null,
    "w": 160,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1466,7 +1621,8 @@
    "text": "J0(1) =",
    "plot": null,
    "w": 144,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1475,7 +1631,8 @@
    "text": "J1(1) =",
    "plot": null,
    "w": 134,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1484,7 +1641,8 @@
    "text": "Jn(2, 1) =",
    "plot": null,
    "w": 163,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1493,7 +1651,8 @@
    "text": "Y0(1) =",
    "plot": null,
    "w": 149,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1502,7 +1661,8 @@
    "text": "Y1(1) =",
    "plot": null,
    "w": 163,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1511,7 +1671,8 @@
    "text": "Yn(2, 1) =",
    "plot": null,
    "w": 182,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1520,7 +1681,8 @@
    "text": "I0(1) =",
    "plot": null,
    "w": 144,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1529,7 +1691,8 @@
    "text": "I1(1) =",
    "plot": null,
    "w": 144,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1538,7 +1701,8 @@
    "text": "In(2, 1) =",
    "plot": null,
    "w": 163,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1547,7 +1711,8 @@
    "text": "K0(1) =",
    "plot": null,
    "w": 150,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1556,7 +1721,8 @@
    "text": "K1(1) =",
    "plot": null,
    "w": 150,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1565,7 +1731,8 @@
    "text": "Kn(2, 1) =",
    "plot": null,
    "w": 169,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1609,7 +1776,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 230
+   "h": 230,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1651,7 +1819,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 230
+   "h": 230,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1660,7 +1829,8 @@
    "text": "9. Funktioner af to variable: flade, konturer og gradientfelt\n───────────────────────────────────────────────────────────────",
    "plot": null,
    "w": 890.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1669,7 +1839,8 @@
    "text": "F(x, y) := (x^2 + y^2 - 1)^2 + x*y",
    "plot": null,
    "w": 280,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1678,7 +1849,8 @@
    "text": "diff(F(x, y), x) →",
    "plot": null,
    "w": 237,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1687,7 +1859,8 @@
    "text": "diff(F(x, y), y) →",
    "plot": null,
    "w": 260,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1728,7 +1901,8 @@
     "bins": 10
    },
    "w": 330,
-   "h": 290
+   "h": 290,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1769,7 +1943,8 @@
     "bins": 10
    },
    "w": 360,
-   "h": 290
+   "h": 290,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1811,7 +1986,8 @@
     "bins": 10
    },
    "w": 330,
-   "h": 300
+   "h": 300,
+   "base": 0
   }
  ]
 }

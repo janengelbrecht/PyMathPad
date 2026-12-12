@@ -4,7 +4,8 @@
  "settings": {
   "decimals": 3,
   "exp_threshold": 3,
-  "origin": 0
+  "origin": 0,
+  "mathcad_constants": false
  },
  "regions": [
   {
@@ -14,7 +15,8 @@
    "text": "FYSIK – MEKANIK, SVINGNINGER, FELTER, VARME OG BØLGER\n═════════════════════════════════════════════════════════",
    "plot": null,
    "w": 806.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -23,7 +25,8 @@
    "text": "Skrå kast, ikke-lineært pendul, dæmpet svingning, planetbane, elektriske felter, varmeledning og\nbølgeligningen. Viser odesolve, rkfixed, Rkadapt, pdesolve, relax, integraler med enheder samt\npolar-, vektor-, kontur-, 3D-flade- og 3D-kurvegrafer.",
    "plot": null,
    "w": 1352.0,
-   "h": 56.0
+   "h": 56.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -32,7 +35,8 @@
    "text": "1. Skråt kast uden luftmodstand (med enheder)\n───────────────────────────────────────────────",
    "plot": null,
    "w": 666.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -41,7 +45,8 @@
    "text": "v.0 := 25 m/s",
    "plot": null,
    "w": 116,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -50,7 +55,8 @@
    "text": "θ.0 := 40 deg",
    "plot": null,
    "w": 143,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -59,7 +65,8 @@
    "text": "g.0 := 9.82 m/s^2",
    "plot": null,
    "w": 128,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -68,7 +75,8 @@
    "text": "t.f := 2*v.0*sin(θ.0)/g.0",
    "plot": null,
    "w": 156,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -77,7 +85,8 @@
    "text": "t.f =",
    "plot": null,
    "w": 130,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -86,7 +95,8 @@
    "text": "x.max := v.0^2*sin(2*θ.0)/g.0",
    "plot": null,
    "w": 186,
-   "h": 34
+   "h": 34,
+   "base": 0
   },
   {
    "kind": "math",
@@ -95,7 +105,8 @@
    "text": "x.max = m",
    "plot": null,
    "w": 172,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -104,7 +115,8 @@
    "text": "h.max := (v.0*sin(θ.0))^2/(2*g.0)",
    "plot": null,
    "w": 180,
-   "h": 36
+   "h": 36,
+   "base": 0
   },
   {
    "kind": "math",
@@ -113,7 +125,8 @@
    "text": "h.max = m",
    "plot": null,
    "w": 173,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "text",
@@ -122,7 +135,8 @@
    "text": "Banekurven tegnes parametrisk: x(t) som X-udtryk og y(t) som Y-udtryk.",
    "plot": null,
    "w": 988.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -165,7 +179,8 @@
     "bins": 10
    },
    "w": 440,
-   "h": 220
+   "h": 220,
+   "base": 0
   },
   {
    "kind": "text",
@@ -174,7 +189,8 @@
    "text": "2. Ikke-lineært pendul – odesolve\n───────────────────────────────────",
    "plot": null,
    "w": 498.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -183,7 +199,8 @@
    "text": "Ligningen θ'' + (g/L)·sin θ = 0 løses numerisk og sammenlignes med den lineariserede løsning.",
    "plot": null,
    "w": 1310.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -192,7 +209,8 @@
    "text": "g.n := 9.82",
    "plot": null,
    "w": 122,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -201,7 +219,8 @@
    "text": "L.p := 1",
    "plot": null,
    "w": 94,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -210,7 +229,8 @@
    "text": "φ.0 := 1.2",
    "plot": null,
    "w": 111,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -219,7 +239,8 @@
    "text": "θ := odesolve(θ''(t) + g.n/L.p*sin(θ(t)) = 0, θ, t, 0, 10, θ(0) = φ.0, θ'(0) = 0)",
    "plot": null,
    "w": 595,
-   "h": 33
+   "h": 33,
+   "base": 0
   },
   {
    "kind": "math",
@@ -228,7 +249,8 @@
    "text": "θ(2.5) =",
    "plot": null,
    "w": 154,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -237,7 +259,8 @@
    "text": "θ.lin(t) := φ.0*cos(sqrt(g.n/L.p)*t)",
    "plot": null,
    "w": 246,
-   "h": 39
+   "h": 39,
+   "base": 0
   },
   {
    "kind": "math",
@@ -246,7 +269,8 @@
    "text": "θ.lin(2.5) =",
    "plot": null,
    "w": 169,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -288,7 +312,8 @@
     "bins": 10
    },
    "w": 480,
-   "h": 230
+   "h": 230,
+   "base": 0
   },
   {
    "kind": "text",
@@ -297,7 +322,8 @@
    "text": "3. Dæmpet fjeder-masse-system – rkfixed og Rkadapt (Mathcad-stil)\n───────────────────────────────────────────────────────────────────",
    "plot": null,
    "w": 946.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -306,7 +332,8 @@
    "text": "Systemet skrives på 1. ordens form Y = [x; v] med D(t, Y) = [v; −(c·v + k·x)/m].",
    "plot": null,
    "w": 1128.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -315,7 +342,8 @@
    "text": "m.s := 1",
    "plot": null,
    "w": 99,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -324,7 +352,8 @@
    "text": "k.s := 40",
    "plot": null,
    "w": 104,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -333,7 +362,8 @@
    "text": "c.s := 1.2",
    "plot": null,
    "w": 108,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -342,7 +372,8 @@
    "text": "D(t, Y) := [Y[1]; -(c.s*Y[1] + k.s*Y[0])/m.s]",
    "plot": null,
    "w": 237,
-   "h": 51
+   "h": 51,
+   "base": 0
   },
   {
    "kind": "math",
@@ -351,7 +382,8 @@
    "text": "Z := rkfixed([0.1; 0], 0, 5, 200, D)",
    "plot": null,
    "w": 389,
-   "h": 48
+   "h": 48,
+   "base": 0
   },
   {
    "kind": "math",
@@ -360,7 +392,8 @@
    "text": "rows(Z) =",
    "plot": null,
    "w": 152,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -369,7 +402,8 @@
    "text": "Z[200, 1] =",
    "plot": null,
    "w": 152,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -378,7 +412,8 @@
    "text": "Rkadapt([0.1; 0], 0, 5, 5, D)[5, 1] =",
    "plot": null,
    "w": 437,
-   "h": 48
+   "h": 48,
+   "base": 0
   },
   {
    "kind": "math",
@@ -387,7 +422,8 @@
    "text": "i := 0 .. 200",
    "plot": null,
    "w": 135,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -396,7 +432,8 @@
    "text": "tt[i] := Z[i, 0]",
    "plot": null,
    "w": 111,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -405,7 +442,8 @@
    "text": "xx[i] := Z[i, 1]",
    "plot": null,
    "w": 118,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -414,7 +452,8 @@
    "text": "vv[i] := Z[i, 2]",
    "plot": null,
    "w": 118,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -457,7 +496,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 220
+   "h": 220,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -500,7 +540,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 220
+   "h": 220,
+   "base": 0
   },
   {
    "kind": "text",
@@ -509,7 +550,8 @@
    "text": "4. Planetbane – system af ODE'er\n──────────────────────────────────",
    "plot": null,
    "w": 484.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -518,7 +560,8 @@
    "text": "P := odesolve([x''(t) = -x(t)/(x(t)^2 + y(t)^2)^(3/2); y''(t) = -y(t)/(x(t)^2 + y(t)^2)^(3/2)], [x; y], t, 0, 12, x(0) = 1, x'(0) = 0, y(0) = 0, y'(0) = 1.2, \"dop853\")",
    "plot": null,
    "w": 1033,
-   "h": 73
+   "h": 73,
+   "base": 0
   },
   {
    "kind": "math",
@@ -527,7 +570,8 @@
    "text": "P(3) =",
    "plot": null,
    "w": 172,
-   "h": 44
+   "h": 44,
+   "base": 0
   },
   {
    "kind": "math",
@@ -536,7 +580,8 @@
    "text": "|P(12)| =",
    "plot": null,
    "w": 149,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -579,7 +624,8 @@
     "bins": 10
    },
    "w": 380,
-   "h": 260
+   "h": 260,
+   "base": 0
   },
   {
    "kind": "text",
@@ -588,7 +634,8 @@
    "text": "5. Arbejde og inertimoment som integraler (med enheder)\n─────────────────────────────────────────────────────────",
    "plot": null,
    "w": 806.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -597,7 +644,8 @@
    "text": "k.f := 200 N/m",
    "plot": null,
    "w": 117,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -606,7 +654,8 @@
    "text": "W := int(k.f*s, s, 0 m, 0.3 m)",
    "plot": null,
    "w": 181,
-   "h": 40
+   "h": 40,
+   "base": 0
   },
   {
    "kind": "math",
@@ -615,7 +664,8 @@
    "text": "W = J",
    "plot": null,
    "w": 94,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -624,7 +674,8 @@
    "text": "ρ.l := 2 kg/m",
    "plot": null,
    "w": 108,
-   "h": 31
+   "h": 31,
+   "base": 0
   },
   {
    "kind": "math",
@@ -633,7 +684,8 @@
    "text": "L.s := 1.5 m",
    "plot": null,
    "w": 130,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -642,7 +694,8 @@
    "text": "J.s := int(ρ.l*r^2, r, 0 m, L.s)",
    "plot": null,
    "w": 174,
-   "h": 40
+   "h": 40,
+   "base": 0
   },
   {
    "kind": "math",
@@ -651,7 +704,8 @@
    "text": "J.s =",
    "plot": null,
    "w": 167,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "text",
@@ -660,7 +714,8 @@
    "text": "6. Antennediagram – polargraf\n───────────────────────────────",
    "plot": null,
    "w": 442.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -669,7 +724,8 @@
    "text": "F.d(θ) := |cos(π/2*cos(θ))/sin(θ)|",
    "plot": null,
    "w": 211,
-   "h": 35
+   "h": 35,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -710,7 +766,8 @@
     "bins": 10
    },
    "w": 300,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -752,7 +809,8 @@
     "bins": 10
    },
    "w": 300,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "text",
@@ -761,7 +819,8 @@
    "text": "7. Elektrisk felt fra to punktladninger\n─────────────────────────────────────────",
    "plot": null,
    "w": 582.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -770,7 +829,8 @@
    "text": "V(x, y) := 1/sqrt((x - 1)^2 + y^2) - 1/sqrt((x + 1)^2 + y^2)",
    "plot": null,
    "w": 310,
-   "h": 39
+   "h": 39,
+   "base": 0
   },
   {
    "kind": "math",
@@ -779,7 +839,8 @@
    "text": "E.x(x, y) := -diff(V(x, y), x)",
    "plot": null,
    "w": 209,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "math",
@@ -788,7 +849,8 @@
    "text": "E.y(x, y) := -diff(V(x, y), y)",
    "plot": null,
    "w": 209,
-   "h": 32
+   "h": 32,
+   "base": 0
   },
   {
    "kind": "math",
@@ -797,7 +859,8 @@
    "text": "E.x(0, 0) =",
    "plot": null,
    "w": 142,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -838,7 +901,8 @@
     "bins": 10
    },
    "w": 360,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -880,7 +944,8 @@
     "bins": 10
    },
    "w": 330,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "text",
@@ -889,7 +954,8 @@
    "text": "8. Varmeledning i en stang – pdesolve\n───────────────────────────────────────",
    "plot": null,
    "w": 554.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -898,7 +964,8 @@
    "text": "∂u/∂t = α·∂²u/∂x² med u(x,0) = sin(πx) og u = 0 i begge ender. Eksakt: u = e^(−απ²t)·sin(πx).",
    "plot": null,
    "w": 1310.0,
-   "h": 24.0
+   "h": 24.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -907,7 +974,8 @@
    "text": "α := 0.1",
    "plot": null,
    "w": 103,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -916,7 +984,8 @@
    "text": "u := pdesolve(diff(u(x, t), t) = α*diff(u(x, t), x, 2), u, x, t, 0, 1, 0, 2, u(x, 0) = sin(π*x), u(0, t) = 0, u(1, t) = 0)",
    "plot": null,
    "w": 805,
-   "h": 34
+   "h": 34,
+   "base": 0
   },
   {
    "kind": "math",
@@ -925,7 +994,8 @@
    "text": "u(0.5, 1) =",
    "plot": null,
    "w": 174,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -934,7 +1004,8 @@
    "text": "exp(-α*π^2*1) =",
    "plot": null,
    "w": 170,
-   "h": 30
+   "h": 30,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -975,7 +1046,8 @@
     "bins": 10
    },
    "w": 420,
-   "h": 320
+   "h": 320,
+   "base": 0
   },
   {
    "kind": "text",
@@ -984,7 +1056,8 @@
    "text": "9. Svingende streng – bølgeligningen\n──────────────────────────────────────",
    "plot": null,
    "w": 540.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -993,7 +1066,8 @@
    "text": "w := pdesolve(diff(w(x, t), t, 2) = diff(w(x, t), x, 2), w, x, t, 0, 1, 0, 2, w(x, 0) = sin(π*x) + 0.5*sin(3*π*x), diff(w(x, 0), t) = 0, w(0, t) = 0, w(1, t) = 0)",
    "plot": null,
    "w": 1071,
-   "h": 34
+   "h": 34,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1002,7 +1076,8 @@
    "text": "w(0.5, 0.25) =",
    "plot": null,
    "w": 203,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1011,7 +1086,8 @@
    "text": "cos(π*0.25) - 0.5*cos(3*π*0.25) =",
    "plot": null,
    "w": 391,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1055,7 +1131,8 @@
     "bins": 10
    },
    "w": 460,
-   "h": 230
+   "h": 230,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1064,7 +1141,8 @@
    "text": "10. Laplace-ligningen på en plade – relax (Mathcad)\n─────────────────────────────────────────────────────",
    "plot": null,
    "w": 750.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1073,7 +1151,8 @@
    "text": "relax(a, b, c, d, e, f, u, rjac) løser a·u[i+1,j] + b·u[i−1,j] + c·u[i,j+1] + d·u[i,j−1] + e·u[i,j]\n= f med randværdier fra u. Her er pladens overkant holdt på 100 grader.",
    "plot": null,
    "w": 1394.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1082,7 +1161,8 @@
    "text": "n.g := 21",
    "plot": null,
    "w": 106,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1091,7 +1171,8 @@
    "text": "o(i, j) := 1",
    "plot": null,
    "w": 118,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1100,7 +1181,8 @@
    "text": "e4(i, j) := -4",
    "plot": null,
    "w": 142,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1109,7 +1191,8 @@
    "text": "z0(i, j) := 0",
    "plot": null,
    "w": 127,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1118,7 +1201,8 @@
    "text": "top(i, j) := if(i = 0, 100, 0)",
    "plot": null,
    "w": 243,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1127,7 +1211,8 @@
    "text": "A.1 := matrix(n.g, n.g, o)",
    "plot": null,
    "w": 217,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1136,7 +1221,8 @@
    "text": "E.4 := matrix(n.g, n.g, e4)",
    "plot": null,
    "w": 227,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1145,7 +1231,8 @@
    "text": "F.0 := matrix(n.g, n.g, z0)",
    "plot": null,
    "w": 224,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1154,7 +1241,8 @@
    "text": "U.0 := matrix(n.g, n.g, top)",
    "plot": null,
    "w": 235,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1163,7 +1251,8 @@
    "text": "T.p := relax(A.1, A.1, A.1, A.1, E.4, F.0, U.0, 0.95)",
    "plot": null,
    "w": 369,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1172,7 +1261,8 @@
    "text": "T.p[10, 10] =",
    "plot": null,
    "w": 133,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1181,7 +1271,8 @@
    "text": "T.p[1, 10] =",
    "plot": null,
    "w": 162,
-   "h": 26
+   "h": 26,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1222,7 +1313,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 280
+   "h": 280,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1263,7 +1355,8 @@
     "bins": 10
    },
    "w": 340,
-   "h": 280
+   "h": 280,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1272,7 +1365,8 @@
    "text": "11. Ladet partikel i magnetfelt – 3D-kurve\n────────────────────────────────────────────",
    "plot": null,
    "w": 624.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1317,7 +1411,8 @@
     "bins": 10
    },
    "w": 380,
-   "h": 300
+   "h": 300,
+   "base": 0
   },
   {
    "kind": "text",
@@ -1326,7 +1421,8 @@
    "text": "12. Diffusion og fejlfunktionen\n─────────────────────────────────",
    "plot": null,
    "w": 470.0,
-   "h": 40.0
+   "h": 40.0,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1335,7 +1431,8 @@
    "text": "D.c := 1e-9",
    "plot": null,
    "w": 156,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1344,7 +1441,8 @@
    "text": "c.s(x, t) := erfc(x/(2*sqrt(D.c*t)))",
    "plot": null,
    "w": 223,
-   "h": 34
+   "h": 34,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1353,7 +1451,8 @@
    "text": "c.s(1e-3, 3600) =",
    "plot": null,
    "w": 255,
-   "h": 28
+   "h": 28,
+   "base": 0
   },
   {
    "kind": "math",
@@ -1362,7 +1461,8 @@
    "text": "erf(0.5) =",
    "plot": null,
    "w": 157,
-   "h": 25
+   "h": 25,
+   "base": 0
   },
   {
    "kind": "plot",
@@ -1405,7 +1505,8 @@
     "bins": 10
    },
    "w": 460,
-   "h": 220
+   "h": 220,
+   "base": 0
   }
  ]
 }
